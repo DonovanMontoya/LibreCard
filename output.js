@@ -8,7 +8,7 @@ dialog.onclick=e=>{if(e.target===dialog&&e.target.getBoundingClientRect().left>e
 function help(){
   modal('Making a card',`<p>Pick a template, then click a message to edit it. Drag text, artwork and photos on the card. Select the full illustration in Artwork to move or remove it.</p>
   <p>Choose an occasion and theme in Templates, then Shuffle to make a new card. Keep my text carries your words over to each new design. Undo returns to the previous card.</p>
-  <p>Choose Inside left or Inside right to add a message or artwork. Open Colors for paper patterns, spacing and intensity. Uncheck Match inside paper to give each page its own background. Check the spread in 3D before printing.</p>
+  <p>Choose Inside left or Inside right to see both pages. Tap either page to edit it, even in 3D. Use Add text on an empty page or drop a photo onto either side. Open Colors for paper patterns, spacing and intensity. Uncheck Match inside paper to give each page its own background.</p>
   <p>Changes save to this browser as one draft. Choosing a template replaces the card. Use Undo to get it back during this session.</p>
   <hr><h3>Public domain library</h3><p>The <a href="https://www.artic.edu/collection?is_public_domain=1" target="_blank" rel="noopener">Art Institute of Chicago</a> works, original LibreCard illustrations, <a href="https://www.assetpolish.com/licenses/" target="_blank" rel="noopener">AssetPolish</a> stickers, <a href="https://typodermicfonts.com/public-domain/" target="_blank" rel="noopener">Typodermic</a> and <a href="https://pulpweaver.dev/fonts" target="_blank" rel="noopener">Pulpweaver</a> fonts are available under CC0. Use photos you have rights to. Unsupported characters may use your device’s fallback fonts.</p>`)
 }

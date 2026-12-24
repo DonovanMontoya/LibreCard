@@ -12,7 +12,7 @@ For offline use, open **index.html** in a modern browser. This standalone file e
 
 1. Choose from 1,026 templates, start with **Blank card**, or pick an occasion and a visual theme and press **Shuffle**.
 2. Click a message to edit it. Drag to move items, or use the arrow keys with an item selected. Shift moves ten units at a time. Use Artwork to select the illustration, add decorations, change stacking order or delete a layer.
-3. Choose **Inside left** or **Inside right** to add a message, a photo, or artwork. Templates put the greeting on the right. You can edit the back, too.
+3. Choose **Inside left** or **Inside right** to see both pages together. Click either page to edit it, use **Add text** on an empty page, or drop a photo directly onto either side. Templates put the greeting on the right. You can edit the back, too.
 4. Pick 5 × 7 or 4 × 6 inches at the lower left. Check the preview for overlap or clipping after editing. Download exports a single side as a PNG at 300 pixels per inch of intended print size.
 
 Try **Birthday** and **Ocean**, then press **Shuffle** a few times. The 30 themes each have a set of compatible occasions, motifs, layouts, palettes and fonts. Shuffle cycles through distinct lead motifs for the current filters before repeating one. The app keeps this history in the current session. Choose **Keep my text** to reuse your wording as the design changes. Shuffle replaces the card, so use Undo to recover a prior version.
@@ -37,7 +37,7 @@ Select a message, then open **Text → Font**. The field shows the current typef
 
 ## 3D preview
 
-Click **3D preview** or the cube icon. Drag to rotate the whole card. Use the slider to move the front cover from closed at 0° to fully open at 180°. Play runs a folding demonstration. Front and Back show the covers. Both inside tabs open the spread. Changes from the side panel update the card directly. Choose **Edit flat** to return to the drag editor. With reduced motion enabled, Play toggles the open and closed views.
+Click **3D preview** or the cube icon. Drag to rotate the whole card. Use the slider to move the front cover from closed at 0° to fully open at 180°. Play runs a folding demonstration. Front and Back show the covers. Both inside tabs open the spread. Tap either inside page to edit it without changing the viewing angle. Changes from the side panel update the card directly. Choose **Edit flat** to return to the drag editor. With reduced motion enabled, Play toggles the open and closed views.
 
 Choose **How to fold** for the four-step demonstration. You can also reach it from Print card. The guide follows the selected print dimensions. The dotted center line in the guide shows where to fold and is omitted from the printout.
 

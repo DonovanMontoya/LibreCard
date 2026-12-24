@@ -108,7 +108,12 @@ window.addEventListener('dragleave',e=>{if(!e.relatedTarget)$('#dropzone').hidde
 window.addEventListener('drop',e=>{
   if(!fileDrag(e))return
   e.preventDefault();$('#dropzone').hidden=true
-  if(!$('dialog').open)importImages(e.dataTransfer.files)
+  if($('dialog').open)return
+  if(live&&step<0){
+    const index=insideFaceAt(e)
+    if(index!==null&&index!==side)go(index,false)
+  }else if(!live&&insidePage()&&facing.contains(e.target))go(opposite(),false)
+  importImages(e.dataTransfer.files)
 })
 document.addEventListener('paste',e=>{
   if($('dialog').open||!e.clipboardData.files.length)return

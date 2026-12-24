@@ -7,7 +7,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let live=false,playing=false,raf=0,step=-1,orbit=null,leafWidth=1,space=1
 let pose=[0,0,0],guides=[]
 const views=[[0,-13,-5],[164,8,-4],[0,193,-5],[164,8,-4]]
-const textures=['.cover','.inner','.rear','.blankPage'].map(sel=>{
+const textures=['.cover','.inner','.rear','.insideLeft'].map(sel=>{
   const el=canvas(1,1);$(sel).append(el)
   return {el,page:null}
 })
@@ -41,6 +41,10 @@ function paintPose(start,end,t){
   scene.style.setProperty('--shadowWidth',w*(1+v[0]/180)+'px')
   scene.style.setProperty('--floor','calc(50% + '+w*(doc.width+2)/doc.width*.49+'px)')
   const deg=Math.round(v[0])
+  if((deg>90)!==scene.classList.contains('open')){
+    scene.classList.toggle('open',deg>90)
+    $('.turnHint').textContent=deg>90?'Tap either inside page to edit · Drag to rotate':'Drag to rotate'
+  }
   if(slider.valueAsNumber!==deg)slider.value=deg
   if($('#degrees').value!==deg+'°')$('#degrees').value=deg+'°'
 }
@@ -123,7 +127,7 @@ function toggleStudio(){
     textureUpdate()
     pose=views[side];sizeBook()
     if(side===0)glide([32,-13,-10],900)
-  }else refresh()
+  }else{refresh();centerPage()}
 }
 function faceView(){
   if(!live)return
@@ -149,16 +153,40 @@ scene.onpointerdown=e=>{
   if(step>=0||orbit||!e.isPrimary)return
   scene.focus({preventScroll:true})
   stopMotion();scene.setPointerCapture(e.pointerId)
-  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose}
+  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose,moved:false}
 }
 scene.onpointermove=e=>{
   if(orbit?.id!==e.pointerId)return
+  if(!orbit.moved&&Math.hypot(e.clientX-orbit.x,e.clientY-orbit.y)<5)return
+  orbit.moved=true
   const [angle,yaw,pitch]=orbit.start
   const p=[angle,yaw+(e.clientX-orbit.x)*.55,pitch-(e.clientY-orbit.y)*.35]
   paintPose(p,p,1)
 }
 scene.onpointerup=scene.onpointercancel=scene.onlostpointercapture=e=>{
-  if(orbit?.id===e.pointerId)orbit=null
+  if(orbit?.id!==e.pointerId)return
+  const tap=e.type==='pointerup'&&!orbit.moved&&Math.hypot(e.clientX-orbit.x,e.clientY-orbit.y)<5
+  orbit=null
+  if(!tap||step>=0||!live)return
+  const index=insideFaceAt(e)
+  if(index===null)return
+  go(index,false)
+  if(!tool||tool==='Templates')showTool('Text')
+}
+// Use the browser's 3D hit testing only on a tap or file drop, so the
+// canvases never become native drag targets during rotation.
+function insideFaceAt(e){
+  const [opening,yaw]=pose
+  if(opening<1)return null
+  scene.classList.add('picking')
+  const leaf=document.elementFromPoint(e.clientX,e.clientY)
+  scene.classList.remove('picking')
+  // WebKit can hit the hidden reverse surface. Resolve the visible face
+  // from the same hinge and yaw angles used to render each leaf.
+  const rad=Math.PI/180
+  if(leaf===lid&&Math.cos((yaw-opening)*rad)<0)return 3
+  if(leaf===base&&Math.cos(yaw*rad)>0)return 1
+  return null
 }
 scene.onkeydown=e=>{
   if(step>=0||!e.key.startsWith('Arrow'))return

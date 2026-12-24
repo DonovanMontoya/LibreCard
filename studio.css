@@ -9,6 +9,8 @@
 #scene:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #book,.leaf,.surface{position:absolute;transform-style:preserve-3d}
 #book{left:50%;top:50%;transform-origin:0 0;will-change:transform;pointer-events:none}
+#scene.picking .leaf{pointer-events:auto}
+#scene.picking .surface{pointer-events:none}
 .leaf{width:100%;height:100%;top:-50%;transform-origin:left center;will-change:transform}
 .surface{inset:0;background:#fffefa;backface-visibility:hidden;transform:translateZ(.45px);box-shadow:0 0 0 .6px #6c654b44}
 .surface.reverse{transform:rotateY(180deg) translateZ(.45px)}
@@ -18,8 +20,8 @@
 .cover:before{opacity:var(--shade)}
 .inner:before{opacity:var(--shade)}
 .cover:after{background:linear-gradient(90deg,#160d211f,transparent 1%,#fff4 1.6%,#473e5920 2%,transparent 3.4%)}
-.inner:after,.blankPage:after{background:linear-gradient(90deg,#291d37de, #3e325977 6%,transparent 40%);opacity:var(--crease)}
-.blankPage:after,.rear:after{transform:scaleX(-1)}
+.inner:after,.insideLeft:after{background:linear-gradient(90deg,#291d37de, #3e325977 6%,transparent 40%);opacity:var(--crease)}
+.insideLeft:after,.rear:after{transform:scaleX(-1)}
 .leaf:after{content:"";position:absolute;inset:auto 0 -1.6% 0;height:3.2%;background:#16103155;border-radius:50%;filter:blur(7px);transform:rotateX(30deg)}
 #scene:before{content:"";position:absolute;width:var(--shadowWidth);height:6%;left:50%;top:var(--floor);transform:translate(-50%,-50%);border-radius:50%;background:#34295129;filter:blur(13px)}
 #scene.trim .rear{box-shadow:-11px 0 white,-11px -11px white,0 -11px white,-11px 11px white,0 11px white}
@@ -49,7 +51,8 @@
 #upload svg{width:26px;height:26px}
 #upload small{font:13px Sans;color:#686483}
 #dropzone,#toast{position:fixed;z-index:10;pointer-events:none;display:grid;place-items:center}
-#dropzone{inset:10px;border:3px dashed var(--accent);border-radius:20px;background:#f8f8ffec;color:var(--accent);font:22px Medium;text-align:center}
+#dropzone{inset:10px;border:3px dashed var(--accent);border-radius:20px;background:#5548db0a;color:var(--accent);font:16px Medium;text-align:center;align-items:end;padding:18px}
+#dropzone span{background:white;border:1px solid var(--accent);border-radius:12px;padding:10px 16px;box-shadow:0 3px 12px #21164620}
 #toast{bottom:90px;left:50%;transform:translateX(-50%);padding:14px 22px;border-radius:12px;background:#282644;color:white;max-width:90vw}
 .photoThumb{height:40px;width:48px;object-fit:contain;border-radius:5px}
 @media(max-width:760px){

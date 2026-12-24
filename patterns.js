@@ -6,7 +6,7 @@ const patterns=['Plain','Dots','Hearts','Stars','Daisies','Sprigs','Bows','Confe
 const paperEdits=new Set(['paper','pattern','patternInk','repeats','intensity','fadeText'])
 const insidePage=()=>side===1||side===3
 function matchPaper(){
-  const other=side===1?3:1
+  const other=opposite()
   doc.card.pages[other]={...current(),layers:doc.card.pages[other].layers}
 }
 function paperInk(page){

@@ -91,8 +91,16 @@ input:not([type=range],[type=color]),select,textarea,.search{border:1px solid #d
 #tabs button.active{color:var(--accent)}
 #tabs svg{width:18px}
 #stage{width:100%;overflow:auto;flex:1;display:flex}
-#frame{flex:none;margin:auto;position:relative;box-shadow:0 15px 31px -9px #22233c35,0 3px 8px #2623411c,0 0 0 1px #00000008}
-#page{width:100%;height:100%;display:block;touch-action:none}
+#spread{flex:none;display:flex;margin:auto;position:relative;box-shadow:0 15px 31px -9px #22233c35,0 3px 8px #2623411c,0 0 0 1px #00000008}
+#frame,#facing{position:relative;width:var(--pageWidth);height:var(--pageHeight)}
+#spread canvas{width:100%;height:100%;display:block;touch-action:none;user-select:none;-webkit-user-select:none}
+#spread.open:after{content:"";position:absolute;inset:0 auto 0 50%;width:5%;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#2213340d 42%,#22133430 50%,#fff8 52%,transparent);pointer-events:none}
+#spread.open #frame{outline:2px solid #5548dbab;outline-offset:2px;z-index:1}
+#spread.open:after{z-index:2}
+#otherPage{cursor:pointer}
+.writeHere{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#ffffffed;border:1px dashed #9187eb;color:var(--accent);font-size:14px;gap:5px;padding:9px 12px;box-shadow:0 2px 8px #2116460d}
+.writeHere svg{width:16px;height:16px}
+@media(max-width:480px){.writeHere{font-size:12px;padding:7px;gap:3px}}
 #selection{position:absolute;border:1.5px solid var(--accent);pointer-events:none}
 #selection:after,#selection:before{content:'';position:absolute;top:-5px;left:-5px;width:8px;height:8px;border:1px solid var(--accent);background:white;border-radius:3px}
 #selection:after{inset:auto -5px -5px auto}
@@ -199,6 +207,8 @@ body>*:not(#sheets){display:none!important}
 #scene:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #book,.leaf,.surface{position:absolute;transform-style:preserve-3d}
 #book{left:50%;top:50%;transform-origin:0 0;will-change:transform;pointer-events:none}
+#scene.picking .leaf{pointer-events:auto}
+#scene.picking .surface{pointer-events:none}
 .leaf{width:100%;height:100%;top:-50%;transform-origin:left center;will-change:transform}
 .surface{inset:0;background:#fffefa;backface-visibility:hidden;transform:translateZ(.45px);box-shadow:0 0 0 .6px #6c654b44}
 .surface.reverse{transform:rotateY(180deg) translateZ(.45px)}
@@ -208,8 +218,8 @@ body>*:not(#sheets){display:none!important}
 .cover:before{opacity:var(--shade)}
 .inner:before{opacity:var(--shade)}
 .cover:after{background:linear-gradient(90deg,#160d211f,transparent 1%,#fff4 1.6%,#473e5920 2%,transparent 3.4%)}
-.inner:after,.blankPage:after{background:linear-gradient(90deg,#291d37de, #3e325977 6%,transparent 40%);opacity:var(--crease)}
-.blankPage:after,.rear:after{transform:scaleX(-1)}
+.inner:after,.insideLeft:after{background:linear-gradient(90deg,#291d37de, #3e325977 6%,transparent 40%);opacity:var(--crease)}
+.insideLeft:after,.rear:after{transform:scaleX(-1)}
 .leaf:after{content:"";position:absolute;inset:auto 0 -1.6% 0;height:3.2%;background:#16103155;border-radius:50%;filter:blur(7px);transform:rotateX(30deg)}
 #scene:before{content:"";position:absolute;width:var(--shadowWidth);height:6%;left:50%;top:var(--floor);transform:translate(-50%,-50%);border-radius:50%;background:#34295129;filter:blur(13px)}
 #scene.trim .rear{box-shadow:-11px 0 white,-11px -11px white,0 -11px white,-11px 11px white,0 11px white}
@@ -239,7 +249,8 @@ body>*:not(#sheets){display:none!important}
 #upload svg{width:26px;height:26px}
 #upload small{font:13px Sans;color:#686483}
 #dropzone,#toast{position:fixed;z-index:10;pointer-events:none;display:grid;place-items:center}
-#dropzone{inset:10px;border:3px dashed var(--accent);border-radius:20px;background:#f8f8ffec;color:var(--accent);font:22px Medium;text-align:center}
+#dropzone{inset:10px;border:3px dashed var(--accent);border-radius:20px;background:#5548db0a;color:var(--accent);font:16px Medium;text-align:center;align-items:end;padding:18px}
+#dropzone span{background:white;border:1px solid var(--accent);border-radius:12px;padding:10px 16px;box-shadow:0 3px 12px #21164620}
 #toast{bottom:90px;left:50%;transform:translateX(-50%);padding:14px 22px;border-radius:12px;background:#282644;color:white;max-width:90vw}
 .photoThumb{height:40px;width:48px;object-fit:contain;border-radius:5px}
 @media(max-width:760px){
@@ -347,12 +358,24 @@ dialog:has(#fontBrowser){max-width:min(680px,94vw)}
   <aside><div class="panelHead"><h1></h1><button id="collapse" aria-label="Close panel"><i data-i="left"></i></button></div><div id="panel"></div></aside>
   <section class="workspace" aria-label="Card editor">
     <div id="tabs" class="row" aria-label="Card side"></div>
-    <div id="stage"><div id="frame"><canvas id="page" aria-label="Card canvas"></canvas><div id="selection" hidden></div></div></div>
+    <div id="stage">
+      <div id="spread">
+        <div id="frame">
+          <canvas id="page" aria-label="Card canvas"></canvas>
+          <div id="selection" hidden></div>
+          <button class="writeHere" hidden><i data-i="plus"></i>Add text</button>
+        </div>
+        <div id="facing" hidden>
+          <canvas id="otherPage"></canvas>
+          <button class="writeHere" hidden><i data-i="plus"></i>Add text</button>
+        </div>
+      </div>
+    </div>
     <div id="studio" hidden>
       <div id="scene" tabindex="0" aria-label="3D card. Drag or press arrow keys to rotate.">
         <div id="book">
           <div id="base" class="leaf"><div class="surface inner"></div><div class="surface reverse rear"></div></div>
-          <div id="lid" class="leaf"><div class="surface cover"></div><div class="surface reverse blankPage"></div></div>
+          <div id="lid" class="leaf"><div class="surface cover"></div><div class="surface reverse insideLeft"></div></div>
         </div>
       </div>
       <div class="turnHint">Drag to rotate</div>
@@ -369,7 +392,7 @@ dialog:has(#fontBrowser){max-width:min(680px,94vw)}
     </footer>
   </section>
 </main>
-<div id="dropzone" hidden>Drop images to add them to this side</div>
+<div id="dropzone" hidden><span>Drop images onto a page</span></div>
 <div id="toast" role="status" hidden></div>
 <dialog><div id="modal"></div></dialog>
 <div id="sheets"></div><style id="paperStyle"></style>
@@ -613,7 +636,7 @@ const patterns=['Plain','Dots','Hearts','Stars','Daisies','Sprigs','Bows','Confe
 const paperEdits=new Set(['paper','pattern','patternInk','repeats','intensity','fadeText'])
 const insidePage=()=>side===1||side===3
 function matchPaper(){
-  const other=side===1?3:1
+  const other=opposite()
   doc.card.pages[other]={...current(),layers:doc.card.pages[other].layers}
 }
 function paperInk(page){
@@ -984,6 +1007,9 @@ async function paintThumb(el){
 }
 const current=()=>doc.card.pages[side], layer=()=>current().layers[selected]
 const stage=$('#stage'),frame=$('#frame'),panel=$('#panel'),box=$('#selection'),pageEl=$('#page')
+const spread=$('#spread'),facing=$('#facing'),otherPage=$('#otherPage')
+const opposite=()=>side===1?3:1
+let facingPage=null
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const mobile=()=>matchMedia('(max-width:760px)').matches
 function save(){
@@ -1029,6 +1055,31 @@ function change(op,value='',a=0,b=0,continuous=false){
   if(op==='remove')selected=-1
   draw();save()
 }
+// Keep the active canvas and selection handles together. The opposite page
+// only needs new pixels when its content, fonts or aspect ratio changes.
+function drawSpread(height){
+  const open=insidePage()
+  spread.classList.toggle('open',open)
+  facing.hidden=!open
+  facing.style.order=side===1?'-1':'1'
+  pageEl.setAttribute('aria-label',sides[side]+' canvas')
+  const write=frame.querySelector('.writeHere')
+  write.hidden=!open||current().layers.length>0
+  write.setAttribute('aria-label','Add text to '+sides[side].toLowerCase())
+  if(!open){facingPage=null;return}
+  const index=opposite(),page=doc.card.pages[index]
+  otherPage.setAttribute('aria-label',sides[index]+' canvas')
+  const otherWrite=facing.querySelector('.writeHere')
+  otherWrite.hidden=page.layers.length>0
+  otherWrite.setAttribute('aria-label','Add text to '+sides[index].toLowerCase())
+  if(facingPage===page&&otherPage.height===height)return
+  facingPage=page
+  const loading=pendingFonts([page])
+  if(loading.length)Promise.all(loading).then(()=>{
+    if(facingPage===page&&otherPage.height===height)render(otherPage,page,1000,height)
+  },fontError)
+  render(otherPage,page,1000,height)
+}
 function draw(fontsReady=false){
   if(live)textureUpdate()
   else{
@@ -1037,7 +1088,9 @@ function draw(fontsReady=false){
     if(loading.length)Promise.all(loading).then(()=>{
       if(!live&&current()===page)draw(true)
     },fontError)
-    bounds=render(pageEl,page,1000,doc.width===4?1500:1400)
+    const height=doc.width===4?1500:1400
+    drawSpread(height)
+    bounds=render(pageEl,page,1000,height)
   }
   const r=bounds[selected]
   box.hidden=!r
@@ -1047,13 +1100,19 @@ function fit(){
   if(live){sizeBook();return}
   const pad=mobile()?26:innerHeight<781?42:60
   const ratio=doc.width/(doc.width+2)
-  const width=Math.max(1,Math.min(stage.clientWidth-pad,(stage.clientHeight-pad)*ratio))*zoom
-  frame.style.width=width+'px';frame.style.height=width/ratio+'px'
+  const available=(stage.clientWidth-pad)/(insidePage()?2:1)
+  const width=Math.max(1,Math.min(available,(stage.clientHeight-pad)*ratio))*zoom
+  spread.style.setProperty('--pageWidth',width+'px')
+  spread.style.setProperty('--pageHeight',width/ratio+'px')
   $('#percent').textContent=Math.round(zoom*100)+'%'
   $('#minus').disabled=zoom<=.5;$('#plus').disabled=zoom>=2.5
 }
 new ResizeObserver(fit).observe(stage)
-function scaleTo(n){zoom=n;fit();stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2;stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2}
+function centerPage(){
+  stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2
+  stage.scrollLeft=frame.offsetLeft+(frame.offsetWidth-stage.clientWidth)/2
+}
+function scaleTo(n){zoom=n;fit();centerPage()}
 $('#minus').onclick=()=>scaleTo(zoom-.25)
 $('#plus').onclick=()=>scaleTo(zoom+.25)
 $('#fit').onclick=()=>scaleTo(1)
@@ -1065,10 +1124,19 @@ function refresh(){
   })
   draw();fit()
 }
-function go(n){
+function go(n,focusPage=true){
   side=n;selected=-1;lastEdit=''
   if(tool&&tool!=='Templates')showTool(tool)
-  refresh();faceView()
+  refresh()
+  if(focusPage){
+    if(live)faceView()
+    else centerPage()
+  }
+}
+for(const button of $$('.writeHere'))button.onclick=()=>{
+  if(facing.contains(button))go(opposite())
+  if(tool!=='Text')showTool('Text')
+  $('#add').click()
 }
 $('#tabs').innerHTML=sideOrder.map(i=>'<button data-side="'+i+'" onclick="go('+i+')">'+icon(sides[i])+sides[i]+'</button>').join('')
 const tools=['Templates','Text','Artwork','Photos','Colors','Help']
@@ -1166,7 +1234,7 @@ function properties(){
   $$('[data-action]').forEach(b=>b.onclick=()=>{change(b.dataset.action);properties()})
 }
 function position(e){
-  const r=pageEl.getBoundingClientRect()
+  const r=e.currentTarget.getBoundingClientRect()
   return {x:(e.clientX-r.left)*1000/r.width,y:(e.clientY-r.top)*1400/r.height}
 }
 // Hit test the ink of a full-page illustration, leaving the empty paper
@@ -1189,9 +1257,17 @@ function hit(p){
     return l.kind!=='design'||painted(l.value,dx/r.w+.5,dy/r.h+.5)
   })
 }
-pageEl.onpointerdown=e=>{
-  const p=position(e),i=hit(p)
-  if(i<0){selected=-1;draw();if(!['Templates','Colors',''].includes(tool))showTool(mobile()?'':'Templates');return}
+pageEl.onpointerdown=otherPage.onpointerdown=e=>{
+  if(e.button!==0||!e.isPrimary||drag)return
+  const p=position(e),switching=e.currentTarget===otherPage
+  if(switching)go(opposite(),false)
+  const i=hit(p)
+  if(i<0){
+    if(switching)return
+    selected=-1;draw()
+    if(!['Templates','Colors',''].includes(tool))showTool(mobile()?'':'Templates')
+    return
+  }
   selected=i;draw();pageEl.setPointerCapture(e.pointerId)
   drag={p,x:layer().x,y:layer().y,moved:false}
 }
@@ -1200,7 +1276,13 @@ pageEl.onpointermove=e=>{
   pageEl.style.cursor=hit(p)<0?'default':'move'
   if(!drag)return
   const dx=p.x-drag.p.x,dy=p.y-drag.p.y
-  if(!drag.moved){if(Math.hypot(dx,dy)<5)return;record();drag.moved=true}
+  if(!drag.moved){
+    if(Math.hypot(dx,dy)<5)return
+    record()
+    // The facing-page and 3D renderers cache by page identity.
+    doc.card.pages[side]=structuredClone(current())
+    drag.moved=true
+  }
   engine.drag(motionPtr,2,Math.round(drag.x+dx),Math.round(drag.y+dy))
   const coords=new Float64Array(engine.memory.buffer,motionPtr,2)
   layer().x=coords[0];layer().y=coords[1]
@@ -2110,7 +2192,12 @@ window.addEventListener('dragleave',e=>{if(!e.relatedTarget)$('#dropzone').hidde
 window.addEventListener('drop',e=>{
   if(!fileDrag(e))return
   e.preventDefault();$('#dropzone').hidden=true
-  if(!$('dialog').open)importImages(e.dataTransfer.files)
+  if($('dialog').open)return
+  if(live&&step<0){
+    const index=insideFaceAt(e)
+    if(index!==null&&index!==side)go(index,false)
+  }else if(!live&&insidePage()&&facing.contains(e.target))go(opposite(),false)
+  importImages(e.dataTransfer.files)
 })
 document.addEventListener('paste',e=>{
   if($('dialog').open||!e.clipboardData.files.length)return
@@ -2126,7 +2213,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let live=false,playing=false,raf=0,step=-1,orbit=null,leafWidth=1,space=1
 let pose=[0,0,0],guides=[]
 const views=[[0,-13,-5],[164,8,-4],[0,193,-5],[164,8,-4]]
-const textures=['.cover','.inner','.rear','.blankPage'].map(sel=>{
+const textures=['.cover','.inner','.rear','.insideLeft'].map(sel=>{
   const el=canvas(1,1);$(sel).append(el)
   return {el,page:null}
 })
@@ -2160,6 +2247,10 @@ function paintPose(start,end,t){
   scene.style.setProperty('--shadowWidth',w*(1+v[0]/180)+'px')
   scene.style.setProperty('--floor','calc(50% + '+w*(doc.width+2)/doc.width*.49+'px)')
   const deg=Math.round(v[0])
+  if((deg>90)!==scene.classList.contains('open')){
+    scene.classList.toggle('open',deg>90)
+    $('.turnHint').textContent=deg>90?'Tap either inside page to edit · Drag to rotate':'Drag to rotate'
+  }
   if(slider.valueAsNumber!==deg)slider.value=deg
   if($('#degrees').value!==deg+'°')$('#degrees').value=deg+'°'
 }
@@ -2242,7 +2333,7 @@ function toggleStudio(){
     textureUpdate()
     pose=views[side];sizeBook()
     if(side===0)glide([32,-13,-10],900)
-  }else refresh()
+  }else{refresh();centerPage()}
 }
 function faceView(){
   if(!live)return
@@ -2268,16 +2359,40 @@ scene.onpointerdown=e=>{
   if(step>=0||orbit||!e.isPrimary)return
   scene.focus({preventScroll:true})
   stopMotion();scene.setPointerCapture(e.pointerId)
-  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose}
+  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose,moved:false}
 }
 scene.onpointermove=e=>{
   if(orbit?.id!==e.pointerId)return
+  if(!orbit.moved&&Math.hypot(e.clientX-orbit.x,e.clientY-orbit.y)<5)return
+  orbit.moved=true
   const [angle,yaw,pitch]=orbit.start
   const p=[angle,yaw+(e.clientX-orbit.x)*.55,pitch-(e.clientY-orbit.y)*.35]
   paintPose(p,p,1)
 }
 scene.onpointerup=scene.onpointercancel=scene.onlostpointercapture=e=>{
-  if(orbit?.id===e.pointerId)orbit=null
+  if(orbit?.id!==e.pointerId)return
+  const tap=e.type==='pointerup'&&!orbit.moved&&Math.hypot(e.clientX-orbit.x,e.clientY-orbit.y)<5
+  orbit=null
+  if(!tap||step>=0||!live)return
+  const index=insideFaceAt(e)
+  if(index===null)return
+  go(index,false)
+  if(!tool||tool==='Templates')showTool('Text')
+}
+// Use the browser's 3D hit testing only on a tap or file drop, so the
+// canvases never become native drag targets during rotation.
+function insideFaceAt(e){
+  const [opening,yaw]=pose
+  if(opening<1)return null
+  scene.classList.add('picking')
+  const leaf=document.elementFromPoint(e.clientX,e.clientY)
+  scene.classList.remove('picking')
+  // WebKit can hit the hidden reverse surface. Resolve the visible face
+  // from the same hinge and yaw angles used to render each leaf.
+  const rad=Math.PI/180
+  if(leaf===lid&&Math.cos((yaw-opening)*rad)<0)return 3
+  if(leaf===base&&Math.cos(yaw*rad)>0)return 1
+  return null
 }
 scene.onkeydown=e=>{
   if(step>=0||!e.key.startsWith('Arrow'))return
@@ -2303,7 +2418,7 @@ dialog.onclick=e=>{if(e.target===dialog&&e.target.getBoundingClientRect().left>e
 function help(){
   modal('Making a card',`<p>Pick a template, then click a message to edit it. Drag text, artwork and photos on the card. Select the full illustration in Artwork to move or remove it.</p>
   <p>Choose an occasion and theme in Templates, then Shuffle to make a new card. Keep my text carries your words over to each new design. Undo returns to the previous card.</p>
-  <p>Choose Inside left or Inside right to add a message or artwork. Open Colors for paper patterns, spacing and intensity. Uncheck Match inside paper to give each page its own background. Check the spread in 3D before printing.</p>
+  <p>Choose Inside left or Inside right to see both pages. Tap either page to edit it, even in 3D. Use Add text on an empty page or drop a photo onto either side. Open Colors for paper patterns, spacing and intensity. Uncheck Match inside paper to give each page its own background.</p>
   <p>Changes save to this browser as one draft. Choosing a template replaces the card. Use Undo to get it back during this session.</p>
   <hr><h3>Public domain library</h3><p>The <a href="https://www.artic.edu/collection?is_public_domain=1" target="_blank" rel="noopener">Art Institute of Chicago</a> works, original LibreCard illustrations, <a href="https://www.assetpolish.com/licenses/" target="_blank" rel="noopener">AssetPolish</a> stickers, <a href="https://typodermicfonts.com/public-domain/" target="_blank" rel="noopener">Typodermic</a> and <a href="https://pulpweaver.dev/fonts" target="_blank" rel="noopener">Pulpweaver</a> fonts are available under CC0. Use photos you have rights to. Unsupported characters may use your device’s fallback fonts.</p>`)
 }

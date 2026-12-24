@@ -51,6 +51,9 @@ async function paintThumb(el){
 }
 const current=()=>doc.card.pages[side], layer=()=>current().layers[selected]
 const stage=$('#stage'),frame=$('#frame'),panel=$('#panel'),box=$('#selection'),pageEl=$('#page')
+const spread=$('#spread'),facing=$('#facing'),otherPage=$('#otherPage')
+const opposite=()=>side===1?3:1
+let facingPage=null
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const mobile=()=>matchMedia('(max-width:760px)').matches
 function save(){
@@ -96,6 +99,31 @@ function change(op,value='',a=0,b=0,continuous=false){
   if(op==='remove')selected=-1
   draw();save()
 }
+// Keep the active canvas and selection handles together. The opposite page
+// only needs new pixels when its content, fonts or aspect ratio changes.
+function drawSpread(height){
+  const open=insidePage()
+  spread.classList.toggle('open',open)
+  facing.hidden=!open
+  facing.style.order=side===1?'-1':'1'
+  pageEl.setAttribute('aria-label',sides[side]+' canvas')
+  const write=frame.querySelector('.writeHere')
+  write.hidden=!open||current().layers.length>0
+  write.setAttribute('aria-label','Add text to '+sides[side].toLowerCase())
+  if(!open){facingPage=null;return}
+  const index=opposite(),page=doc.card.pages[index]
+  otherPage.setAttribute('aria-label',sides[index]+' canvas')
+  const otherWrite=facing.querySelector('.writeHere')
+  otherWrite.hidden=page.layers.length>0
+  otherWrite.setAttribute('aria-label','Add text to '+sides[index].toLowerCase())
+  if(facingPage===page&&otherPage.height===height)return
+  facingPage=page
+  const loading=pendingFonts([page])
+  if(loading.length)Promise.all(loading).then(()=>{
+    if(facingPage===page&&otherPage.height===height)render(otherPage,page,1000,height)
+  },fontError)
+  render(otherPage,page,1000,height)
+}
 function draw(fontsReady=false){
   if(live)textureUpdate()
   else{
@@ -104,7 +132,9 @@ function draw(fontsReady=false){
     if(loading.length)Promise.all(loading).then(()=>{
       if(!live&&current()===page)draw(true)
     },fontError)
-    bounds=render(pageEl,page,1000,doc.width===4?1500:1400)
+    const height=doc.width===4?1500:1400
+    drawSpread(height)
+    bounds=render(pageEl,page,1000,height)
   }
   const r=bounds[selected]
   box.hidden=!r
@@ -114,13 +144,19 @@ function fit(){
   if(live){sizeBook();return}
   const pad=mobile()?26:innerHeight<781?42:60
   const ratio=doc.width/(doc.width+2)
-  const width=Math.max(1,Math.min(stage.clientWidth-pad,(stage.clientHeight-pad)*ratio))*zoom
-  frame.style.width=width+'px';frame.style.height=width/ratio+'px'
+  const available=(stage.clientWidth-pad)/(insidePage()?2:1)
+  const width=Math.max(1,Math.min(available,(stage.clientHeight-pad)*ratio))*zoom
+  spread.style.setProperty('--pageWidth',width+'px')
+  spread.style.setProperty('--pageHeight',width/ratio+'px')
   $('#percent').textContent=Math.round(zoom*100)+'%'
   $('#minus').disabled=zoom<=.5;$('#plus').disabled=zoom>=2.5
 }
 new ResizeObserver(fit).observe(stage)
-function scaleTo(n){zoom=n;fit();stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2;stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2}
+function centerPage(){
+  stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2
+  stage.scrollLeft=frame.offsetLeft+(frame.offsetWidth-stage.clientWidth)/2
+}
+function scaleTo(n){zoom=n;fit();centerPage()}
 $('#minus').onclick=()=>scaleTo(zoom-.25)
 $('#plus').onclick=()=>scaleTo(zoom+.25)
 $('#fit').onclick=()=>scaleTo(1)
@@ -132,10 +168,19 @@ function refresh(){
   })
   draw();fit()
 }
-function go(n){
+function go(n,focusPage=true){
   side=n;selected=-1;lastEdit=''
   if(tool&&tool!=='Templates')showTool(tool)
-  refresh();faceView()
+  refresh()
+  if(focusPage){
+    if(live)faceView()
+    else centerPage()
+  }
+}
+for(const button of $$('.writeHere'))button.onclick=()=>{
+  if(facing.contains(button))go(opposite())
+  if(tool!=='Text')showTool('Text')
+  $('#add').click()
 }
 $('#tabs').innerHTML=sideOrder.map(i=>'<button data-side="'+i+'" onclick="go('+i+')">'+icon(sides[i])+sides[i]+'</button>').join('')
 const tools=['Templates','Text','Artwork','Photos','Colors','Help']
@@ -233,7 +278,7 @@ function properties(){
   $$('[data-action]').forEach(b=>b.onclick=()=>{change(b.dataset.action);properties()})
 }
 function position(e){
-  const r=pageEl.getBoundingClientRect()
+  const r=e.currentTarget.getBoundingClientRect()
   return {x:(e.clientX-r.left)*1000/r.width,y:(e.clientY-r.top)*1400/r.height}
 }
 // Hit test the ink of a full-page illustration, leaving the empty paper
@@ -256,9 +301,17 @@ function hit(p){
     return l.kind!=='design'||painted(l.value,dx/r.w+.5,dy/r.h+.5)
   })
 }
-pageEl.onpointerdown=e=>{
-  const p=position(e),i=hit(p)
-  if(i<0){selected=-1;draw();if(!['Templates','Colors',''].includes(tool))showTool(mobile()?'':'Templates');return}
+pageEl.onpointerdown=otherPage.onpointerdown=e=>{
+  if(e.button!==0||!e.isPrimary||drag)return
+  const p=position(e),switching=e.currentTarget===otherPage
+  if(switching)go(opposite(),false)
+  const i=hit(p)
+  if(i<0){
+    if(switching)return
+    selected=-1;draw()
+    if(!['Templates','Colors',''].includes(tool))showTool(mobile()?'':'Templates')
+    return
+  }
   selected=i;draw();pageEl.setPointerCapture(e.pointerId)
   drag={p,x:layer().x,y:layer().y,moved:false}
 }
@@ -267,7 +320,13 @@ pageEl.onpointermove=e=>{
   pageEl.style.cursor=hit(p)<0?'default':'move'
   if(!drag)return
   const dx=p.x-drag.p.x,dy=p.y-drag.p.y
-  if(!drag.moved){if(Math.hypot(dx,dy)<5)return;record();drag.moved=true}
+  if(!drag.moved){
+    if(Math.hypot(dx,dy)<5)return
+    record()
+    // The facing-page and 3D renderers cache by page identity.
+    doc.card.pages[side]=structuredClone(current())
+    drag.moved=true
+  }
   engine.drag(motionPtr,2,Math.round(drag.x+dx),Math.round(drag.y+dy))
   const coords=new Float64Array(engine.memory.buffer,motionPtr,2)
   layer().x=coords[0];layer().y=coords[1]

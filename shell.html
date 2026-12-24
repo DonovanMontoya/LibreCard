@@ -22,12 +22,24 @@
   <aside><div class="panelHead"><h1></h1><button id="collapse" aria-label="Close panel"><i data-i="left"></i></button></div><div id="panel"></div></aside>
   <section class="workspace" aria-label="Card editor">
     <div id="tabs" class="row" aria-label="Card side"></div>
-    <div id="stage"><div id="frame"><canvas id="page" aria-label="Card canvas"></canvas><div id="selection" hidden></div></div></div>
+    <div id="stage">
+      <div id="spread">
+        <div id="frame">
+          <canvas id="page" aria-label="Card canvas"></canvas>
+          <div id="selection" hidden></div>
+          <button class="writeHere" hidden><i data-i="plus"></i>Add text</button>
+        </div>
+        <div id="facing" hidden>
+          <canvas id="otherPage"></canvas>
+          <button class="writeHere" hidden><i data-i="plus"></i>Add text</button>
+        </div>
+      </div>
+    </div>
     <div id="studio" hidden>
       <div id="scene" tabindex="0" aria-label="3D card. Drag or press arrow keys to rotate.">
         <div id="book">
           <div id="base" class="leaf"><div class="surface inner"></div><div class="surface reverse rear"></div></div>
-          <div id="lid" class="leaf"><div class="surface cover"></div><div class="surface reverse blankPage"></div></div>
+          <div id="lid" class="leaf"><div class="surface cover"></div><div class="surface reverse insideLeft"></div></div>
         </div>
       </div>
       <div class="turnHint">Drag to rotate</div>
@@ -44,7 +56,7 @@
     </footer>
   </section>
 </main>
-<div id="dropzone" hidden>Drop images to add them to this side</div>
+<div id="dropzone" hidden><span>Drop images onto a page</span></div>
 <div id="toast" role="status" hidden></div>
 <dialog><div id="modal"></div></dialog>
 <div id="sheets"></div><style id="paperStyle"></style>
