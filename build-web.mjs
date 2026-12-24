@@ -8,7 +8,12 @@ import {build} from './build.mjs'
 const base='/librecard'
 const dist=fileURLToPath(new URL('dist',import.meta.url))
 const assets=new Map()
-const html=build(assets,base)
+let html=build(assets,base)
+const revision=process.env.GITHUB_SHA
+if(revision){
+  if(!/^[0-9a-f]{40}$/.test(revision))throw Error('Invalid build revision')
+  html=html.replace('</head>','<meta name="librecard-revision" content="'+revision+'"></head>')
+}
 rmSync(dist,{recursive:true,force:true})
 function save(url,data){
   mkdirSync(dirname(dist+url),{recursive:true})

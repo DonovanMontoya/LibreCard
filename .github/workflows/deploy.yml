@@ -1,0 +1,90 @@
+name: Deploy LibreCard
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: librecard-production-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  WRANGLER_SEND_METRICS: 'false'
+  WRANGLER_HIDE_BANNER: 'true'
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      configured: ${{ steps.access.outputs.configured }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run build:web
+      - name: Check release and Worker configuration
+        run: |
+          grep -Fq "name=\"librecard-revision\" content=\"$GITHUB_SHA\"" dist/librecard/index.html
+          npm exec --offline -- wrangler deploy --dry-run
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: librecard-web-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Check deployment configuration
+        id: access
+        env:
+          CONFIGURED: ${{ secrets.CLOUDFLARE_ACCOUNT_ID != '' && secrets.CLOUDFLARE_API_TOKEN != '' }}
+        run: |
+          echo "configured=$CONFIGURED" >> "$GITHUB_OUTPUT"
+          if [ "$CONFIGURED" != true ]; then
+            echo "::warning::Publishing skipped. Cloudflare Actions secrets are missing."
+            echo "Built $GITHUB_SHA. **Publishing skipped** because Cloudflare Actions secrets are missing." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  publish:
+    needs: build
+    if: needs.build.outputs.configured == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: librecard-web-${{ github.sha }}
+          path: dist/
+      - name: Deploy the verified build
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npm exec --offline -- wrangler deploy
+      - name: Verify public revision
+        run: |
+          url='https://ip-cafe.com/librecard/'
+          for attempt in {1..12}; do
+            if curl -fsSL --compressed --max-time 12 -o "$RUNNER_TEMP/live.html" "$url" &&
+               grep -Fq "name=\"librecard-revision\" content=\"$GITHUB_SHA\"" "$RUNNER_TEMP/live.html"; then
+              echo "Verified [$GITHUB_SHA]($url) on the public site." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::The public site did not serve $GITHUB_SHA."
+          exit 1

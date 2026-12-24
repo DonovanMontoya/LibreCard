@@ -33,7 +33,7 @@ Choose a page and open **Colors**. Pick a paper color, then select one of 23 rep
 
 **Drawings** includes 32 original illustrations and 990 compositions made with 20 layouts and themed vector artwork. Select one to change the scene behind your lettering. **Stickers** has 693 individually movable decorations. Both collections support search and filters.
 
-Select a message, then choose **Text → Browse all 33** to compare fonts. Type a sample or filter by style. The preview phrase stays in the browser and only the font choice is applied to the message.
+Select a message, then open **Text → Font**. The field shows the current typeface. Select it to compare your message in all 33 fonts. Type a sample or filter by style. The preview phrase stays in the browser and only the font choice is applied to the message.
 
 ## 3D preview
 
@@ -71,12 +71,11 @@ The tests save screenshots and print PDFs in .checks. They do not send jobs to a
 
 ## Hosting
 
-The site at https://ip-cafe.com/librecard/ is a set of static files on Cloudflare Workers. `npm run build:web` writes it to dist/librecard with every URL under `/librecard`, and `wrangler.jsonc` routes only that path to it. Cloudflare Workers Builds runs these two commands on each push to `main`, so merging publishes the site.
+The [Deploy LibreCard workflow](.github/workflows/deploy.yml) runs on pushes to `main` and can also be started manually from GitHub Actions on that branch. It builds the static site under `dist/librecard`, validates the Cloudflare configuration with Wrangler and saves the resulting `dist` directory as a downloadable artifact for seven days.
 
-    npm run build:web
-    npx wrangler deploy
+Publishing to https://ip-cafe.com/librecard/ depends on two [GitHub Actions repository secrets](https://github.com/DonovanMontoya/LibreCard/settings/secrets/actions). `CLOUDFLARE_ACCOUNT_ID` identifies the account that owns the Worker. `CLOUDFLARE_API_TOKEN` uses the Edit Cloudflare Workers permissions scoped to that account and the ip-cafe.com zone. See [Cloudflare’s GitHub Actions instructions](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/).
 
-Run them locally after `npx wrangler login` to publish by hand.
+If either secret is absent the summary flags the skipped deployment. With both present the publish job deploys the verified artifact to the existing `librecard` Worker, then checks the public HTML for the exact commit SHA. Use one automatic publisher per Worker to avoid racing deployments. A manual run on `main` publishes its current head without another commit.
 
 ## Public domain assets
 
