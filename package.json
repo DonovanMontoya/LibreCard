@@ -4,6 +4,7 @@
   "scripts": {
     "start": "node librecard-serve.mjs",
     "build": "node build.mjs",
+    "build:web": "node build-web.mjs",
     "test": "node verify.mjs && node verify-library.mjs && node verify-web.mjs && node verify-themes.mjs && node verify-orbit.mjs"
   },
   "devDependencies": {

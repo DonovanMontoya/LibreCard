@@ -11,14 +11,15 @@ function verified(name,hash){
   return data
 }
 // Without an asset map the build is a portable, fully offline HTML file.
-// The server uses the same inputs, keeping only explicit, versioned URLs.
-export function build(assets){
+// The server and the hosted site use the same inputs, keeping only explicit,
+// versioned URLs. The hosted site passes the path it is served under as base.
+export function build(assets,base=''){
   const fonts=catalog('fonts'),works=catalog('artwork')
   for(const list of [fonts,works]){
     if(new Set(list.map(item=>item.id)).size!==list.length)throw Error('Repeated asset ID')
   }
   function asset(name,data,type){
-    const url='/assets/'+digest(data).slice(0,24)+'/'+name
+    const url=base+'/assets/'+digest(data).slice(0,24)+'/'+name
     assets.set(url,{data,type})
     return url
   }
