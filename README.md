@@ -63,6 +63,15 @@ The load benchmark needs a running server. It simulates an 8 Mbps download with 
 
 The tests save screenshots and print PDFs in .checks. They do not send jobs to a printer. The library tests run offline in desktop and mobile layouts. The benchmark measures the Blood pose loop, text edit calls including serialization, and animation callback timing through a full tour in headless Edge. Callback timing depends on device and browser and does not measure physical display refresh.
 
+## Hosting
+
+The site at https://ip-cafe.com/librecard/ is a set of static files on Cloudflare Workers. `npm run build:web` writes it to dist/librecard with every URL under `/librecard`, and `wrangler.jsonc` routes only that path to it. Cloudflare Workers Builds runs these two commands on each push to `main`, so merging publishes the site.
+
+    npm run build:web
+    npx wrangler deploy
+
+Run them locally after `npx wrangler login` to publish by hand.
+
 ## Public domain assets
 
 The original LibreCard illustrations and decorative motifs in art.js, scenes.js and collection.blood are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication applies to the original art created for this project. The license text is in fonts/CC0.txt.
