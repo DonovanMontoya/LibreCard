@@ -3,11 +3,12 @@
 .workspace.live{background:radial-gradient(ellipse at 47% 30%,#fafaff,#e9e9f5 88%)}
 .live footer,.live #stage{display:none}
 #studio{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;padding:0 12px 24px}
-#scene{flex:1;min-height:0;width:100%;position:relative;perspective:1550px;cursor:grab;touch-action:none;user-select:none;overflow:clip}
+#scene{flex:1;min-height:0;width:100%;position:relative;perspective:1550px;cursor:grab;touch-action:none;overflow:clip}
+#scene,#scene *{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 #scene:active{cursor:grabbing}
 #scene:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #book,.leaf,.surface{position:absolute;transform-style:preserve-3d}
-#book{left:50%;top:50%;transform-origin:0 0;will-change:transform}
+#book{left:50%;top:50%;transform-origin:0 0;will-change:transform;pointer-events:none}
 .leaf{width:100%;height:100%;top:-50%;transform-origin:left center;will-change:transform}
 .surface{inset:0;background:#fffefa;backface-visibility:hidden;transform:translateZ(.45px);box-shadow:0 0 0 .6px #6c654b44}
 .surface.reverse{transform:rotateY(180deg) translateZ(.45px)}

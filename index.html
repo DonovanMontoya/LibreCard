@@ -167,11 +167,12 @@ body>*:not(#sheets){display:none!important}
 .workspace.live{background:radial-gradient(ellipse at 47% 30%,#fafaff,#e9e9f5 88%)}
 .live footer,.live #stage{display:none}
 #studio{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;padding:0 12px 24px}
-#scene{flex:1;min-height:0;width:100%;position:relative;perspective:1550px;cursor:grab;touch-action:none;user-select:none;overflow:clip}
+#scene{flex:1;min-height:0;width:100%;position:relative;perspective:1550px;cursor:grab;touch-action:none;overflow:clip}
+#scene,#scene *{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 #scene:active{cursor:grabbing}
 #scene:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #book,.leaf,.surface{position:absolute;transform-style:preserve-3d}
-#book{left:50%;top:50%;transform-origin:0 0;will-change:transform}
+#book{left:50%;top:50%;transform-origin:0 0;will-change:transform;pointer-events:none}
 .leaf{width:100%;height:100%;top:-50%;transform-origin:left center;will-change:transform}
 .surface{inset:0;background:#fffefa;backface-visibility:hidden;transform:translateZ(.45px);box-shadow:0 0 0 .6px #6c654b44}
 .surface.reverse{transform:rotateY(180deg) translateZ(.45px)}
@@ -2012,18 +2013,26 @@ slider.oninput=()=>{
   const a=slider.valueAsNumber
   paintPose([a,0,-9],[a,0,-9],1)
 }
+// The scene owns the gesture. Native selection or a canvas drag can
+// otherwise take over during a repeated click-and-drag in WebKit.
+scene.onselectstart=scene.ondragstart=e=>e.preventDefault()
 scene.onpointerdown=e=>{
-  if(step>=0)return
+  if(e.button!==0)return
+  e.preventDefault()
+  if(step>=0||orbit||!e.isPrimary)return
+  scene.focus({preventScroll:true})
   stopMotion();scene.setPointerCapture(e.pointerId)
-  orbit={x:e.clientX,y:e.clientY,start:pose}
+  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose}
 }
 scene.onpointermove=e=>{
-  if(!orbit)return
+  if(orbit?.id!==e.pointerId)return
   const [angle,yaw,pitch]=orbit.start
   const p=[angle,yaw+(e.clientX-orbit.x)*.55,pitch-(e.clientY-orbit.y)*.35]
   paintPose(p,p,1)
 }
-scene.onlostpointercapture=()=>orbit=null
+scene.onpointerup=scene.onpointercancel=scene.onlostpointercapture=e=>{
+  if(orbit?.id===e.pointerId)orbit=null
+}
 scene.onkeydown=e=>{
   if(step>=0||!e.key.startsWith('Arrow'))return
   e.preventDefault();e.stopPropagation();stopMotion()

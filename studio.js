@@ -140,18 +140,26 @@ slider.oninput=()=>{
   const a=slider.valueAsNumber
   paintPose([a,0,-9],[a,0,-9],1)
 }
+// The scene owns the gesture. Native selection or a canvas drag can
+// otherwise take over during a repeated click-and-drag in WebKit.
+scene.onselectstart=scene.ondragstart=e=>e.preventDefault()
 scene.onpointerdown=e=>{
-  if(step>=0)return
+  if(e.button!==0)return
+  e.preventDefault()
+  if(step>=0||orbit||!e.isPrimary)return
+  scene.focus({preventScroll:true})
   stopMotion();scene.setPointerCapture(e.pointerId)
-  orbit={x:e.clientX,y:e.clientY,start:pose}
+  orbit={id:e.pointerId,x:e.clientX,y:e.clientY,start:pose}
 }
 scene.onpointermove=e=>{
-  if(!orbit)return
+  if(orbit?.id!==e.pointerId)return
   const [angle,yaw,pitch]=orbit.start
   const p=[angle,yaw+(e.clientX-orbit.x)*.55,pitch-(e.clientY-orbit.y)*.35]
   paintPose(p,p,1)
 }
-scene.onlostpointercapture=()=>orbit=null
+scene.onpointerup=scene.onpointercancel=scene.onlostpointercapture=e=>{
+  if(orbit?.id===e.pointerId)orbit=null
+}
 scene.onkeydown=e=>{
   if(step>=0||!e.key.startsWith('Arrow'))return
   e.preventDefault();e.stopPropagation();stopMotion()
