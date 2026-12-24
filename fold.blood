@@ -1,0 +1,145 @@
+namespace librecard
+
+// Hot paths use a shared Float64Array and never encode or allocate JSON.
+@export("drag")
+pub fn drag(mut out: [f64], x: f64, y: f64) {
+    if out.len() < 2 { return }
+    out[0] = std.num.clamp(x, 0.0, 1000.0)
+    out[1] = std.num.clamp(y, 0.0, 1400.0)
+}
+
+priv fn smooth(t: f64) -> f64 {
+    let u = std.num.clamp(t, 0.0, 1.0)
+    u * u * (3.0 - 2.0 * u)
+}
+
+// Both leaves extend from the same vertical spine. CSS uses positive z
+// toward the viewer. Center the projected silhouette as the card unfolds.
+priv fn pose(mut out: [f64], opening: f64, yaw: f64, pitch: f64, available: f64) {
+    if out.len() < 10 { return }
+    let angle = std.num.clamp(opening, 0.0, 180.0)
+    let rad = 0.017453292519943295
+    let right = yaw * rad
+    let front = (yaw - angle) * rad
+    let x1 = std.f64.cos(right)
+    let x2 = std.f64.cos(front)
+    let z1 = -std.f64.sin(right)
+    let z2 = -std.f64.sin(front)
+    let lo = std.num.min(0.0, std.num.min(x1, x2))
+    let hi = std.num.max(0.0, std.num.max(x1, x2))
+    let depth = std.num.max(0.0, std.num.max(z1, z2))
+    out[0] = angle
+    out[1] = yaw
+    out[2] = std.num.clamp(pitch, -65.0, 65.0)
+    out[3] = -0.5 * (lo + hi)
+    out[4] = -depth * 0.7
+    out[5] = std.num.min(1.0, available / std.num.max(1.0, hi - lo))
+    out[6] = 0.09 * (1.0 - std.f64.cos(front + 0.45))
+    out[7] = 0.085 * (1.0 - std.f64.cos(right + 0.45))
+    out[8] = 0.48 * (1.0 - smooth(angle / 177.0)) + 0.055
+    out[9] = 0.5 * (depth + std.num.min(0.0, std.num.min(z1, z2)))
+}
+
+@export("animate")
+pub fn animate(mut out: [f64], progress: f64, available: f64) {
+    if out.len() < 16 { return }
+    let t = smooth(progress)
+    let angle = out[10] + (out[13] - out[10]) * t
+    let yaw = out[11] + (out[14] - out[11]) * t
+    let pitch = out[12] + (out[15] - out[12]) * t
+    pose(mut out, angle, yaw, pitch, available)
+}
+
+test "hinge remains centered at front, spread and back" {
+    let v: Vec<f64> = [0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]
+    pose(mut v.items.slice_mut(0,10), 0.0, 0.0, 0.0, 2.0)
+    assert v[3] == -0.5
+    pose(mut v.items.slice_mut(0,10), 180.0, 0.0, 0.0, 1.0)
+    assert v[3] == 0.0
+    assert v[5] == 0.5
+    pose(mut v.items.slice_mut(0,10), 0.0, 180.0, 0.0, 2.0)
+    assert v[3] == 0.5
+    assert smooth(0.5) == 0.5
+    assert smooth(1.5) == 1.0
+}
+
+// A guide pose is the opening, camera yaw and camera pitch in degrees.
+@derive(std.Json)
+priv struct Step {
+    title: str
+    detail: str
+    view: Vec<i64>
+}
+
+priv fn folding_guide(width: i64) -> Vec<Step> {
+    let w: i64 = if width == 4 { 4 } else { 5 }
+    [
+        Step { title: "Print and trim", view: [180, 180, 0],
+            detail: "Print landscape at 100%, double-sided, flipping on the short edge. With the cover on the right, trim at the corner marks to ${w * 2} × ${w + 2} inches." },
+        Step { title: "Find the center", view: [180, 0, -7],
+            detail: "Turn the sheet over left to right. Keep the message upright on the right. Mark the center $w inches from the left edge at the top and bottom." },
+        Step { title: "Bring the edges together", view: [60, 5, -18],
+            detail: "Line up the two center marks with a ruler. For thick paper, score lightly with a blunt tool. Lift the left half and fold it over the message." },
+        Step { title: "Press the fold", view: [0, 0, 0],
+            detail: "Match the corners, then smooth the left crease from the center out. Your finished card measures $w × ${w + 2} inches." }
+    ]
+}
+
+priv fn photo_size(width: i64, height: i64) -> i64 {
+    if width <= 0 || height <= 0 { return 640 }
+    std.num.clamp(840 * std.num.min(width, 1000000) / height, 1, 760)
+}
+
+test "portrait imports fit and guide follows paper size" {
+    assert photo_size(200, 800) == 210
+    assert photo_size(1600, 800) == 760
+    assert folding_guide(4)[0].detail.contains("8 × 6")
+    assert folding_guide(5)[3].detail.contains("5 × 7")
+}
+
+test "every new template has an illustration" {
+    let drawings = plates()
+    assert drawings.len() == 24
+    for card in more_cards() {
+        assert drawings.contains(card.pages[0].layers[0].value)
+    }
+}
+
+// Keyframes are [opening, yaw, pitch, duration in milliseconds].
+priv fn tour() -> Vec<Vec<i64>> {
+    [
+        [50, -14, -13, 800], [121, 33, -15, 1050],
+        [180, 0, 0, 850], [180, 0, 0, 1100],
+        [54, 9, -18, 1150], [0, -13, -5, 950],
+        [0, 193, -5, 1350], [0, -13, -5, 1250]
+    ]
+}
+
+// Arrange one batch together, preserving the aspect ratio of each photo.
+// Input fields are width, height, index and count. Output is x, y and width.
+@export("grid")
+pub fn grid(mut buf: [f64]) {
+    if buf.len() < 4 { return }
+    let w = std.num.max(1.0, buf[0])
+    let h = std.num.max(1.0, buf[1])
+    let index = buf[2]
+    let n = std.num.clamp(buf[3], 1.0, 10000.0)
+    let cols: f64 = 1.0
+    while cols * cols < n { cols += 1.0 }
+    let rows: f64 = 1.0
+    while cols * rows < n { rows += 1.0 }
+    let row: f64 = 0.0
+    while (row + 1.0) * cols <= index && row < rows - 1.0 { row += 1.0 }
+    let count = std.num.min(cols, n - row * cols)
+    buf[0] = 500.0 + (index - row * cols + 0.5 - count / 2.0) * 1000.0 / cols
+    buf[1] = (row + 0.5) * 1400.0 / rows
+    buf[2] = std.num.min(880.0 / cols, 1150.0 / rows * w / h)
+}
+
+test "odd batch centers the final photo" {
+    let v: Vec<f64> = [600.0, 1200.0, 2.0, 3.0]
+    grid(mut v.items.slice_mut(0,4))
+    assert v[0] == 500.0
+    assert v[1] == 1050.0
+    assert v[2] == 287.5
+}

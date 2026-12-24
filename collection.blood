@@ -1,0 +1,168 @@
+namespace librecard
+
+// Original CC0 vector plates. The editor decodes these once, separately
+// from the mutable page data sent on each edit.
+priv fn more_cards() -> Vec<Card> {
+    [
+        design("Party Cat", "Birthday", Cover {
+            art: "Party Cat", paper: "#ffe2bc", title: "Party time!",
+            font: "Gargle", ink: "#833148", y: 219, size: 145
+        }, "Eat cake, make wishes and have a purrfect birthday!"),
+        design("Over the Moon", "Baby", Cover {
+            art: "Over the Moon", paper: "#1e3059", title: "Hello,\nlittle one",
+            font: "Italic", ink: "#ffdf98", y: 1000, size: 153
+        }, "Welcome to the world, little one."),
+        design("Mountains Ahead", "Congrats", Cover {
+            art: "Mountains Ahead", paper: "#f9dec9", title: "Adventure\nawaits",
+            font: "Garamond", ink: "#254264", y: 350, size: 152
+        }, "Here's to your next big adventure!"),
+        design("Just Married", "Wedding", Cover {
+            art: "Just Married", paper: "#f5efe2", title: "Just married",
+            font: "Script", ink: "#84552e", y: 1035, size: 131
+        }, "Wishing you a lifetime of laughter and love."),
+        design("Flower Post", "Thanks", Cover {
+            art: "Flower Post", paper: "#ffdfde", title: "Many thanks",
+            font: "Italic", ink: "#9a2c4f", y: 1140, size: 128
+        }, "Your kindness means so much to me."),
+        design("Snow Friend", "Holiday", Cover {
+            art: "Snow Friend", paper: "#95ccdf", title: "Let it snow",
+            font: "Script", ink: "#144160", y: 244, size: 151
+        }, "Sending you a warm hug on a snowy day."),
+        design("Pumpkin Patch", "Holiday", Cover {
+            art: "Pumpkin Patch", paper: "#392450", title: "Happy\nHalloween",
+            font: "Tall", ink: "#ffcb89", y: 374, size: 163
+        }, "Wishing you a night full of treats!"),
+        design("Lift Off", "Birthday", Cover {
+            art: "Lift Off", paper: "#15244e", title: "Blast off!",
+            font: "Gargle", ink: "#ffcb64", y: 1150, size: 170
+        }, "Have an out-of-this-world birthday!"),
+        design("Together", "Love", Cover {
+            art: "Together", paper: "#f9c3b1", title: "Better\ntogether",
+            font: "Garamond", ink: "#8a2941", y: 349, size: 154
+        }, "Every day is better with you."),
+        design("Little Rainbow", "Baby", Cover {
+            art: "Little Rainbow", paper: "#fff4dd", title: "Welcome\nbaby",
+            font: "Minya", ink: "#58416b", y: 1015, size: 151
+        }, "So much love for your growing family."),
+        design("Slow Morning", "Get well", Cover {
+            art: "Slow Morning", paper: "#cce6d0", title: "Feel better",
+            font: "Script", ink: "#265342", y: 1130, size: 147
+        }, "Rest up and take it one day at a time."),
+        design("Cap Toss", "Congrats", Cover {
+            art: "Cap Toss", paper: "#fce395", title: "Class of 2026",
+            font: "Garamond", ink: "#252b60", y: 1020, size: 119
+        }, "All that hard work paid off. Congratulations, graduate!"),
+        design("Seaside", "Everyday", Cover {
+            art: "Seaside", paper: "#a9d8dc", title: "Thinking\nof you",
+            font: "Italic", ink: "#184869", y: 333, size: 156
+        }, "Sending a little sunshine from my corner of the world."),
+        design("Home Sweet Home", "Congrats", Cover {
+            art: "Home Sweet Home", paper: "#ffdbbb", title: "New home",
+            font: "Garamond", ink: "#753935", y: 288, size: 150
+        }, "May your new place be filled with happy memories."),
+        design("Lucky Clover", "Everyday", Cover {
+            art: "Lucky Clover", paper: "#e9edcc", title: "Good luck!",
+            font: "Minya", ink: "#23584b", y: 1100, size: 139
+        }, "I'm rooting for you all the way!"),
+        design("Berry Sweet", "Birthday", Cover {
+            art: "Berry Sweet", paper: "#ffe1e4", title: "Berry happy\nbirthday",
+            font: "Italic", ink: "#a92245", y: 1055, size: 135
+        }, "May your day be as sweet as you are."),
+        design("Eight Nights", "Holiday", Cover {
+            art: "Eight Nights", paper: "#164471", title: "Happy\nHanukkah",
+            font: "Garamond", ink: "#ffe8ad", y: 314, size: 150
+        }, "Wishing you eight nights of warmth and light."),
+        design("Desert Bloom", "Thanks", Cover {
+            art: "Desert Bloom", paper: "#fbe2c7", title: "Thank you!",
+            font: "Tall", ink: "#853e26", y: 260, size: 163
+        }, "Thank you for helping me grow."),
+        design("Cherry Blossom", "Family", Cover {
+            art: "Cherry Blossom", paper: "#fff1ef", title: "Happy\nMother's Day",
+            font: "Italic", ink: "#983555", y: 690, size: 120
+        }, "Thank you for all the ways you show your love."),
+        design("Fishing Trip", "Family", Cover {
+            art: "Fishing Trip", paper: "#daebea", title: "Happy\nFather's Day",
+            font: "Garamond", ink: "#1e5262", y: 335, size: 127
+        }, "Thanks for the adventures and the quiet moments too."),
+        design("Penguin Pair", "Love", Cover {
+            art: "Penguin Pair", paper: "#c5dfef", title: "Love birds",
+            font: "Script", ink: "#97314e", y: 286, size: 155
+        }, "You make even the coldest days feel warm."),
+        design("Peace Lily", "Sympathy", Cover {
+            art: "Peace Lily", paper: "#e0e4db", title: "With sympathy",
+            font: "Italic", ink: "#364d4a", y: 1105, size: 111
+        }, "Thinking of you and holding you close in my heart."),
+        design("Record Player", "Birthday", Cover {
+            art: "Record Player", paper: "#f6b4a0", title: "You rock!",
+            font: "Gargle", ink: "#332b52", y: 1130, size: 156
+        }, "Here's to another year of great memories. Happy birthday!"),
+        design("Spring Eggs", "Holiday", Cover {
+            art: "Spring Eggs", paper: "#ebdcfc", title: "Happy Easter",
+            font: "Script", ink: "#56407a", y: 351, size: 130
+        }, "Wishing you a beautiful spring and a joyful Easter.")
+    ]
+}
+
+priv fn sparks() -> str {
+    let s = ""
+    for i in 0..14 {
+        let x = if i % 2 == 0 { 4 + (i * 13) % 12 } else { 85 + (i * 13) % 12 }
+        let y = 8 + (i * 47) % 121
+        let color = if i % 3 == 0 { "#ffbe45" } else { "#fff7db" }
+        s.push("<path fill='$color' transform='translate($x $y)' d='M0 -3L.9 -.7L3 0L.9 .7L0 3L-.9 .7L-3 0L-.9 -.7Z'/>")
+    }
+    s
+}
+
+priv fn plates() -> Map<str, str> {
+    let art = Map.new<str, str>()
+    let v0 = sparks()
+    v0.push("<path fill='#e58238' d='M15 110V53L36 68Q50 64 64 68L85 53V110C80 137 20 137 15 110'/><path fill='#e55860' d='M34 69L50 35L66 69'/><path stroke='#fff3ba' stroke-width='4' d='M43 51H57M39 60H61'/><circle cx='50' cy='35' r='5' fill='#198987'/><g stroke='#74362c' fill='none' stroke-width='2.2'><path d='M28 92Q33 83 38 92M62 92Q67 83 72 92M40 104Q44 110 50 103Q56 110 60 104M9 97L21 100M9 106L21 104M79 100L91 97M79 104L91 106'/></g><path fill='#733334' d='M45 98Q50 95 55 98L50 104'/><g fill='#f7ada1'><ellipse cx='30' cy='101' rx='6' ry='4'/><ellipse cx='70' cy='101' rx='6' ry='4'/></g>")
+    art.insert("Party Cat", move v0)
+    let v1 = sparks()
+    v1.push("<path fill='#ffcf77' d='M68 13A34 34 0 1 0 84 62A33 33 0 0 1 68 13'/><path stroke='#855747' stroke-width='2' fill='none' d='M30 47Q34 53 39 47'/><circle fill='#fb967a' cx='29' cy='54' r='3'/><path fill='#a9c8df' d='M8 76Q4 66 18 64Q21 48 37 61Q51 58 53 76Z'/><path fill='#e3eef5' d='M45 79Q46 65 61 69Q70 53 80 70Q93 67 92 79Z'/>")
+    art.insert("Over the Moon", move v1)
+    art.insert("Mountains Ahead", "<circle cx='51' cy='78' r='23' fill='#ee764d'/><path fill='#859493' d='M0 80L16 60L56 110L85 62L100 78V140H0'/><path fill='#456582' d='M0 117L42 62L100 123V140H0'/><path fill='#fff6da' d='M23 87L42 62L64 85L46 79L43 90L36 78'/><path fill='#244661' d='M0 100L29 118L78 80L100 103V140H0'/><path fill='#143748' d='M0 126Q47 102 100 135V140H0'/><path stroke='#254264' stroke-width='1.6' fill='none' d='M62 54q4 -4 8 0q4 -5 8 -2M74 45q4 -4 7 0q4 -5 7 -2'/>")
+    let v3 = sparks()
+    v3.push("<g fill='none' stroke-width='4'><circle stroke='#cc9445' cx='37' cy='62' r='23'/><circle stroke='#e6b461' cx='63' cy='62' r='23'/></g><path fill='#8dc1b3' stroke='#bb9259' stroke-width='1.4' d='M52 30L58 22H70L76 30L64 43Z'/><path fill='none' stroke='white' d='M53 30H75M60 23L64 42L68 23'/><path fill='#66846c' d='M21 91Q1 85 9 66Q21 72 21 91Q10 79 5 93Q12 99 21 91M80 91Q100 85 91 66Q80 72 80 91Q91 79 96 93Q89 99 80 91'/>")
+    art.insert("Just Married", move v3)
+    art.insert("Flower Post", "<path fill='#de795b' d='M10 53L50 20L90 53V92H10Z'/><path stroke='#326947' stroke-width='2' d='M50 80L26 24M50 80L51 21M50 80L77 33'/><path fill='#508363' d='M50 60Q22 55 15 36Q40 34 50 60M53 54Q57 26 90 42Q80 57 53 54'/><g transform='translate(23 26) scale(1)' fill='#ea4258'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(51 20) scale(1.25)' fill='#eda82e'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(76 33) scale(0.98)' fill='#af5985'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(42 42) scale(0.78)' fill='#fff6dd'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><path fill='#fff8e4' d='M10 53L50 74L90 53V94H10'/><path fill='#f9d3a9' d='M10 94L50 66L90 94'/><path fill='#d4434e' d='M50 80Q35 70 45 66Q49 65 50 68Q56 62 59 69Q60 74 50 80'/>")
+    let v5 = sparks()
+    v5.push("<path fill='#e7f6ff' d='M0 116Q53 99 100 119V140H0'/><g stroke='#884936' stroke-width='2.3'><path d='M34 99L7 73M15 80V71M65 100L91 73M81 83L94 82'/></g><circle fill='#fff' cx='50' cy='101' r='29'/><circle fill='#fff' cx='50' cy='65' r='21'/><path fill='#24506e' d='M23 53V48H31V34H68V48H77V53'/><path stroke='#e14843' stroke-width='7' d='M29 81Q50 88 71 81M62 84L72 109'/><path fill='#ff872f' d='M48 65L73 70L48 71'/><path stroke='#234259' stroke-width='5' stroke-dasharray='.1 12' d='M44 62H62M50 96V115'/><path fill='none' stroke='#24506e' stroke-width='1.5' d='M41 73Q50 80 58 73'/>")
+    art.insert("Snow Friend", move v5)
+    let v6 = sparks()
+    v6.push("<path fill='none' stroke='#608650' stroke-width='6' d='M50 87Q59 69 41 67'/><g fill='#eb742c'><ellipse cx='32' cy='102' rx='22' ry='26'/><ellipse cx='68' cy='102' rx='22' ry='26'/></g><ellipse cx='50' cy='103' rx='23' ry='29' fill='#ff922c'/><path fill='#392450' d='M21 99L32 85L42 99M58 99L68 85L79 99M22 106L38 112V107L58 109V114L77 106Q54 141 22 106'/><path fill='#140e29' d='M11 55Q19 54 22 60Q26 54 34 54L28 62L22 66L16 62'/>")
+    art.insert("Pumpkin Patch", move v6)
+    let v7 = sparks()
+    v7.push("<g transform='rotate(32 50 56)'><path fill='#fa9e40' d='M38 79L50 109L62 79'/><path fill='#ffe76d' d='M44 80L50 94L56 80'/><path fill='#ed5142' d='M31 56Q18 66 20 90L38 80H62L80 90Q82 66 68 56'/><path fill='#f6eddc' d='M35 82Q21 37 50 8Q79 37 65 82'/><path fill='#ed5142' d='M35 30Q41 16 50 8Q59 16 65 30'/><circle fill='#405d89' cx='50' cy='52' r='12'/><circle fill='#7acbd5' cx='50' cy='52' r='8'/></g>")
+    art.insert("Lift Off", move v7)
+    art.insert("Together", "<g fill='#b72144'><circle cx='30' cy='104' r='20'/><circle cx='70' cy='111' r='20'/></g><path fill='none' stroke='#2b6548' stroke-width='3' d='M30 98Q36 65 51 61Q65 70 70 104'/><path fill='#3f815d' d='M51 61Q28 39 15 67Q37 77 51 61M51 61Q83 49 84 74Q69 80 51 61'/><path stroke='#ff8f92' stroke-width='4' fill='none' d='M17 104Q16 99 22 95M57 112Q56 107 62 103'/>")
+    let v9 = sparks()
+    v9.push("<g fill='none' stroke-width='8'><path stroke='#dc765f' d='M10 70A40 40 0 0 1 90 70'/><path stroke='#f4a06b' d='M18 70A32 32 0 0 1 82 70'/><path stroke='#f6c551' d='M26 70A24 24 0 0 1 74 70'/><path stroke='#74ae9f' d='M34 70A16 16 0 0 1 66 70'/></g><path fill='#c2dce0' d='M3 77Q1 65 10 66Q19 52 28 67Q39 61 41 77M60 77Q61 65 71 66Q83 48 89 66Q100 62 98 77'/>")
+    art.insert("Little Rainbow", move v9)
+    art.insert("Slow Morning", "<path stroke='#fffdf1' fill='none' stroke-width='3' d='M35 44C20 31 48 27 35 14M51 44C36 31 63 27 51 14'/><ellipse cx='49' cy='92' rx='40' ry='6' fill='#7fae90'/><path stroke='#267967' stroke-width='7' fill='none' d='M70 58Q99 49 89 70Q85 81 66 81'/><path fill='#267967' d='M15 53H75Q76 95 45 95T15 53'/><ellipse cx='45' cy='53' rx='30' ry='6' fill='#f6e3bc'/><ellipse cx='45' cy='54' rx='26' ry='4' fill='#884933'/><path fill='#f9b2a1' d='M45 84C19 66 41 59 45 70C49 59 71 66 45 84'/>")
+    let v11 = sparks()
+    v11.push("<path fill='#364672' d='M24 47H76V74Q50 88 24 74'/><path fill='#202648' d='M4 44L50 21L96 44L50 66Z'/><path stroke='#d28230' stroke-width='2' fill='none' d='M50 44L85 50V76'/><path fill='#d28230' d='M85 67L80 82H90'/><circle cx='50' cy='44' r='4' fill='#f9c957'/>")
+    art.insert("Cap Toss", move v11)
+    art.insert("Seaside", "<circle fill='#ffcd72' cx='69' cy='66' r='16'/><path fill='#447e90' d='M0 77H100V140H0'/><path fill='#fff6d9' d='M10 84L36 50V84M39 61L58 84H39'/><path fill='#ae493d' d='M8 87H59L50 96H18'/><path fill='#58a5ad' d='M0 101Q15 91 28 99T56 99T84 99T112 99V140H0'/><path fill='#f8ddba' d='M0 113Q54 129 100 102V140H0'/><path fill='none' stroke='#fdf8e5' stroke-width='3' d='M0 111Q54 127 100 100'/>")
+    art.insert("Home Sweet Home", "<path fill='#90ac62' d='M0 116Q50 91 100 116V140H0'/><path fill='#fff6da' d='M19 76L50 48L81 76V118H19'/><path fill='#be523f' d='M9 78L50 40L91 78Z'/><path fill='#36595c' d='M39 118V95A11 11 0 0 1 61 95V118M24 87H34V98H24M66 87H76V98H66'/><circle cx='56' cy='102' r='1.7' fill='#f9ce61'/><path fill='#ecb776' d='M39 118L22 140H84L61 118'/>")
+    let v14 = sparks()
+    v14.push("<path fill='none' stroke='#237c53' stroke-width='4' d='M50 51Q50 78 75 90'/><g transform='translate(11 11) scale(.78)' fill='#409b67'><path transform='rotate(0 50 51)' d='M50 52C-8 6 43 3 50 24C57 3 108 6 50 52'/><path transform='rotate(90 50 51)' d='M50 52C-8 6 43 3 50 24C57 3 108 6 50 52'/><path transform='rotate(180 50 51)' d='M50 52C-8 6 43 3 50 24C57 3 108 6 50 52'/><path transform='rotate(270 50 51)' d='M50 52C-8 6 43 3 50 24C57 3 108 6 50 52'/></g>")
+    art.insert("Lucky Clover", move v14)
+    let v15 = sparks()
+    v15.push("<path fill='#e23b4b' d='M50 83C32 78 3 39 23 28Q49 14 77 28C97 39 68 78 50 83'/><path fill='#348456' d='M51 26Q30 8 15 21L37 28L28 43L50 33L70 43L63 28L85 21Q66 11 51 26'/><path stroke='#fadc8d' stroke-width='3' stroke-dasharray='1 12' d='M29 46H75M36 56H70M43 66H64'/>")
+    art.insert("Berry Sweet", move v15)
+    let v16 = sparks()
+    v16.push("<g stroke='#ffcf71' stroke-width='2.6' fill='none'><path d='M10 73Q10 113 50 113T90 73'/><path d='M20 73Q20 107 50 107T80 73'/><path d='M30 73Q30 101 50 101T70 73'/><path d='M40 73Q40 95 50 95T60 73'/><path d='M50 60V124M35 124H65'/></g><path fill='#fff1b3' transform='translate(10 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(20 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(30 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(40 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(50 59)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(60 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(70 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(80 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/><path fill='#fff1b3' transform='translate(90 70)' d='M0 0Q-6 -3 0 -11Q6 -3 0 0'/>")
+    art.insert("Eight Nights", move v16)
+    art.insert("Desert Bloom", "<circle fill='#f59951' cx='68' cy='65' r='22'/><path fill='#cb6846' d='M0 89Q48 116 100 80V140H0'/><path fill='#e8a068' d='M0 139V100Q51 104 100 125V140'/><path stroke='#277365' stroke-width='13' fill='none' d='M45 115V52M45 82Q22 82 22 68V64M45 96Q68 96 68 83V76'/><path stroke='#9cb775' stroke-width='2' d='M45 110V54M22 65V70M68 78V82'/><circle fill='#e33945' cx='45' cy='47' r='6'/>")
+    art.insert("Cherry Blossom", "<path fill='none' stroke='#684443' stroke-width='2' d='M0 10L45 29L60 44M21 18L32 6M100 136L56 111L37 93M80 125L79 103'/><g transform='translate(9 13) scale(1)' fill='#faabbc'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(31 7) scale(0.8)' fill='#f0769c'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(42 28) scale(0.91)' fill='#faabbc'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(59 41) scale(0.63)' fill='#f0769c'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(40 96) scale(0.65)' fill='#faabbc'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(59 111) scale(1)' fill='#f0769c'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(80 106) scale(0.66)' fill='#faabbc'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g><g transform='translate(88 131) scale(1.1)' fill='#f0769c'><ellipse cy='-6' rx='4' ry='7' transform='rotate(0)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(60)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(120)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(180)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(240)'/><ellipse cy='-6' rx='4' ry='7' transform='rotate(300)'/><circle r='3.8' fill='#ffc554'/></g>")
+    art.insert("Fishing Trip", "<path fill='#4092a3' d='M0 65Q13 57 26 65T52 65T78 65T104 65V140H0'/><path fill='#e47152' d='M18 98Q44 66 72 93L92 80V116L72 102Q44 130 18 98'/><path fill='#ffc46c' d='M36 84L53 73L60 86M44 114L60 121L56 110'/><circle fill='#123852' cx='33' cy='96' r='3'/><g stroke='#bce4e3' fill='none'><circle cx='14' cy='89' r='3'/><circle cx='21' cy='78' r='4'/><circle cx='11' cy='74' r='2'/></g>")
+    let v20 = sparks()
+    v20.push("<path fill='#f4fcff' d='M0 116Q50 102 100 116V140H0'/><g transform='translate(30 90) rotate(-8)'><ellipse rx='19' ry='32' fill='#243553'/><ellipse cy='8' rx='15' ry='22' fill='#fff7f6'/><circle cx='-6' cy='-16' r='2' fill='white'/><circle cx='6' cy='-16' r='2' fill='white'/><path fill='#f8af42' d='M-5 -12H5L0 -5M-16 31L-5 26V32M16 31L5 26V32'/></g><g transform='translate(70 90) rotate(8)'><ellipse rx='19' ry='32' fill='#243553'/><ellipse cy='8' rx='15' ry='22' fill='#fff7f6'/><circle cx='-6' cy='-16' r='2' fill='white'/><circle cx='6' cy='-16' r='2' fill='white'/><path fill='#f8af42' d='M-5 -12H5L0 -5M-16 31L-5 26V32M16 31L5 26V32'/></g><path fill='#d74154' d='M50 63C19 40 43 35 50 46C57 35 81 40 50 63'/>")
+    art.insert("Penguin Pair", move v20)
+    art.insert("Peace Lily", "<path fill='#407365' d='M49 93Q45 63 79 48Q76 83 49 93M49 93Q48 64 22 62Q19 86 49 93'/><path stroke='#367258' stroke-width='2' d='M49 93L45 41'/><path fill='#fffbee' d='M46 55Q20 49 32 15Q63 20 65 37Q65 50 46 55'/><path stroke='#dab159' stroke-width='4' d='M48 46L43 29'/>")
+    art.insert("Record Player", "<rect fill='#fae3b0' x='7' y='15' width='86' height='79' rx='6'/><circle fill='#2f294a' cx='45' cy='54' r='33'/><g fill='none' stroke='#635779' stroke-width='.7'><circle cx='45' cy='54' r='29'/><circle cx='45' cy='54' r='26'/><circle cx='45' cy='54' r='23'/></g><circle fill='#f76c63' cx='45' cy='54' r='13'/><circle fill='#fbe9bb' cx='45' cy='54' r='3'/><path stroke='#9892ac' stroke-width='4' fill='none' d='M84 27V63L63 80'/><circle fill='#56516c' cx='84' cy='27' r='6'/>")
+    art.insert("Spring Eggs", "<path fill='#97c981' d='M0 111Q50 95 100 111V140H0'/><g transform='translate(24 99) rotate(-16)'><path fill='#f28c95' d='M-18 6C-18 -36 18 -36 18 6C18 35 -18 35 -18 6'/><path fill='none' stroke='#fff' stroke-width='3' d='M-17 0L-9 5L0 0L9 5L17 0M-14 -8H14M-15 13H15'/></g><g transform='translate(50 88) rotate(0)'><path fill='#ffe78a' d='M-18 6C-18 -36 18 -36 18 6C18 35 -18 35 -18 6'/><path fill='none' stroke='#fff' stroke-width='3' d='M-17 0L-9 5L0 0L9 5L17 0M-14 -8H14M-15 13H15'/></g><g transform='translate(76 99) rotate(16)'><path fill='#7ebdee' d='M-18 6C-18 -36 18 -36 18 6C18 35 -18 35 -18 6'/><path fill='none' stroke='#fff' stroke-width='3' d='M-17 0L-9 5L0 0L9 5L17 0M-14 -8H14M-15 13H15'/></g><path fill='#67a276' d='M0 108L19 124L20 110L36 125L46 112L57 126L67 113L72 126L92 110L91 123L100 118V140H0'/>")
+    art
+}

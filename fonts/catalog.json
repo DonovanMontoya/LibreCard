@@ -1,0 +1,299 @@
+[
+  {
+    "id": "Script",
+    "file": "cutiful",
+    "name": "Cutiful",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "A43A76D46D7F3A6A5013E64F1671BA952D54EDFF0FB789A297E914D53119D997"
+  },
+  {
+    "id": "Deftone",
+    "file": "Deftone Stylus",
+    "name": "Deftone Stylus",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "70A6721B9B1EB891C3E5EB4EFC14F628A95D80928058229F2F0CF8964E33B836"
+  },
+  {
+    "id": "Cretino",
+    "file": "Cretino",
+    "name": "Cretino",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "4EB63C88758C813F44DD4AF7698EA6C404A3A63915731F7DDBA93D1E307D584B"
+  },
+  {
+    "id": "Jingopop",
+    "file": "Jingopop",
+    "name": "Jingopop",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "2D1265AC815E3B8EE2C8FF1278D4995B13867D9AC9FE2AD2AF1E3DFBAC2F751D"
+  },
+  {
+    "id": "StillTime",
+    "file": "Still Time",
+    "name": "Still Time",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "15C5096CE1BC419711375E48175DF114E915DBBD34F162ABDC0F80A67382979C"
+  },
+  {
+    "id": "SloeGin",
+    "file": "Sloe Gin Rickey",
+    "name": "Sloe Gin Rickey",
+    "style": "Script",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "4F6A3B8944732EA10001BF84E527F111B387C61BF852A6B13D1BEAAB66775E4C"
+  },
+  {
+    "id": "Gargle",
+    "file": "Gargle Bd",
+    "name": "Gargle Bold",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "700D3DFE5A069A7CE7D068EE02BBAD65529A97746CA1202F9821F7DBBF5CC06C"
+  },
+  {
+    "id": "Tall",
+    "file": "Stereofidelic",
+    "name": "Stereofidelic",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "BDE2131E1A0DA699A55FFE9535387D15D10D8BB1F55E3E79A18462780575C8BA"
+  },
+  {
+    "id": "Primer",
+    "file": "Primer Print Bold",
+    "name": "Primer Print Bold",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "0F2778062F8F423F4369DF73264DB69B6EB223B3B19A2431E0E3FB3DF3158ABB"
+  },
+  {
+    "id": "Minya",
+    "file": "Minya Nouvelle Bd",
+    "name": "Minya Nouvelle",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "5A5866BA2FAB059965B812838C94F2FD7A0FF7CCC756E01E8CCC2A4AC916DE83"
+  },
+  {
+    "id": "Jandles",
+    "file": "Jandles",
+    "name": "Jandles",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "A7B57392F7EED2BEA6B7C2B276C6CDF13ADF2459493B1CADDE701F2D289DB234"
+  },
+  {
+    "id": "Foo",
+    "file": "Foo",
+    "name": "Foo",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "D6CF3C23827864DE84DE01D5F0E0621EB6D2709258312E788AB659BE5F8F04A9"
+  },
+  {
+    "id": "Sybil",
+    "file": "Sybil Green",
+    "name": "Sybil Green",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "F1CE5FB70CE51AB36B189A0FD02609859AFFEEC5953C84DD37D765E912294D03"
+  },
+  {
+    "id": "Snow",
+    "file": "Almonte Snow",
+    "name": "Almonte Snow",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "EED0A11B985850487FAA08B9A8C944A49D4F22B288FFF032CC0A479E20887A3C"
+  },
+  {
+    "id": "Huxtable",
+    "file": "Huxtable",
+    "name": "Huxtable",
+    "style": "Playful",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "F33B7AA2C3B66680B2804C3921E32B1586507057AC9B782677389C050765130C"
+  },
+  {
+    "id": "Garamond",
+    "file": "PulpweaverGaramond-Bold",
+    "name": "Garamond",
+    "style": "Serif",
+    "source": "Pulpweaver",
+    "license": "CC0-1.0",
+    "sha256": "CAAD713669D3FD61FC32D440F1393765EC913D86BE773B907BD74F3F18439343"
+  },
+  {
+    "id": "Italic",
+    "file": "PulpweaverGaramond-BoldItalic",
+    "name": "Garamond Italic",
+    "style": "Serif",
+    "source": "Pulpweaver",
+    "license": "CC0-1.0",
+    "sha256": "3767E0A7378A387B55F71CBB7E9BCC26C9035EE3C64C68BC104BEBCDCA11C052"
+  },
+  {
+    "id": "CreditValley",
+    "file": "Credit Valley",
+    "name": "Credit Valley",
+    "style": "Serif",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "4897B02742C8C3147068AAE028C6EC323225C64727249909B4335314B6ECB46F"
+  },
+  {
+    "id": "Berylium",
+    "file": "Berylium Bd",
+    "name": "Berylium Bold",
+    "style": "Serif",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "08F6BCD978BD855490B706691EF9E2994E18551594CD76C9F6F610742AA77C1F"
+  },
+  {
+    "id": "Effloresce",
+    "file": "Effloresce Bd",
+    "name": "Effloresce Bold",
+    "style": "Serif",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "742D8C4B85C4CC809FB7C2776AEE7169749ED46CC4CCA27B804323EEEDE342F9"
+  },
+  {
+    "id": "Goodfish",
+    "file": "Goodfish Bd It",
+    "name": "Goodfish Italic",
+    "style": "Serif",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "1BEDDDB607ADF70F3C51BC3CDD9B2993A1908100D1712A9C8717250965A2F5D0"
+  },
+  {
+    "id": "Kingsbridge",
+    "file": "Kingsbridge Bk",
+    "name": "Kingsbridge Black",
+    "style": "Serif",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "E0931D089208C1B238F9ED98B39C776AC9ADB0DA4D66615AB0EAD40BD1360855"
+  },
+  {
+    "id": "Sans",
+    "file": "PulpweaverSans-Regular",
+    "name": "Pulpweaver Sans",
+    "style": "Sans",
+    "source": "Pulpweaver",
+    "license": "CC0-1.0",
+    "sha256": "00A53B2F0A809763240EDC923761B2A29BFECCA77EE93751DD02A1015F79A5E7"
+  },
+  {
+    "id": "Medium",
+    "file": "PulpweaverSans-SemiBold",
+    "name": "Sans Semibold",
+    "style": "Sans",
+    "source": "Pulpweaver",
+    "license": "CC0-1.0",
+    "sha256": "608D6539E1ACF70E903401BA53B8B72D17C9949D2DAF05CC1D624BBFB392DBCA"
+  },
+  {
+    "id": "BlueHighway",
+    "file": "Blue Highway Rg",
+    "name": "Blue Highway",
+    "style": "Sans",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "3E6F40CA8A1485CAD2ADB5B01F1DA33F37272035D5C0E8775F88AECB4B6A8316"
+  },
+  {
+    "id": "DreamOrphans",
+    "file": "Dream Orphans Bd",
+    "name": "Dream Orphans",
+    "style": "Sans",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "A95BFEBA17B957185A5DAE7785E7250499BD051FC6CE98A819D6150D8BEDCB4F"
+  },
+  {
+    "id": "Athabasca",
+    "file": "Athabasca Rg",
+    "name": "Athabasca",
+    "style": "Sans",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "A80D5E23F13A7A62DA0CF0301068FC6FD4474F68269258F4247615B86014FDE5"
+  },
+  {
+    "id": "Goldsaber",
+    "file": "Goldsaber",
+    "name": "Goldsaber",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "479E0D4CE69BEEECC59A51A3DCA3FAC447DE0CAF1B16EFF11928F138DF9A4731"
+  },
+  {
+    "id": "Guanine",
+    "file": "Guanine",
+    "name": "Guanine",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "C04D700914DF3A2CAB15A04FF8B7031811EB213E9D385D9FD4336710843493CF"
+  },
+  {
+    "id": "Edmunds",
+    "file": "Edmunds",
+    "name": "Edmunds",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "A96630BF2F8E0CE87F8611630CF256DC540D404344FCB82D425376B74DE642D6"
+  },
+  {
+    "id": "Dacquoise",
+    "file": "Dacquoise",
+    "name": "Dacquoise",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "AA47E3F7E28D8351AEA19592B5C52453DBDB30B8BACF7BF9F8CFF8BBBA8E2A89"
+  },
+  {
+    "id": "Vanilla",
+    "file": "Vanilla Whale",
+    "name": "Vanilla Whale",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "21A5BE7D1193C85734D53341F5CA1BAC6112088E9B8691BF1D4DEACBBA7DBBAE"
+  },
+  {
+    "id": "Husky",
+    "file": "Husky Stash",
+    "name": "Husky Stash",
+    "style": "Display",
+    "source": "Typodermic",
+    "license": "CC0-1.0",
+    "sha256": "3A9BDA349C7022F4E68E1926262B79C81DEEBCDD812751B287EB4758E30F1388"
+  }
+]

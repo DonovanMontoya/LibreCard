@@ -1,0 +1,143 @@
+namespace librecard
+
+// Each theme is a curated set of compatible elements, independent of the
+// occasion. Stable motif IDs refer to the CC0 source manifest in motifs/.
+// Name | motifs | occasions | scenes | palettes | typefaces
+priv fn themes() -> Vec<str> {
+    [
+        "Party time|p1 p0 p2 p6 p8 p11 p28 p30 p47 p52 p55 p57 p60 p63 p66 q1 p26 p31|Birthday Congrats Invitation New-Year|7 0 17 3 1 12 14 19|0 1 3 5 8 11 14|Gargle Tall Minya Jandles",
+        "Wild friends|a2 a3 a4 a10 a11 a12 a13 a14 a15 a17 a18 a20 a31 a36 a52 a66 a79 a85|Birthday Baby Friendship Everyday Get-well|2 0 3 15 8 5 12 19|0 2 4 5 7 12 15|Gargle Minya Tall Primer",
+        "Ocean|a6 a24 a25 a26 a27 a28 a37 a39 a48 a50 a58 a65 a72 a73 t16 t22 n22 n23|Birthday Everyday Thanks Friendship Bon-voyage Baby|9 5 6 1 12 14 19|2 6 8 10 13 16|Gargle Script Italic Garamond",
+        "Flower market|n1 n4 n32 n53 n60 p17 g20 g17 g15 g23 g58 g109 g117 n6 e4 e57|Thanks Love Family Wedding Birthday Anniversary Sympathy|15 2 8 1 5 13 14|1 2 4 7 9 12 15|Italic Garamond Script Goodfish",
+        "Winter|w0 w1 w2 w3 w4 w6 w7 w8 w9 a7 a43 a46 t47 n19 n26 n89|Holiday New-Year Birthday Everyday|10 4 13 1 8 11 15|6 7 9 10 13 17 18|Italic Garamond Minya Script",
+        "Christmas|x1 x2 x3 x4 x5 x6 x7 x8 x9 w0 w5 w6 w7 w8 w9 a76|Christmas Holiday|10 8 15 13 1 7 4|7 9 10 17 18|Garamond Script Minya Italic",
+        "Sweet treats|b1 b2 b3 b4 b5 b6 b7 b9 b10 b11 p8 p11 p63 f38 f13 n7|Birthday Thanks Love Friendship Invitation|3 13 0 7 1 11 19|0 1 3 5 8 11 15|Script Gargle Minya Tall",
+        "Night sky|n8 n18 n19 n29 n39 n42 n86 e1 e20 e76 t29 p5 p13 p52 h11 s2|Birthday Baby Congrats Love Graduation New-Year|4 17 5 16 12 11|6 9 10 13 14 17|Garamond Italic Tall Gargle",
+        "Happy trails|t3 t4 t5 t7 t8 t10 t26 t30 t36 t41 t47 t52 t53 e14 e15 j3 j5 j18|Bon-voyage Retirement Birthday Congrats Family Graduation|16 6 11 5 2 0|2 4 6 7 8 12 16|Tall Garamond Minya BlueHighway",
+        "Love notes|s3 s1 s20 s21 p17 p34 p61 e17 e23 e26 m6 q8 q20 s7 v5 n1|Love Anniversary Wedding Friendship|1 8 15 3 6 13 14|1 3 5 9 11 15 18|Script Italic Garamond Cretino",
+        "Haunted|h0 h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 a42 n8 n72|Halloween Invitation|18 4 12 0 7 19|4 6 9 11 14 19|Gargle Tall Minya Foo",
+        "Tea break|e8 e7 e9 e45 e55 f0 f1 f10 f40 f43 m4 b0 b1 b3 b7 w1|Get-well Thanks Friendship Everyday Invitation|13 3 11 1 8 19|0 2 4 5 7 12 15|Minya Garamond Italic Script",
+        "Rainbow nursery|e2 e0 e1 e21 e32 e40 e67 e79 p33 a3 a4 a11 a17 a35 a70 n8|Baby Birthday|5 3 1 0 14 8 19|1 2 3 5 8 15|Gargle Minya Italic Primer",
+        "Garden club|g0 g1 g4 g7 g10 g11 g12 g13 g14 g16 g18 g19 g20 g23 g36 g57 n3 n31|Thanks Birthday Get-well Family New-home Retirement|2 8 15 13 19 11|0 2 4 7 12 15|Garamond Italic Minya Script",
+        "Postcards|t0 t1 t6 t7 t9 t10 t20 t21 t28 t30 t39 t44 t48 t54 j0 j4 e70 s7|Bon-voyage Everyday Friendship Retirement Graduation|6 11 16 0 14 19|0 2 4 6 8 13 16|Tall Italic Script Garamond",
+        "Shore leave|t2 t11 t13 t14 t15 t16 t17 t18 t22 t23 t24 t27 t40 t46 t50 t57 j9 j10|Bon-voyage Birthday Retirement Everyday Invitation|9 6 11 0 14 5|0 2 6 8 13 16|Gargle Tall Script Italic",
+        "Furry pals|a0 a1 a4 a15 a17 a31 a36 a38 a66 a70 a71 a79 a81 a85 a86 v22|Birthday Friendship Get-well Thanks Love|0 3 11 14 12 2 19|0 1 3 4 5 8 15|Gargle Minya Tall Jandles",
+        "Songbirds|a8 a21 a22 a23 a32 a41 a43 a61 a63 a74 a75 a88 n43 n69 g16 g57|Everyday Birthday Thanks Family Love|2 8 5 15 11 14|1 2 4 5 7 12 16|Italic Garamond Script Minya",
+        "School days|l0 l1 l2 l3 l4 l5 l6 l9 l10 l13 l15 l17 l22 l28 c2 c5 e12 v6|Graduation Thanks Congrats School|0 3 11 12 19 6|0 2 3 6 8 10 16|Gargle Tall Garamond BlueHighway",
+        "Grand occasion|p3 p4 p5 p7 p10 p12 p14 p26 p37 p46 p50 p54 p57 p58 p62 p67|Congrats New-Year Anniversary Wedding Retirement|17 7 4 1 5 15|6 7 9 10 13 14 18|Garamond Italic Script Tall",
+        "Autumn|n5 n9 n30 n55 n68 n78 n89 a2 a15 a38 a43 g14 g23 b9 w1 e35|Thanksgiving Family Birthday Thanks Everyday|2 13 8 15 16 11|0 4 7 9 12 19|Garamond Italic Minya Script",
+        "Creative studio|c2 c5 e24 e25 e26 e36 e41 e57 e59 e62 e63 e67 e70 t54 v1 v38|Birthday Congrats Friendship Thanks School|3 12 11 19 7 0|0 1 2 3 5 11 14|Gargle Minya Tall Primer",
+        "Showtime|p9 p26 p27 p40 p43 p45 p50 p53 p54 p64 e22 e30 e37 e65 s8 c34|Birthday Invitation Congrats New-Year|17 12 7 0 4 11|3 6 9 11 14 19|Tall Gargle Minya Jandles",
+        "Good sports|r0 r1 r3 r4 r5 r6 r10 r11 r13 r15 r17 r23 p3 p14 e13 e38|Birthday Congrats Family Friendship|0 12 3 7 11 19|0 2 3 6 8 10 14|Tall Gargle Primer BlueHighway",
+        "Home comforts|e16 e47 e49 e51 e53 e55 e57 e67 e68 w4 g7 g15 p32 c9 f1 e6|New-home Family Thanks Everyday|13 1 8 3 11 15|1 2 4 7 12 15|Italic Garamond Script Minya",
+        "Quiet moments|m1 m2 m4 m5 m6 m7 n25 n40 n65 n92 e35 e45 e47 e55 n8 e26|Get-well Everyday Sympathy Thanks|5 8 15 13 1 16|2 7 10 12 13 15|Garamond Italic Script Goodfish",
+        "Picnic|t26 t55 e33 e48 e10 n7 f2 f3 f8 f9 f24 f31 f33 f35 f38 f43|Birthday Friendship Everyday Invitation Thanks|13 3 2 0 19 11|0 1 2 4 5 8 12|Gargle Minya Script Tall",
+        "Forest floor|n5 n9 n37 n40 n46 n65 n68 n70 n85 n89 a2 a14 a15 a38 a43 a80|Birthday Get-well Thanks Everyday Family|2 16 8 15 5 13|2 4 6 7 12 17|Minya Garamond Italic Tall",
+        "Spring|n1 n4 n6 n32 n44 a4 a8 a9 a29 a33 g16 g17 g18 g19 g20 e2|Easter Birthday Baby Thanks Family|2 15 8 3 1 14|0 1 2 5 8 15|Script Italic Minya Gargle",
+        "Little wonders|a9 a29 a30 a33 a35 a44 a47 a54 a60 n4 n45 n86 g17 g18 g19 n90|Birthday School Everyday Friendship|2 0 3 12 15 19|0 1 2 3 4 12|Gargle Minya Tall Primer"
+    ]
+}
+
+// Paper, lettering, primary accent, secondary accent and highlight.
+priv fn palettes() -> Vec<str> {
+    [
+        "fff0cb 762a31 ef583e 177f77 ffb52c", "ffdfeb 84284f eb5280 9f77bd fff6d7",
+        "d8f1dd 154d48 168677 f59773 fff1a3", "f2dfff 502379 9052db f6696d ffd762",
+        "ffdfbd 783321 cd552a 527555 ffab37", "ffefa6 563054 fb785a 488bbb fffcf2",
+        "163562 fff2c4 438ddb f98672 ffd35c", "15473f fff1cc 56b496 ec735c f4c76c",
+        "c8edfa 133f76 378acc f36c53 ffdb71", "692345 ffe9cc c64f61 e998a1 f9c167",
+        "24385c fff6e2 7097bf 9ad7cf f3bf70", "ffd2c3 8c2048 f04a72 794289 ffe594",
+        "f3efd8 344931 679454 da7851 e9b647", "086079 fff9df 35a4ba 76d1bc ffd387",
+        "382257 ffe5a1 9859d3 ff6e7b fcc559", "fff2ee 603e59 d7808d 76a699 f1b354",
+        "d4f3ee 114b6a 1d99a6 f37353 fff9d9", "143247 fff9da 277577 d86252 f0bc59",
+        "9c2036 fff2d6 d85258 298469 f8d574", "482439 ffd89d e0672c 9a6599 f4ac39"
+    ]
+}
+
+// Occasion | alternate cover lines | alternate inside messages
+priv fn greetings() -> Vec<str> {
+    [
+        "Birthday|Happy\nBirthday!~Make a wish!~Your day!~Birthday\nwishes|Here’s to another year of adventures together.\nHappy birthday!~I hope today brings you everything you wished for.~I’m so glad you were born.\nHappy birthday!",
+        "Holiday|Happy\nHolidays~Season’s\ngreetings~Warm wishes|Wishing you a peaceful season and a wonderful new year.~Sending love and a little holiday magic your way.",
+        "Christmas|Merry\nChristmas~Christmas\ncheer~Joy to you|Merry Christmas to you and everyone you love.~May your Christmas be merry, bright and full of laughter.",
+        "Halloween|Happy\nHalloween~Boo!~Trick or\ntreat|Here’s to a night of spooky surprises and plenty of treats!~Wishing you a frightfully fun Halloween!",
+        "Easter|Happy Easter~Easter joy~Hello, spring|Wishing you a bright and beautiful Easter.~Sending you sunshine and love this Easter.",
+        "Thanksgiving|So thankful~Happy\nThanksgiving~Grateful|The best part of Thanksgiving is sharing it with you.~Giving thanks for you today and always.",
+        "New-Year|Happy\nNew Year!~New beginnings~Cheers!|Here’s to the stories we’ll tell this time next year.~May the year ahead bring you joy.",
+        "Thanks|Thank you~Many thanks~So grateful|Your kindness made my day. Thank you!~It meant more than you know. I’m so grateful.~Thank you for showing up when I needed you.",
+        "Everyday|Hello there~Thinking\nof you~Just a note|Something reminded me of you today, and I had to say hello.~Sending a little sunshine your way.~Wish we could catch up in person. I miss you!",
+        "Love|Love you~My favorite\nperson~Be mine|My favorite part of every day is the time I spend with you.~You make the little things feel special. I love you.",
+        "Anniversary|Happy\nAnniversary~Still us~Another year|Here’s to the memories behind us and the ones yet to come.~I’d choose you all over again. Happy anniversary!",
+        "Wedding|Just married~To you two~With love|Wishing you a lifetime of ordinary days made wonderful together.~So happy to celebrate your wedding day with you.",
+        "Congrats|You did it!~So proud!~Way to go!|You worked so hard for this. Congratulations!~What wonderful news. I’m cheering you on!",
+        "Graduation|You did it!~Hats off!~Congrats,\ngrad!|You earned every bit of this. Happy graduation!~I can’t wait to see where you go next. Congratulations, graduate!",
+        "School|You’ve got\nthis!~New chapter~Shine bright|Wishing you a school year full of new friends and big ideas.~Have fun exploring everything this year has in store.",
+        "Family|With love~Love you!~For you|I’m grateful for the memories we share and the ones still to come.~Thank you for making me feel at home, wherever we are.",
+        "Friendship|Hey, friend!~Better\ntogether~Hi, bestie!|So many of my favorite stories begin with you.~Thanks for being the person I can tell anything.",
+        "Baby|Hello, baby~Welcome,\nlittle one~Oh, baby!|Sending so much love to your growing family.~Welcome to the world, little one. You’re already so loved.",
+        "Get-well|Feel better~Get well soon~Sending hugs|Take all the time you need. I’m here for you.~Sending love while you rest and recover.",
+        "Sympathy|With\nsympathy~In my heart~With love|Holding you close in my thoughts as you grieve.~I’m so sorry for your loss. I’m here whenever you need me.",
+        "Bon-voyage|Bon voyage!~Off you go~Safe travels|Have a wonderful trip. I can’t wait to hear your stories!~Wishing you safe travels and beautiful discoveries.",
+        "Retirement|Happy\nRetirement~Time for you~New horizons|Wishing you long mornings and plenty of new adventures. Happy retirement!~Enjoy every minute of this next chapter. You’ve earned it.",
+        "New-home|New home!~Welcome\nhome~Home sweet\nhome|May your new home fill up with happy memories.~Here’s to a fresh start and many cozy nights in your new place.",
+        "Invitation|You’re\ninvited!~Join us~Let’s get\ntogether|I’d love to see you there!\n\nWhen:\nWhere:\nRSVP:~Please come celebrate with us.\n\nDate and time:\nPlace:\nRSVP:"
+    ]
+}
+
+priv fn compose(req: Request) -> Card {
+    let all = themes()
+    let theme = all[req.index % all.len()].split("|")
+    let motifs = theme[1].split(" ")
+    let occasions = theme[2].split(" ")
+    let scenes = theme[3].split(" ")
+    let colors = theme[4].split(" ")
+    let faces = theme[5].split(" ")
+    let hero = std.num.max(req.b, 0).to_u64() % motifs.len()
+    let s = std.num.max(req.a, 0).to_u64()
+    let scene = scenes[s % scenes.len()].clone()
+    s = s / scenes.len()
+    let palette = std.num.parse_u64(colors[s % colors.len()]) ?? 0
+    s = s / colors.len()
+    let swatch = palettes()[palette].split(" ")
+    let font = faces[s % faces.len()].clone()
+    s = s / faces.len()
+    let second = (hero + 1 + s % (motifs.len() - 1)) % motifs.len()
+    s = s / (motifs.len() - 1)
+    let third = (second + 1 + s % (motifs.len() - 2)) % motifs.len()
+    if third == hero { third = (third + 1) % motifs.len() }
+    s = s / (motifs.len() - 2)
+    let occasion = if occasions.contains(req.value) { req.value.clone() } else { occasions[0].clone() }
+    let words = greetings()
+    let copy = words[0].split("|")
+    for entry in words {
+        if entry.starts_with("$occasion|") { copy = entry.split("|") }
+    }
+    let titles = copy[1].split("~")
+    let notes = copy[2].split("~")
+    let title = titles[s % titles.len()].clone()
+    let note = notes[(s / titles.len()) % notes.len()].clone()
+    let y: i64 = match scene {
+        "0" | "5" | "6" | "11" | "13" | "17" => 1100
+        "2" | "3" | "7" | "9" | "10" | "14" | "16" | "18" => 280
+        _ => 700
+    }
+    let art = "mix/$scene/$palette/${motifs[hero]}/${motifs[second]}/${motifs[third]}/${req.a}"
+    let cover = Cover { art, paper: "#${swatch[0]}", ink: "#${swatch[1]}", title,
+        font, y, size: 150 }
+    let card = design(theme[0], occasion.replace("-", " "), cover, note)
+    card.pages[2].layers.push(Layer { kind: "art", value: motifs[second].clone(), y: 1170, size: 160 })
+    card
+}
+
+test "each theme makes a printable card with matching motifs and an allowed occasion" {
+    let all = themes()
+    for i in 0..all.len() {
+        let parts = all[i].split("|")
+        let req = Request { op: "mix", page: Page {}, index: i, value: "invalid", a: 123456789, b: 0 }
+        let result = compose(req)
+        assert result.pages[0].layers[0].value.split("/")[3] == parts[1].split(" ")[0]
+        assert result.category == parts[2].split(" ")[0].replace("-", " ")
+        assert result.pages[2].layers[0].kind == "art"
+        assert !result.pages[1].layers[0].value.is_empty()
+    }
+}

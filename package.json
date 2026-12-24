@@ -1,0 +1,12 @@
+{
+  "name": "librecard",
+  "private": true,
+  "scripts": {
+    "start": "node librecard-serve.mjs",
+    "build": "node build.mjs",
+    "test": "node verify.mjs && node verify-library.mjs && node verify-web.mjs && node verify-themes.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

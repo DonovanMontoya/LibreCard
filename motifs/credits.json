@@ -1,0 +1,4797 @@
+{
+  "a0": {
+    "id": "colour-animals-curious-cat",
+    "url": "https://www.assetpolish.com/assets/colour-animals/curious-cat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "319ce10329943489cf8cedfc01b21334e10a41f5a66781b9af95c86adb8ada95"
+  },
+  "a1": {
+    "id": "colour-animals-puppy-pal",
+    "url": "https://www.assetpolish.com/assets/colour-animals/puppy-pal.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4afc74475050a3a1c2f7de7c53cd0b66f76a3cdc23ad7555a24f8442b26a6f3c"
+  },
+  "a2": {
+    "id": "colour-animals-little-fox",
+    "url": "https://www.assetpolish.com/assets/colour-animals/little-fox.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3df789cafed3d4cd932801f8b05c8ffa1190d58b8d65f58bad762d87a90cb7be"
+  },
+  "a3": {
+    "id": "colour-animals-sleepy-bear",
+    "url": "https://www.assetpolish.com/assets/colour-animals/sleepy-bear.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "13dd25eb2a1100505a871215fb0ce24123c4f7fd9f16c9af65d1bba4b6c04d37"
+  },
+  "a4": {
+    "id": "colour-animals-bunny-hop",
+    "url": "https://www.assetpolish.com/assets/colour-animals/bunny-hop.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "685b50e8a0e8e36bcbcde778e8cbab5070c7ac8fe5d8727689d2a5b1e9fe2d8c"
+  },
+  "a5": {
+    "id": "colour-animals-tiny-turtle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/tiny-turtle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "afcb4bfbbdc82cccba7fc76e55d416e0a742c313df0ce82a110ccf2c09c83f18"
+  },
+  "a6": {
+    "id": "colour-animals-happy-whale",
+    "url": "https://www.assetpolish.com/assets/colour-animals/happy-whale.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b6c9a8eb68478bce9e2b4529a127fb9085e1eaad2f906bcc43db31c737f7cc9"
+  },
+  "a7": {
+    "id": "colour-animals-penguin-pal",
+    "url": "https://www.assetpolish.com/assets/colour-animals/penguin-pal.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "59bbfce723b9a7c55ec8ba00712098ed03dcdb6aa845b8b4503c843f381cc30c"
+  },
+  "a8": {
+    "id": "colour-animals-songbird",
+    "url": "https://www.assetpolish.com/assets/colour-animals/songbird.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "209dc4ad499298c66ae8abcc329251d303dcb8f94329313dcb78e0b2003830c0"
+  },
+  "a9": {
+    "id": "colour-animals-buzzy-bee",
+    "url": "https://www.assetpolish.com/assets/colour-animals/buzzy-bee.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7f664e56e075df38ce6fabb359e282799042559107f7a30f00170407f4b489a0"
+  },
+  "a10": {
+    "id": "colour-animals-spotted-giraffe",
+    "url": "https://www.assetpolish.com/assets/colour-animals/spotted-giraffe.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1ca1bcba591b0db1131299f6f70a3d98465d79ceee960ecd02c508f8d9c3d2c1"
+  },
+  "a11": {
+    "id": "colour-animals-elephant-stroll",
+    "url": "https://www.assetpolish.com/assets/colour-animals/elephant-stroll.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1fd128ca332b7785aebfcbe1f91e0f11acfb47f62c6e5451b644b3f88f9b1023"
+  },
+  "a12": {
+    "id": "colour-animals-striped-zebra",
+    "url": "https://www.assetpolish.com/assets/colour-animals/striped-zebra.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "395272c73e85588e6f735df204cd73022ec110320af8a88dc34c1513ffd47192"
+  },
+  "a13": {
+    "id": "colour-animals-hippopotamus-grin",
+    "url": "https://www.assetpolish.com/assets/colour-animals/hippopotamus-grin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b61d178741dfcdb507bc27ad2e955822b57a58c3256a889fefd6d086332e2088"
+  },
+  "a14": {
+    "id": "colour-animals-raccoon-explorer",
+    "url": "https://www.assetpolish.com/assets/colour-animals/raccoon-explorer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a4c058070f22260ec6a4c1b6a6dfa3225b0b96d21f4e38c70ddc760dda2a5a16"
+  },
+  "a15": {
+    "id": "colour-animals-hedgehog-shuffle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/hedgehog-shuffle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4727ca95ecc708d130fcdf3b26e2234a7f412abc56d92c12eef5a243f64cad52"
+  },
+  "a16": {
+    "id": "colour-animals-otter-pebble",
+    "url": "https://www.assetpolish.com/assets/colour-animals/otter-pebble.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c0bb2c707cdc128539e4d40f5f96e12569afe04e36fcdbc5abcab7a736b9c407"
+  },
+  "a17": {
+    "id": "colour-animals-koala-cuddle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/koala-cuddle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ea476eaff7023ad23e9d4ec70f521ec9d7fc60ae5006a57f985be97fcf3001e6"
+  },
+  "a18": {
+    "id": "colour-animals-wombat-wander",
+    "url": "https://www.assetpolish.com/assets/colour-animals/wombat-wander.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e56bae842a9c72a5d5424192307ed7de29634f5c5920e6fa7ea62ed06d2f45f0"
+  },
+  "a19": {
+    "id": "colour-animals-platypus-paddle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/platypus-paddle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1a462876206e97d79a8d2d8f96226d68ffd355d2a4ce3ea681707d8aef1995e3"
+  },
+  "a20": {
+    "id": "colour-animals-leaping-kangaroo",
+    "url": "https://www.assetpolish.com/assets/colour-animals/leaping-kangaroo.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "82d31c66887453520890042a2b68dd1c2090d0ddd2e05833b83ae40ef45bfd5d"
+  },
+  "a21": {
+    "id": "colour-animals-flamingo-balance",
+    "url": "https://www.assetpolish.com/assets/colour-animals/flamingo-balance.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bf0095e5b2e2bef2c3f5560913d2a04cba7a35e0bec3738d75bb9eb5505d3e40"
+  },
+  "a22": {
+    "id": "colour-animals-peacock-fan",
+    "url": "https://www.assetpolish.com/assets/colour-animals/peacock-fan.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8dc3dd2125dcb320fa632df05f6713b2d42775b91b32bcbc9fa0cb2728f8f009"
+  },
+  "a23": {
+    "id": "colour-animals-toucan-perch",
+    "url": "https://www.assetpolish.com/assets/colour-animals/toucan-perch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "90c4bc307509139a134e4bfc580d8284fe2d9eb85ecf1f588a04a0514a01974a"
+  },
+  "a24": {
+    "id": "colour-animals-seahorse-curl",
+    "url": "https://www.assetpolish.com/assets/colour-animals/seahorse-curl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b6eaaff331e60d25bd366abd4c1b23d7a2439280699dc7e848182b84c311537"
+  },
+  "a25": {
+    "id": "colour-animals-octopus-wave",
+    "url": "https://www.assetpolish.com/assets/colour-animals/octopus-wave.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "369c06bf174d6bdffc20478c9f73ef5e9d5a20ca60b6750fb5f5067e6840d2de"
+  },
+  "a26": {
+    "id": "colour-animals-jellyfish-drift",
+    "url": "https://www.assetpolish.com/assets/colour-animals/jellyfish-drift.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ef873e2babd2534bcccb3cdf057f52c22252d59b1fc099c54faad95d5adfe82a"
+  },
+  "a27": {
+    "id": "colour-animals-crab-sideways",
+    "url": "https://www.assetpolish.com/assets/colour-animals/crab-sideways.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "421ddb3fd93329ec8711432d13f0e1163e3bc81bccd72578e625598012874f57"
+  },
+  "a28": {
+    "id": "colour-animals-stingray-glide",
+    "url": "https://www.assetpolish.com/assets/colour-animals/stingray-glide.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4b36832761bb6635a74735f1aea51fe05fb7b78c56e3ae06d750721598b1345a"
+  },
+  "a29": {
+    "id": "colour-animals-snail-spiral",
+    "url": "https://www.assetpolish.com/assets/colour-animals/snail-spiral.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8afc64258133172486b39d7e52ed9d928974b62dfb711476b32ab9c25cc0e9bc"
+  },
+  "a30": {
+    "id": "colour-animals-chameleon-curl",
+    "url": "https://www.assetpolish.com/assets/colour-animals/chameleon-curl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f859100c8870258ed7e017b8d929d841c347bed1fc8e0868fee59f3dd50238a0"
+  },
+  "a31": {
+    "id": "colour-animals-red-panda",
+    "url": "https://www.assetpolish.com/assets/colour-animals/red-panda.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2c605b9ef7a3ffeca1ca871a02a4af7a20d3b54418ee3cb57cea9da0b21878c1"
+  },
+  "a32": {
+    "id": "colour-animals-puffin",
+    "url": "https://www.assetpolish.com/assets/colour-animals/puffin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "23c66ddd67b6dbaad0620a51fbcd49e82940a0a863236b2a15914d6f0efbc869"
+  },
+  "a33": {
+    "id": "colour-animals-tree-frog",
+    "url": "https://www.assetpolish.com/assets/colour-animals/tree-frog.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3fa958c1eb93a618dfc039e2fe1e361f76fb8726ad961c6d6bedab350cf0f8df"
+  },
+  "a34": {
+    "id": "colour-animals-mole-gardener",
+    "url": "https://www.assetpolish.com/assets/colour-animals/mole-gardener.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a1a9b6fd81651e38c702e6986cf4520c84ff745be576dbf6e327cb3efbde9ea6"
+  },
+  "a35": {
+    "id": "colour-animals-axolotl-sprout",
+    "url": "https://www.assetpolish.com/assets/colour-animals/axolotl-sprout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "821b6cdc748cb9709a390e917908f6f9e753d7224ae0fd91744a7274ec723631"
+  },
+  "a36": {
+    "id": "colour-animals-capybara-orange",
+    "url": "https://www.assetpolish.com/assets/colour-animals/capybara-orange.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "533c4f6c63fc8f75b2bbc3ec279895d49cde3c1d7069dbe6eee55a35dddc0348"
+  },
+  "a37": {
+    "id": "colour-animals-hermit-crab-home",
+    "url": "https://www.assetpolish.com/assets/colour-animals/hermit-crab-home.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8229f565bbf0aa0a7385067b70f0705947b5032054929d01674d251f7db3f445"
+  },
+  "a38": {
+    "id": "colour-animals-red-squirrel-acorn",
+    "url": "https://www.assetpolish.com/assets/colour-animals/red-squirrel-acorn.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3da954760c96bfe3200dd84fb9a3b1eb01f9de2780395311ebaa8c140bb9e204"
+  },
+  "a39": {
+    "id": "colour-animals-sleepy-seal-pup",
+    "url": "https://www.assetpolish.com/assets/colour-animals/sleepy-seal-pup.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dec7c31f1fc73a435f441deb4d303eac1faaca20d68994cecf2dc379bb43c469"
+  },
+  "a40": {
+    "id": "colour-animals-lemur-ringtail-pose",
+    "url": "https://www.assetpolish.com/assets/colour-animals/lemur-ringtail-pose.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4b25a308becfe8bf53a04da551d40ff2eb0a1193eaa4cc9ee47faa84e963b003"
+  },
+  "a41": {
+    "id": "colour-animals-little-heron",
+    "url": "https://www.assetpolish.com/assets/colour-animals/little-heron.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5227162e341a24c7445a47d7bd8ba5cdb22027239c4d9309485eac62db1f4a4a"
+  },
+  "a42": {
+    "id": "colour-animals-bat-night-flight",
+    "url": "https://www.assetpolish.com/assets/colour-animals/bat-night-flight.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d01faee5d71dc9e367b84889b186aefe9048ed0a6dd48f60a34fb7a9a1082894"
+  },
+  "a43": {
+    "id": "colour-animals-snowy-owl-scout",
+    "url": "https://www.assetpolish.com/assets/colour-animals/snowy-owl-scout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b86bbb5d8fd405050286f25764e2f0cdb1d9b464c3ca84a05e79a1d83d2afd71"
+  },
+  "a44": {
+    "id": "colour-animals-fire-salamander-sparkle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/fire-salamander-sparkle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8127d30f59df4e6309e78e2fb5c54c240e244d94e143c2d36b7f4843b9c2d921"
+  },
+  "a45": {
+    "id": "colour-animals-maned-wolf-wanderer",
+    "url": "https://www.assetpolish.com/assets/colour-animals/maned-wolf-wanderer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "24faadee8b374f55aec4dd9a3b1b3c28c4cc00a24e1204a0fc37de08694d53ab"
+  },
+  "a46": {
+    "id": "colour-animals-walrus-ice-nap",
+    "url": "https://www.assetpolish.com/assets/colour-animals/walrus-ice-nap.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1d0dc59d3b5a59b02d924ef3f501304ca174afceb7cc318a9fe9195b614b4758"
+  },
+  "a47": {
+    "id": "colour-animals-stick-insect-branch",
+    "url": "https://www.assetpolish.com/assets/colour-animals/stick-insect-branch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c9ef1ab4638be1d9578a3e7934e29550de4674e8f8254b5dbad29ca123825c9e"
+  },
+  "a48": {
+    "id": "colour-animals-starfish-tidepool",
+    "url": "https://www.assetpolish.com/assets/colour-animals/starfish-tidepool.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7e9c639268b2a3aacf1df7351fb4d9b5004cb2622678fcd7d6ae18a0d3548e6e"
+  },
+  "a49": {
+    "id": "colour-animals-alpine-ibex-climber",
+    "url": "https://www.assetpolish.com/assets/colour-animals/alpine-ibex-climber.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "17907c19937bf5341c24b78573d128f08c3ebc3c1e5c46ef4fae297df7ba6cdf"
+  },
+  "a50": {
+    "id": "colour-animals-nautilus-shell-spiral",
+    "url": "https://www.assetpolish.com/assets/colour-animals/nautilus-shell-spiral.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8e294cbfdd74dd14e30f5e6c9ca4f4961b1b722e42498895d97128ab74b4bcb9"
+  },
+  "a51": {
+    "id": "colour-animals-bactrian-camel-desert",
+    "url": "https://www.assetpolish.com/assets/colour-animals/bactrian-camel-desert.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8dd93fa575e09cc4c074f431813a5415faecea72c746b2145198de206a499238"
+  },
+  "a52": {
+    "id": "colour-animals-meerkat-lookout",
+    "url": "https://www.assetpolish.com/assets/colour-animals/meerkat-lookout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ce6935e8cd1f7c8e6a6b814255071e8aa8070519feb497b5924e3cfedf3d0e7a"
+  },
+  "a53": {
+    "id": "colour-animals-swordfish-swift",
+    "url": "https://www.assetpolish.com/assets/colour-animals/swordfish-swift.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d665a55ced83495b21dd48184dc802439f4f5c88deacdbb1ac7b78e70b7f4ba0"
+  },
+  "a54": {
+    "id": "colour-animals-praying-mantis-perch",
+    "url": "https://www.assetpolish.com/assets/colour-animals/praying-mantis-perch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e6b44ff51de266a827b07a18d4c7e9345f36ec67fef425657f1669224ccc37d8"
+  },
+  "a55": {
+    "id": "colour-animals-aardvark-after-dark",
+    "url": "https://www.assetpolish.com/assets/colour-animals/aardvark-after-dark.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6817a27d1e89f632cc32d398bb01c7404b6f1c6d4a1adc1b57004cacdc87fac1"
+  },
+  "a56": {
+    "id": "colour-animals-porcupine-pinecone-back",
+    "url": "https://www.assetpolish.com/assets/colour-animals/porcupine-pinecone-back.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "db41e56e990a2af7e595ffc24fcd2eed6786faa30689ab72f0dbce190e42c17d"
+  },
+  "a57": {
+    "id": "colour-animals-pangolin-scale-walk",
+    "url": "https://www.assetpolish.com/assets/colour-animals/pangolin-scale-walk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b5ef47c7dc0b138ba2900c198afd2e60e29465387a8121a92e05fe4d550ae7c3"
+  },
+  "a58": {
+    "id": "colour-animals-harbor-porpoise-splash",
+    "url": "https://www.assetpolish.com/assets/colour-animals/harbor-porpoise-splash.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0000d5a95775c2ee464fac89709e69d4305f23172a5be7606ab096a2fc134d46"
+  },
+  "a59": {
+    "id": "colour-animals-tasmanian-devil-dash",
+    "url": "https://www.assetpolish.com/assets/colour-animals/tasmanian-devil-dash.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "78da2f7e1456bbd0b0340d01486e4375109ef97d06c6abadabe137fd2fb6ecb2"
+  },
+  "a60": {
+    "id": "colour-animals-leaf-tailed-gecko-hide",
+    "url": "https://www.assetpolish.com/assets/colour-animals/leaf-tailed-gecko-hide.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8c727954367e69621eaa53a987f714f35d976a98acaea5128c9939e9553571e5"
+  },
+  "a61": {
+    "id": "colour-animals-shoebill-stork-stare",
+    "url": "https://www.assetpolish.com/assets/colour-animals/shoebill-stork-stare.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a3af99428c9f19622d548ca4dc9be6249a1442384a217076b26f8c16c058dd1b"
+  },
+  "a62": {
+    "id": "colour-animals-armadillo-roll",
+    "url": "https://www.assetpolish.com/assets/colour-animals/armadillo-roll.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eb9a73e0d7cf77303eb6f336eae4a52b8267fe1a7e952e8cda372f707618dc60"
+  },
+  "a63": {
+    "id": "colour-animals-blue-footed-booby-dance",
+    "url": "https://www.assetpolish.com/assets/colour-animals/blue-footed-booby-dance.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c8d68a41d7f5caf60d8d399b7809a1b87732fd05f7c2629c3ef21770f1a8252a"
+  },
+  "a64": {
+    "id": "colour-animals-green-iguana-perch",
+    "url": "https://www.assetpolish.com/assets/colour-animals/green-iguana-perch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "77bc9cf6c02c283aa01396635063003cb5ea7beeee1162988a47ee9a723fed69"
+  },
+  "a65": {
+    "id": "colour-animals-lionfish-fan",
+    "url": "https://www.assetpolish.com/assets/colour-animals/lionfish-fan.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "42654c026751a3a1fb83fd22a33cbbe3929c09f354dc482d75392f80e90d2a06"
+  },
+  "a66": {
+    "id": "colour-animals-quokka-sunrise",
+    "url": "https://www.assetpolish.com/assets/colour-animals/quokka-sunrise.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ceb66ed3f6fcf33528f4ed4c01beb60807b5d5b4bd0fcea2ff7f720c7787df12"
+  },
+  "a67": {
+    "id": "colour-animals-snow-leopard-lookout",
+    "url": "https://www.assetpolish.com/assets/colour-animals/snow-leopard-lookout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eb1fe822dc61b18016a54e62d745d65488f96208fe3f5abea8baa003becc00c0"
+  },
+  "a68": {
+    "id": "colour-animals-beaver-dam-builder",
+    "url": "https://www.assetpolish.com/assets/colour-animals/beaver-dam-builder.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2bb8b42038e7731d05cb1e58ab52ebb18fe4c29f388ae28b1be96b1c9526e52e"
+  },
+  "a69": {
+    "id": "colour-animals-bison-meadow-grazer",
+    "url": "https://www.assetpolish.com/assets/colour-animals/bison-meadow-grazer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a927884e8e5888cbcf7216a12fcfaf193fdaeb08ac69e39f03081517da8e418f"
+  },
+  "a70": {
+    "id": "colour-animals-chinchilla-soft-paws",
+    "url": "https://www.assetpolish.com/assets/colour-animals/chinchilla-soft-paws.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bd42365fabc4585299fe17fe5b656234f6d86678fd7184abfce176e8924c84b2"
+  },
+  "a71": {
+    "id": "colour-animals-fennec-fox-night-ears",
+    "url": "https://www.assetpolish.com/assets/colour-animals/fennec-fox-night-ears.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "437428365ab484e2ea18c87ce45a136bbc813994730ee0aab1b6d89a610febf2"
+  },
+  "a72": {
+    "id": "colour-animals-manatee-seagrass-drift",
+    "url": "https://www.assetpolish.com/assets/colour-animals/manatee-seagrass-drift.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "90966b3a72a7cc1dab756606c3f663ccb16f4d5c4d2f603cef72892e4a377d8f"
+  },
+  "a73": {
+    "id": "colour-animals-narwhal-tusk-sail",
+    "url": "https://www.assetpolish.com/assets/colour-animals/narwhal-tusk-sail.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "139da90eca280fe61278a1a8c4156e84c535d91194475cab352c0c8516afdb27"
+  },
+  "a74": {
+    "id": "colour-animals-kingfisher-river-dive",
+    "url": "https://www.assetpolish.com/assets/colour-animals/kingfisher-river-dive.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6e4eab81bb7b857223b7bec9dedec18d6e893cf5ab5a5a653365bd83ba2db854"
+  },
+  "a75": {
+    "id": "colour-animals-kiwi-leaf-litter-forage",
+    "url": "https://www.assetpolish.com/assets/colour-animals/kiwi-leaf-litter-forage.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "92e26f8a39d7604bd49f0dfeaea258d2969d326767eafec125b054ec69daa7bd"
+  },
+  "a76": {
+    "id": "colour-animals-reindeer-bell-step",
+    "url": "https://www.assetpolish.com/assets/colour-animals/reindeer-bell-step.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "61b5583894671a08bc6331b1d66734978daa75faa3c2c2c8cb0c13deeac70423"
+  },
+  "a77": {
+    "id": "colour-animals-okapi-stripe-walk",
+    "url": "https://www.assetpolish.com/assets/colour-animals/okapi-stripe-walk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d692ddf710487673b7e32a72ca58387c65058f724ae04987e61b8a52c6405c8d"
+  },
+  "a78": {
+    "id": "colour-animals-tapir-river-trunk",
+    "url": "https://www.assetpolish.com/assets/colour-animals/tapir-river-trunk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "62e93e916c28c0706fc0093953505cb29fcf4e32a21d2853b0a4fbee6920db08"
+  },
+  "a79": {
+    "id": "colour-animals-sloth-canopy-hang",
+    "url": "https://www.assetpolish.com/assets/colour-animals/sloth-canopy-hang.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c08b1bf0ad82696145c742fa912a8d1a09c6e7d0639a942ed15852b0c1f7d7ad"
+  },
+  "a80": {
+    "id": "colour-animals-badger-burrow-scout",
+    "url": "https://www.assetpolish.com/assets/colour-animals/badger-burrow-scout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6886dd548fac653951ce9125f252d10b8d4b3eccd55706a31064e252c642c0ca"
+  },
+  "a81": {
+    "id": "colour-animals-ferret-tunnel-play",
+    "url": "https://www.assetpolish.com/assets/colour-animals/ferret-tunnel-play.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0637b719711af7f2c5e8179fd36ec112b63f45a4f431aaea00dad369aab8acdc"
+  },
+  "a82": {
+    "id": "colour-animals-yak-mountain-bell",
+    "url": "https://www.assetpolish.com/assets/colour-animals/yak-mountain-bell.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2389a5642f93b25127f3e16e4d5120cfb7b37655125c480f02782cf2051ba12d"
+  },
+  "a83": {
+    "id": "colour-animals-donkey-thistle-nuzzle",
+    "url": "https://www.assetpolish.com/assets/colour-animals/donkey-thistle-nuzzle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ee1cca3478ee761f40f2d93ff940f4d1b22281bd04a6d58d7a87751097c2bfb7"
+  },
+  "a84": {
+    "id": "colour-animals-goat-kid-rock-hop",
+    "url": "https://www.assetpolish.com/assets/colour-animals/goat-kid-rock-hop.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e8f2129ee93d8407f5032f10ace114348887d1c28d23b489de8fa38d408541b0"
+  },
+  "a85": {
+    "id": "colour-animals-llama-wooly-hello",
+    "url": "https://www.assetpolish.com/assets/colour-animals/llama-wooly-hello.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f2a2c442258c6fa4647e1e26c67cfff1db90e28063141e51b0772990ca383bdd"
+  },
+  "a86": {
+    "id": "colour-animals-alpaca-fleece-cloud",
+    "url": "https://www.assetpolish.com/assets/colour-animals/alpaca-fleece-cloud.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d9079649b72ce568f103e8a918bf4f2a37c903e87aa1415ea86fccda262d25c1"
+  },
+  "a87": {
+    "id": "colour-animals-moose-lake-wader",
+    "url": "https://www.assetpolish.com/assets/colour-animals/moose-lake-wader.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b0be694b10e06d6694685f800ffe5c2f222b7e15af21b22957e4040f0cf4a954"
+  },
+  "a88": {
+    "id": "colour-animals-albatross-ocean-glide",
+    "url": "https://www.assetpolish.com/assets/colour-animals/albatross-ocean-glide.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a5447c76b40d9dc34b4ef32228c082b412703191d70a18b56e54d47987370864"
+  },
+  "a89": {
+    "id": "colour-animals-horseshoe-crab-shore-walk",
+    "url": "https://www.assetpolish.com/assets/colour-animals/horseshoe-crab-shore-walk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b31ba5a98cf434264622ff953b21705ca76ca89d880691a3627dfab6d27105db"
+  },
+  "a90": {
+    "id": "colour-animals-nudibranch-sea-ribbon",
+    "url": "https://www.assetpolish.com/assets/colour-animals/nudibranch-sea-ribbon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "94ef457c6ad8dafccc46991dc9de27c315897b3568ab960ede567905e0112dd0"
+  },
+  "a91": {
+    "id": "colour-animals-sea-dragon-kelp-drift",
+    "url": "https://www.assetpolish.com/assets/colour-animals/sea-dragon-kelp-drift.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "afe0b73805e792528f97ea7ccd3ac3ee50d9d7a7f02f3fc38e716e6587fad9ea"
+  },
+  "a92": {
+    "id": "colour-animals-coconut-crab-climber",
+    "url": "https://www.assetpolish.com/assets/colour-animals/coconut-crab-climber.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "28f60d26384714e93f67a7c01a679c22bcd9aec899426d8534c658842901bb47"
+  },
+  "p0": {
+    "id": "colour-party-party-popper",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-popper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f906458c2977328f9bbdc588776e9697b9ae3ab0aa1a5200b287b72267f221a8"
+  },
+  "p1": {
+    "id": "colour-party-birthday-cake",
+    "url": "https://www.assetpolish.com/assets/colour-party/birthday-cake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "77cdee2349d22e58d5d91a02cb45d5e757da0169d4d4c47ca475df3eef1eb747"
+  },
+  "p2": {
+    "id": "colour-party-party-balloon",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-balloon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9ffa3369e13925e6209b9620eeec714f0de1007c6fe4d7bc23e87a424fe806de"
+  },
+  "p3": {
+    "id": "colour-party-golden-trophy",
+    "url": "https://www.assetpolish.com/assets/colour-party/golden-trophy.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "68ea0c0c74b9c0b6d20e944d7c60fce2cb1b84d8b5f99a04cc0a11dc44399ece"
+  },
+  "p4": {
+    "id": "colour-party-celebration-crown",
+    "url": "https://www.assetpolish.com/assets/colour-party/celebration-crown.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "26b8cdb043a052468f99d8af26390c58a5636245bfafddcf9bde5f8bebdf2d74"
+  },
+  "p5": {
+    "id": "colour-party-sparkle-star",
+    "url": "https://www.assetpolish.com/assets/colour-party/sparkle-star.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "851a024ffb6cc19948ce38d7deb7e59037833dcb0cbbaad771db85e4ea2df997"
+  },
+  "p6": {
+    "id": "colour-party-party-hat",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-hat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "92c9e7c371f7d6fe21a719c13268c7752b1101a3119cc3af76d3c02bbf0913a9"
+  },
+  "p7": {
+    "id": "colour-party-celebration-ribbon",
+    "url": "https://www.assetpolish.com/assets/colour-party/celebration-ribbon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7b95a69cba8a02e0895c6628b26833f19a3969e5874d3d7ad99e0fbc52dea9aa"
+  },
+  "p8": {
+    "id": "colour-party-frosted-cupcake",
+    "url": "https://www.assetpolish.com/assets/colour-party/frosted-cupcake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a4154c458a696f3152c2e1d08c3264c3bc00a7d389eb07b39a56e42692cdba79"
+  },
+  "p9": {
+    "id": "colour-party-disco-sparkle",
+    "url": "https://www.assetpolish.com/assets/colour-party/disco-sparkle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cdfc198b38675ef0cf800c1caa3d2d1cae2b2d41e1c15624fc784b3e04e5b87f"
+  },
+  "p10": {
+    "id": "colour-party-toast-glasses",
+    "url": "https://www.assetpolish.com/assets/colour-party/toast-glasses.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2c2d0204b8d03a0a218328bcf392fdf399abebcb4dcaa1c7b1c3a049cb68d522"
+  },
+  "p11": {
+    "id": "colour-party-birthday-cake-slice",
+    "url": "https://www.assetpolish.com/assets/colour-party/birthday-cake-slice.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d7c6caed03734f3c29550e3a21d657e73a4ac4476fddcb30721911797233f3f7"
+  },
+  "p12": {
+    "id": "colour-party-lantern-garland",
+    "url": "https://www.assetpolish.com/assets/colour-party/lantern-garland.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a784a4c86136637953b1457099a69d340e24355dd8e7274bf26c720871f99c8f"
+  },
+  "p13": {
+    "id": "colour-party-sparkler-wand",
+    "url": "https://www.assetpolish.com/assets/colour-party/sparkler-wand.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "836a5ad9571394bddf7228235e81652eac5701b5d52f8fb72571e242141ff8ec"
+  },
+  "p14": {
+    "id": "colour-party-ribbon-rosette",
+    "url": "https://www.assetpolish.com/assets/colour-party/ribbon-rosette.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1f35f4094e2004b7702735fac17fd6e53e1d5f26b66c40bd6ed5e3ddcc21c685"
+  },
+  "p15": {
+    "id": "colour-party-graduation-scroll",
+    "url": "https://www.assetpolish.com/assets/colour-party/graduation-scroll.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "763f6704770d962fd212f24b240df2ade7e5b597c6757651de69f111cb8029f6"
+  },
+  "p16": {
+    "id": "colour-party-party-invitation-envelope",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-invitation-envelope.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c891ca0e15e2bce86768db270b36d45c78b88db59c8a0c66a9379e74b5ed3c3b"
+  },
+  "p17": {
+    "id": "colour-party-wedding-bouquet",
+    "url": "https://www.assetpolish.com/assets/colour-party/wedding-bouquet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e86f91f9f8a488b091d58a4a843a160587b04bbc4cb45cbc8bd66a40e6177f71"
+  },
+  "p18": {
+    "id": "colour-party-parade-baton",
+    "url": "https://www.assetpolish.com/assets/colour-party/parade-baton.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fd72b1b4c638640ce35e4cd62df4d28529a159358bcd0cbd40c73ade1208928e"
+  },
+  "p19": {
+    "id": "colour-party-party-favour-bag",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-favour-bag.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f4f2e49f40c94e3d5ccdfd2648e2312915a5779080f9f2207362e0c9548654c8"
+  },
+  "p20": {
+    "id": "colour-party-event-wristband",
+    "url": "https://www.assetpolish.com/assets/colour-party/event-wristband.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d504c4fe47b050f18e3842e252a151fe805020c6832cda91a0b0aff0c0664ae9"
+  },
+  "p21": {
+    "id": "colour-party-guest-of-honour-sash",
+    "url": "https://www.assetpolish.com/assets/colour-party/guest-of-honour-sash.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f110d82502a881e9db97511d4e02860e585093cc9609c1c7ebfb994b98cb56e6"
+  },
+  "p22": {
+    "id": "colour-party-celebration-seating-chart",
+    "url": "https://www.assetpolish.com/assets/colour-party/celebration-seating-chart.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f6ea870cf9c25404830e509320e92a19d372276494919a5b9a3e746f0deb4e80"
+  },
+  "p23": {
+    "id": "colour-party-party-place-card",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-place-card.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "deb640d5594d7b501328360c9ed3b3368fd90a524196bdc9f5101b28721baa61"
+  },
+  "p24": {
+    "id": "colour-party-guest-book-open",
+    "url": "https://www.assetpolish.com/assets/colour-party/guest-book-open.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5fd4854330e711e3268277b359f971eba28da1962750742140c4df72c2689c40"
+  },
+  "p25": {
+    "id": "colour-party-buffet-menu-board",
+    "url": "https://www.assetpolish.com/assets/colour-party/buffet-menu-board.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2b411d6eaca5d5aa56b02c699a682a7a7b221c4d4091cf9a16f40c9b89a50e06"
+  },
+  "p26": {
+    "id": "colour-party-disco-ball",
+    "url": "https://www.assetpolish.com/assets/colour-party/disco-ball.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7b3b5f7e16a84f493daffa5c4dcae0ebbf140d3428075757105b2234ee126f3c"
+  },
+  "p27": {
+    "id": "colour-party-dance-floor-steps",
+    "url": "https://www.assetpolish.com/assets/colour-party/dance-floor-steps.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f3c7428239c0d011ae08fd04a46874c5a94df33d659575690dd8023ac1f03ed6"
+  },
+  "p28": {
+    "id": "colour-party-balloon-arch",
+    "url": "https://www.assetpolish.com/assets/colour-party/balloon-arch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8160a249f0664b9aeda1a131d7c439061ebfc114764400681c146b55c821b908"
+  },
+  "p29": {
+    "id": "colour-party-curly-streamer-wand",
+    "url": "https://www.assetpolish.com/assets/colour-party/curly-streamer-wand.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "696e8b54189d7016e2b92dd60c78ab854b7cb71de8d6da9ea0df01653cc6f2fd"
+  },
+  "p30": {
+    "id": "colour-party-party-horn-blast",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-horn-blast.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "39c81b9bb0ea6a640b2c94c2894308eb4a6f7226b9ee6b51691a5b4ea8bb7b7f"
+  },
+  "p31": {
+    "id": "colour-party-paper-party-pennant-banner",
+    "url": "https://www.assetpolish.com/assets/colour-party/paper-party-pennant-banner.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e769ad44b4c78dc2a7c9f1fe2eec34be49747232efb654cb84150c03272f6393"
+  },
+  "p32": {
+    "id": "colour-party-housewarming-welcome-mat",
+    "url": "https://www.assetpolish.com/assets/colour-party/housewarming-welcome-mat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1bf27c94fd2b9d4bf19950ccd3c507b5fa4fa70aab9b29815be2966f8a415ff9"
+  },
+  "p33": {
+    "id": "colour-party-baby-shower-rattle",
+    "url": "https://www.assetpolish.com/assets/colour-party/baby-shower-rattle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d2e8ddba2004150de485225080a5601a3c3ff81db7930b5f34e6d6e8cfcdb3e8"
+  },
+  "p34": {
+    "id": "colour-party-wedding-ring-pair",
+    "url": "https://www.assetpolish.com/assets/colour-party/wedding-ring-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3a096db2a3e790d2493a1ac70b972ec2f807854dcd955877e0060c9fea2cf437"
+  },
+  "p35": {
+    "id": "colour-party-anniversary-date-card",
+    "url": "https://www.assetpolish.com/assets/colour-party/anniversary-date-card.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a1d0f35e4fe41674738edef7e0867e4a613a87ab74f18a76c819bfef85c43345"
+  },
+  "p36": {
+    "id": "colour-party-retirement-open-book",
+    "url": "https://www.assetpolish.com/assets/colour-party/retirement-open-book.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "762ccbe4abe7d232f6eb3ef48121c8be183da894abf30fdc1afb8846425be9b1"
+  },
+  "p37": {
+    "id": "colour-party-promotion-star-badge",
+    "url": "https://www.assetpolish.com/assets/colour-party/promotion-star-badge.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eb4448f17d694d8ae003082f4cf10e3df32ff56c24285f0005a812a2ba9cf9a6"
+  },
+  "p38": {
+    "id": "colour-party-celebration-welcome-sign",
+    "url": "https://www.assetpolish.com/assets/colour-party/celebration-welcome-sign.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "32753c9fd0a11804d84f2a7a99be8c8ef0e14758675215934fe05af700ffad38"
+  },
+  "p39": {
+    "id": "colour-party-spotlight-celebration",
+    "url": "https://www.assetpolish.com/assets/colour-party/spotlight-celebration.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4cd06bc5a98d2a81a9e9580b4c2165a91cba889fe82e05b1dbe1b7854394c61e"
+  },
+  "p40": {
+    "id": "colour-party-concert-ticket-stub",
+    "url": "https://www.assetpolish.com/assets/colour-party/concert-ticket-stub.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d3e83936980eaada96d90add96e6bd57a0dec5b08f9b02c0a37278b6e078d0cb"
+  },
+  "p41": {
+    "id": "colour-party-party-table-centerpiece",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-table-centerpiece.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b96af8b9556990002c7f473603b9a956457a9465e4215957287b53f8cc3c8568"
+  },
+  "p42": {
+    "id": "colour-party-milestone-confetti-clock",
+    "url": "https://www.assetpolish.com/assets/colour-party/milestone-confetti-clock.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6cb0631a7a9c1c96b5b54adf19c89ff7a7d58643fbcc9545067238f285558690"
+  },
+  "p43": {
+    "id": "colour-party-masquerade-mask",
+    "url": "https://www.assetpolish.com/assets/colour-party/masquerade-mask.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7ef6bff262d506fbe6d50e2d71913c49e15f2d8aa761f446c5415b32a1858b4e"
+  },
+  "p44": {
+    "id": "colour-party-opera-fan",
+    "url": "https://www.assetpolish.com/assets/colour-party/opera-fan.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3bf332c4630d5168be30f0dc4c1d8f3fcca975c55697947be651246621cc728f"
+  },
+  "p45": {
+    "id": "colour-party-velvet-curtain",
+    "url": "https://www.assetpolish.com/assets/colour-party/velvet-curtain.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "22f3d22af797027b6ca5b51d32ff684eaec67fa15dc748af20f9b1addcaa5b51"
+  },
+  "p46": {
+    "id": "colour-party-champagne-tower",
+    "url": "https://www.assetpolish.com/assets/colour-party/champagne-tower.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3cf54f127f6770924b7b896572af4773c5ad24a27fbad3c2deae90fb03a9f2c3"
+  },
+  "p47": {
+    "id": "colour-party-confetti-cannon",
+    "url": "https://www.assetpolish.com/assets/colour-party/confetti-cannon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3337db8c2b801b7e7590fe4aa3c4b195d8016a3e186a83458ca6a3550b57b513"
+  },
+  "p48": {
+    "id": "colour-party-midnight-invitation",
+    "url": "https://www.assetpolish.com/assets/colour-party/midnight-invitation.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "900cad2a1d49360e07acee6b274a0b33b17e37f18b75890dbe2e498d80f5d15b"
+  },
+  "p49": {
+    "id": "colour-party-opening-night-programme",
+    "url": "https://www.assetpolish.com/assets/colour-party/opening-night-programme.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "46d14b3319f00b8699345d670ee16dc9199751ad347946ff4ce918b7eda9af79"
+  },
+  "p50": {
+    "id": "colour-party-spotlight-star",
+    "url": "https://www.assetpolish.com/assets/colour-party/spotlight-star.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a0e86e17f143f3f3d27cf99bd5de860245cf6281b5a50777dd65c751e9b7218f"
+  },
+  "p51": {
+    "id": "colour-party-feather-boas",
+    "url": "https://www.assetpolish.com/assets/colour-party/feather-boas.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4e2b904753d447fcfff9ce6540b143d4249ae48367cb1906f93c1fc653094455"
+  },
+  "p52": {
+    "id": "colour-party-moonlit-balloon-bunch",
+    "url": "https://www.assetpolish.com/assets/colour-party/moonlit-balloon-bunch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "07614436774dcc104ba198b237db31234b3ff2d5d16ab555584e3a22b4d842d6"
+  },
+  "p53": {
+    "id": "colour-party-theatre-ticket-pair",
+    "url": "https://www.assetpolish.com/assets/colour-party/theatre-ticket-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5a3000b146a11386ce238b8a472a5d29c44810f0917d6dab46c05679a436685f"
+  },
+  "p54": {
+    "id": "colour-party-golden-trumpet",
+    "url": "https://www.assetpolish.com/assets/colour-party/golden-trumpet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "64ddbc3d3500b64db71ff634e4efd32bead90ba6a5f2523a4167273afbd0667e"
+  },
+  "p55": {
+    "id": "colour-party-sparkling-cake-stand",
+    "url": "https://www.assetpolish.com/assets/colour-party/sparkling-cake-stand.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4ba92380ffa601fbf32de8af23034426fc4d62a8aa8023e6064933cd49b10673"
+  },
+  "p56": {
+    "id": "colour-party-ribbon-wand",
+    "url": "https://www.assetpolish.com/assets/colour-party/ribbon-wand.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "beffd29e269dd092d35246ac9857d098ac24e1f459592943057fcd42bc5baf3f"
+  },
+  "p57": {
+    "id": "colour-party-confetti-crown",
+    "url": "https://www.assetpolish.com/assets/colour-party/confetti-crown.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8e31cc6fb0fc3063b9cd0175ee0985e20a7e733f94529d8e431d1b9ffefef4b5"
+  },
+  "p58": {
+    "id": "colour-party-glittering-chandelier",
+    "url": "https://www.assetpolish.com/assets/colour-party/glittering-chandelier.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "df2ad5ea2c658694686e52466df2de26c7daeeae8b24a08397f5a243bd9a8836"
+  },
+  "p59": {
+    "id": "colour-party-stage-manager-headset",
+    "url": "https://www.assetpolish.com/assets/colour-party/stage-manager-headset.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3a5865a7e9d95223796f59b00954b764c182bf8287ee55e2c8d28837dacdb38b"
+  },
+  "p60": {
+    "id": "colour-party-party-favor-box",
+    "url": "https://www.assetpolish.com/assets/colour-party/party-favor-box.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0b63903d65d4a178abc8306aa82f1848628ee0fbc6469b4da3277c738ff9f427"
+  },
+  "p61": {
+    "id": "colour-party-rose-petal-path",
+    "url": "https://www.assetpolish.com/assets/colour-party/rose-petal-path.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "127acd3052a276384d63bb70ff824e7315dcb7bc1f7311ac0e3eeb3a62fe5394"
+  },
+  "p62": {
+    "id": "colour-party-firework-fountain",
+    "url": "https://www.assetpolish.com/assets/colour-party/firework-fountain.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "78c67735258b25e9a840789295732d71e1721be9d6bafc2759c50ab6eeada8be"
+  },
+  "p63": {
+    "id": "colour-party-celebration-macarons",
+    "url": "https://www.assetpolish.com/assets/colour-party/celebration-macarons.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c76c3918a033aa87e83a6dc1b58fb4f7807c7fec68d1033b0d563f18c8e9f66c"
+  },
+  "p64": {
+    "id": "colour-party-dance-shoe-pair",
+    "url": "https://www.assetpolish.com/assets/colour-party/dance-shoe-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0acbba49a23d311cb2908b5cd1597d2787ef854d04be14d66e64983b61d5883e"
+  },
+  "p65": {
+    "id": "colour-party-opera-glasses",
+    "url": "https://www.assetpolish.com/assets/colour-party/opera-glasses.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8999bc3499868b38bf5d137deb3960a5e3cb7d3f3a39de2d0d226e7dfece8da8"
+  },
+  "p66": {
+    "id": "colour-party-birthday-candle-bundle",
+    "url": "https://www.assetpolish.com/assets/colour-party/birthday-candle-bundle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "96a976a1d46deaf19e7f1b1db8416c38584eb59a7c39bd890fedc9c7731a2e70"
+  },
+  "p67": {
+    "id": "colour-party-confetti-champagne-bottle",
+    "url": "https://www.assetpolish.com/assets/colour-party/confetti-champagne-bottle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6003a3e75ca979007bbcc9fe7c4141c5c3b7996c2eaf663135c16d38be03e486"
+  },
+  "n0": {
+    "id": "colour-nature-smiling-sun",
+    "url": "https://www.assetpolish.com/assets/colour-nature/smiling-sun.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5756c97fecdc36c15b5adc1c4f433a2cb29336dd107d53b1c7d0095ddfd46b8c"
+  },
+  "n1": {
+    "id": "colour-nature-friendly-flower",
+    "url": "https://www.assetpolish.com/assets/colour-nature/friendly-flower.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "22990000f5e74fdd2b0c1610d82ad75edff68efaefdc6640c8285bd0ebed315b"
+  },
+  "n2": {
+    "id": "colour-nature-rainy-day",
+    "url": "https://www.assetpolish.com/assets/colour-nature/rainy-day.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1cfa89622241a07c2ae1271b6b2e3ae4efb580f7ad85338b5230735832f444e8"
+  },
+  "n3": {
+    "id": "colour-nature-tiny-cactus",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tiny-cactus.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9017d7359066fc825ad2972782df01828949d784461c5b79c376c3f10173aaa4"
+  },
+  "n4": {
+    "id": "colour-nature-butterfly-flutter",
+    "url": "https://www.assetpolish.com/assets/colour-nature/butterfly-flutter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4016e995c162f114d3b2779cabcce1e036005299f5b27ab698479cdfc2722d78"
+  },
+  "n5": {
+    "id": "colour-nature-forest-mushroom",
+    "url": "https://www.assetpolish.com/assets/colour-nature/forest-mushroom.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "76c67a0aec137bd63f0aa185e509cd538de6ec55cc52c11779ff5adf48e1ebba"
+  },
+  "n6": {
+    "id": "colour-nature-little-seedling",
+    "url": "https://www.assetpolish.com/assets/colour-nature/little-seedling.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1024e7db80443eea6c6bc8f2d563d1c85e2a3a56b5c3f9aac0c6d627ee9f8a02"
+  },
+  "n7": {
+    "id": "colour-nature-sweet-strawberry",
+    "url": "https://www.assetpolish.com/assets/colour-nature/sweet-strawberry.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2f570d7a1cdfe4cc68e4323f4921fd626fd23b062624b3eefdcf09d926e7018b"
+  },
+  "n8": {
+    "id": "colour-nature-sleepy-moon",
+    "url": "https://www.assetpolish.com/assets/colour-nature/sleepy-moon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9c8bb7fe594d9f0a44237c5302e11e6f419d194795fb6a0df3ef6b4d52375970"
+  },
+  "n9": {
+    "id": "colour-nature-happy-acorn",
+    "url": "https://www.assetpolish.com/assets/colour-nature/happy-acorn.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bf457f8550c8e685567f8de96e3527fa68b1c2be872fe1659c40457c727607b1"
+  },
+  "n10": {
+    "id": "colour-nature-waterfall-cascade",
+    "url": "https://www.assetpolish.com/assets/colour-nature/waterfall-cascade.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a81928ebc55abe42fb4544c31d76e3228972fa85c7a48cbc0c47f0df8b95145d"
+  },
+  "n11": {
+    "id": "colour-nature-volcano-plume",
+    "url": "https://www.assetpolish.com/assets/colour-nature/volcano-plume.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "45db37cd30f06442fea0c5b976425275d38b48e14def97bdad95b5b991725e39"
+  },
+  "n12": {
+    "id": "colour-nature-glacier-crevasse",
+    "url": "https://www.assetpolish.com/assets/colour-nature/glacier-crevasse.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4df6508781ff4d81a8c571002b2c509ffb827822507d90a52456569f767f2424"
+  },
+  "n13": {
+    "id": "colour-nature-desert-dunes",
+    "url": "https://www.assetpolish.com/assets/colour-nature/desert-dunes.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f8844bcceea746c7317c6ae8935fec71f3527e9604d5be9026663a45ea40318a"
+  },
+  "n14": {
+    "id": "colour-nature-canyon-walls",
+    "url": "https://www.assetpolish.com/assets/colour-nature/canyon-walls.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4ffe19cecce650b21c8c60677190cae9f9f6a27b50f5669ef1fa15121b052627"
+  },
+  "n15": {
+    "id": "colour-nature-crystal-cluster",
+    "url": "https://www.assetpolish.com/assets/colour-nature/crystal-cluster.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1d25b516d0394d5d6f0c43f47a127eaaf2464917f28c327d12fb42d281f7cdb6"
+  },
+  "n16": {
+    "id": "colour-nature-geode-slice",
+    "url": "https://www.assetpolish.com/assets/colour-nature/geode-slice.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b383c64e1575d12b46d4cf3991c2b8414e7941a0bef00df6ab3f2888670042c2"
+  },
+  "n17": {
+    "id": "colour-nature-fossil-ammonite",
+    "url": "https://www.assetpolish.com/assets/colour-nature/fossil-ammonite.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c5f23d7d9ff6155f518e9c7ac55e947a32a32cf5fc4fbda6bb6ee56214b149ea"
+  },
+  "n18": {
+    "id": "colour-nature-meteor-streak",
+    "url": "https://www.assetpolish.com/assets/colour-nature/meteor-streak.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c5e52d719b555858ec0d5ae692ff401a4c106981eece60c9396fa3e5de75c4e7"
+  },
+  "n19": {
+    "id": "colour-nature-aurora-ribbons",
+    "url": "https://www.assetpolish.com/assets/colour-nature/aurora-ribbons.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4a2d55a31dfc74316ddd14131f063f34bc1a21371d540909a34e430fe4d4bd6f"
+  },
+  "n20": {
+    "id": "colour-nature-tidal-pool",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tidal-pool.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9d504dd661834d7c98a43949b3162af5c081842015d8d9028553200b2a09acb2"
+  },
+  "n21": {
+    "id": "colour-nature-sea-arch",
+    "url": "https://www.assetpolish.com/assets/colour-nature/sea-arch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f63205fec534cfb78bda0049a1991ba890b2784f067a8d70d541869012838f67"
+  },
+  "n22": {
+    "id": "colour-nature-coral-branch",
+    "url": "https://www.assetpolish.com/assets/colour-nature/coral-branch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7a272610565983237e0b15745a783ef402968bf9b395213670a297d0e6d442f2"
+  },
+  "n23": {
+    "id": "colour-nature-kelp-forest",
+    "url": "https://www.assetpolish.com/assets/colour-nature/kelp-forest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8d766497ccc79ea7306c956bb2241ffc8e6fe2e6bbee80f7d872704d239d7eec"
+  },
+  "n24": {
+    "id": "colour-nature-river-delta",
+    "url": "https://www.assetpolish.com/assets/colour-nature/river-delta.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ede51a0ab8043a8b135f6af712ccfc3a6ba0d11f84d3a9498d7e543d85682cac"
+  },
+  "n25": {
+    "id": "colour-nature-pebble-cairn",
+    "url": "https://www.assetpolish.com/assets/colour-nature/pebble-cairn.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "79ae63510914e06e365177284fa518f529255b1c2be4837247fd0694dc30256d"
+  },
+  "n26": {
+    "id": "colour-nature-iceberg-floe",
+    "url": "https://www.assetpolish.com/assets/colour-nature/iceberg-floe.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "97b99f6c1aaa42c304e3aee230f5688f65b6a12b708991be94309da02bb3b48a"
+  },
+  "n27": {
+    "id": "colour-nature-spring-geyser",
+    "url": "https://www.assetpolish.com/assets/colour-nature/spring-geyser.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "29d4d01a4f8d32c210c35cfa1e601ab995f8bc20ab0b4721c9fafdf7e477a95b"
+  },
+  "n28": {
+    "id": "colour-nature-thunderbolt-fork",
+    "url": "https://www.assetpolish.com/assets/colour-nature/thunderbolt-fork.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dbd1e52e5c9569dcff1ea10c57a9b3ca13855d9740db16aef7131fda9d0807b6"
+  },
+  "n29": {
+    "id": "colour-nature-eclipse-halo",
+    "url": "https://www.assetpolish.com/assets/colour-nature/eclipse-halo.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "12f79412522e7df1fe9576daf2f16e9c2df476bb5bc51223d90477ec94453894"
+  },
+  "n30": {
+    "id": "colour-nature-lichen-branch",
+    "url": "https://www.assetpolish.com/assets/colour-nature/lichen-branch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7f17791196cf7dc2ca1856f347d8f6996bd6386b9b48fd4769644042e8d910d0"
+  },
+  "n31": {
+    "id": "colour-nature-terrarium-layers",
+    "url": "https://www.assetpolish.com/assets/colour-nature/terrarium-layers.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "53744bbecf5cec0e78c6eb5e00e5eb37a41aaaae37b4313b3e56471a79b8c176"
+  },
+  "n32": {
+    "id": "colour-nature-sunflower-bloom",
+    "url": "https://www.assetpolish.com/assets/colour-nature/sunflower-bloom.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "50fc22b4e9397dbc2720f51408da76f6cde654f5da98bf12f74d4fff5be9a98f"
+  },
+  "n33": {
+    "id": "colour-nature-wick-watering-planter",
+    "url": "https://www.assetpolish.com/assets/colour-nature/wick-watering-planter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "46a20a41cb87b689485bd2eeebf0c3640e90bce8830480532c11b9891f1a03d7"
+  },
+  "n34": {
+    "id": "colour-nature-garden-boot",
+    "url": "https://www.assetpolish.com/assets/colour-nature/garden-boot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6cc3d203b542bceb913f3de3102fb7bfd746d281bae4e58caf3e5a9b306ed218"
+  },
+  "n35": {
+    "id": "colour-nature-venus-flytrap-snack",
+    "url": "https://www.assetpolish.com/assets/colour-nature/venus-flytrap-snack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f3795e1c2b4217afdfc881a0fb82c9732236cb0dc6c077d6e5fd49716c3881ef"
+  },
+  "n36": {
+    "id": "colour-nature-mangrove-root-tangle",
+    "url": "https://www.assetpolish.com/assets/colour-nature/mangrove-root-tangle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "95baa84ed45c19d4ed58864ccd3b0b8022c665b35c3f6a7cdef477763330e261"
+  },
+  "n37": {
+    "id": "colour-nature-redwood-grove",
+    "url": "https://www.assetpolish.com/assets/colour-nature/redwood-grove.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9ee168f77df9c41bb01d9543b457afc0f3be8d74814f66fe8c662d50d3080450"
+  },
+  "n38": {
+    "id": "colour-nature-dune-grass-breeze",
+    "url": "https://www.assetpolish.com/assets/colour-nature/dune-grass-breeze.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "90a205493d088ad70ede83a1b59cd293acbfb6ca274a56462d907a50ff3dbc4d"
+  },
+  "n39": {
+    "id": "colour-nature-cloud-shelf-sunset",
+    "url": "https://www.assetpolish.com/assets/colour-nature/cloud-shelf-sunset.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "11493f1fc4a8d2669f93e6d39210b1f601ece99d02fc038e39d6124d19f88a7d"
+  },
+  "n40": {
+    "id": "colour-nature-horsetail-fern",
+    "url": "https://www.assetpolish.com/assets/colour-nature/horsetail-fern.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7568a4eb0e88fe1203e1c2879649c86617f95fa5aa8fe84004628284c43c0b60"
+  },
+  "n41": {
+    "id": "colour-nature-tidal-anemone",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tidal-anemone.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7caf1dbe18da33da54d74d514f380f5a5fc8e3c4296d1f6534d18af5098df17a"
+  },
+  "n42": {
+    "id": "colour-nature-meteor-crater-lake",
+    "url": "https://www.assetpolish.com/assets/colour-nature/meteor-crater-lake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "66beabcb9743b24f0faf493cfb5d202505122c6ab058c00b878a855777c8e013"
+  },
+  "n43": {
+    "id": "colour-nature-bird-feeder-hopper",
+    "url": "https://www.assetpolish.com/assets/colour-nature/bird-feeder-hopper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a112802d99b3b83679511a89272184fc08c1f7e622026564991aaf21a0eebfde"
+  },
+  "n44": {
+    "id": "colour-nature-frog-pond-edge",
+    "url": "https://www.assetpolish.com/assets/colour-nature/frog-pond-edge.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c8a199e7db10c743b047bddc638080de7bcd4348410fff300d28dd095d67555d"
+  },
+  "n45": {
+    "id": "colour-nature-dragonfly-emergence-stem",
+    "url": "https://www.assetpolish.com/assets/colour-nature/dragonfly-emergence-stem.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ad2aadc0cc6a0d4a5cf2291b8e32da80d5a4e989103f108de76d99e9268ab985"
+  },
+  "n46": {
+    "id": "colour-nature-fallen-log-refuge",
+    "url": "https://www.assetpolish.com/assets/colour-nature/fallen-log-refuge.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "20dbe44931fedaadd02b2363aefea6a03e42e699bc21bc3e0d90284f0ae7fb28"
+  },
+  "n47": {
+    "id": "colour-nature-termite-mound-profile",
+    "url": "https://www.assetpolish.com/assets/colour-nature/termite-mound-profile.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d3856489c12a4b4e734c356147df4b9c1d43b5aa628593afca8f377c85c8e473"
+  },
+  "n48": {
+    "id": "colour-nature-bee-nesting-block",
+    "url": "https://www.assetpolish.com/assets/colour-nature/bee-nesting-block.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e3908f17ec5181daf62fa8d4f9bc3ec3c330b8051266a5d5a941443051380ac5"
+  },
+  "n49": {
+    "id": "colour-nature-seagrass-meadow-floor",
+    "url": "https://www.assetpolish.com/assets/colour-nature/seagrass-meadow-floor.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4527908cdb23d214585e1d4358d5a2018fcf28967a3f841a375e13e0ebbb7f13"
+  },
+  "n50": {
+    "id": "colour-nature-permeable-path-rain-soak",
+    "url": "https://www.assetpolish.com/assets/colour-nature/permeable-path-rain-soak.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7c3d5f9af8e08aaa0981937788304a345efffaf9522d3a5982334997aabe1243"
+  },
+  "n51": {
+    "id": "colour-nature-burrow-entrance-meadow",
+    "url": "https://www.assetpolish.com/assets/colour-nature/burrow-entrance-meadow.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ceb98a7d02c49b041ea582575ae2322810a7309dda195741e4bfd54becf55db7"
+  },
+  "n52": {
+    "id": "colour-nature-bat-roost-box",
+    "url": "https://www.assetpolish.com/assets/colour-nature/bat-roost-box.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "43c39ae2112ba917b3d2547b1fa76dd42bcfa299a53cd65e1695caa748d0ad66"
+  },
+  "n53": {
+    "id": "colour-nature-kangaroo-paw-bloom",
+    "url": "https://www.assetpolish.com/assets/colour-nature/kangaroo-paw-bloom.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "578b8d47c88462b5d7358ec5216b09d7a46590541290add88f4d98bcf46f2dad"
+  },
+  "n54": {
+    "id": "colour-nature-gumnut-cluster",
+    "url": "https://www.assetpolish.com/assets/colour-nature/gumnut-cluster.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3614b295c760df201421e34cc8b8e7498242c69af7db6430491c7ef4a9e1a637"
+  },
+  "n55": {
+    "id": "colour-nature-banksia-seed-cone",
+    "url": "https://www.assetpolish.com/assets/colour-nature/banksia-seed-cone.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "84a2c64d8392cac20b9e63827f95b8bde455389e1e8f61d31d7182e7c2e14bff"
+  },
+  "n56": {
+    "id": "colour-nature-tree-resin-bead",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tree-resin-bead.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0927d223a5ede479bf5ead29a73b427a1eac13c0e72450fc244757dbff25974d"
+  },
+  "n57": {
+    "id": "colour-nature-tidal-wrack-line",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tidal-wrack-line.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "69fb40e39f33c2867f5cfb5b9e6b13c159ace7ccb827f8a1e9c1ad3413672a1a"
+  },
+  "n58": {
+    "id": "colour-nature-waterbug-ripple",
+    "url": "https://www.assetpolish.com/assets/colour-nature/waterbug-ripple.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cb8b875c6e75781d14400ebae9d57ea2ecd51bbc8b5d378036a3c2d61a9fec33"
+  },
+  "n59": {
+    "id": "colour-nature-coastal-oyster-reef",
+    "url": "https://www.assetpolish.com/assets/colour-nature/coastal-oyster-reef.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "15115933eea1c9deaf6736cfc0899e04275e7cd2bf5df1002c7d33f919497c99"
+  },
+  "n60": {
+    "id": "colour-nature-orchid-epiphyte-branch",
+    "url": "https://www.assetpolish.com/assets/colour-nature/orchid-epiphyte-branch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4e66f682b92ee04dc0340c7034f9e2f8794af30281e0e313797336fbb6bdc687"
+  },
+  "n61": {
+    "id": "colour-nature-rockery-crevice-plants",
+    "url": "https://www.assetpolish.com/assets/colour-nature/rockery-crevice-plants.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "18032b20cb70b6e2dd5bb9050e2feee403136fc9249a96a4e7f8724573eeca27"
+  },
+  "n62": {
+    "id": "colour-nature-moon-snail-egg-collar",
+    "url": "https://www.assetpolish.com/assets/colour-nature/moon-snail-egg-collar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "765e84541522f74772679468c9e5b221a7f740f2e8854902d8cac3b071ed9f01"
+  },
+  "n63": {
+    "id": "colour-nature-leafcutter-ant-trail",
+    "url": "https://www.assetpolish.com/assets/colour-nature/leafcutter-ant-trail.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0cf515d44e95d882ffad56151c6f5cfe7077ae76d4d882365b411233d0b8c928"
+  },
+  "n64": {
+    "id": "colour-nature-leaf-curl-compost",
+    "url": "https://www.assetpolish.com/assets/colour-nature/leaf-curl-compost.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "31e7d8e014cdeb6ae32d53a18bec276b73ab830f87a035313cf0317b0c863fed"
+  },
+  "n65": {
+    "id": "colour-nature-fern-frond-understory",
+    "url": "https://www.assetpolish.com/assets/colour-nature/fern-frond-understory.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "291c11755fa3811d449dcc78c9f92197f3896c574e3725dfe50f574e4a68d98b"
+  },
+  "n66": {
+    "id": "colour-nature-wildlife-camera-trap",
+    "url": "https://www.assetpolish.com/assets/colour-nature/wildlife-camera-trap.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ad5e5a8c9cdd6fe7a210fddbbe0ea46079fab4bad8bb377d0c5a6a5421da2770"
+  },
+  "n67": {
+    "id": "colour-nature-wildlife-underpass-crossing",
+    "url": "https://www.assetpolish.com/assets/colour-nature/wildlife-underpass-crossing.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0a12354cacd6205336f8f075a14163aa47ad408440cb12a63e3d9d74e963a17b"
+  },
+  "n68": {
+    "id": "colour-nature-bracken-fiddlehead",
+    "url": "https://www.assetpolish.com/assets/colour-nature/bracken-fiddlehead.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "30c58bf9998628a952f0ab0b5e29e9846e85953e115f8f638f2fcbda9534880d"
+  },
+  "n69": {
+    "id": "colour-nature-kingfisher-perch",
+    "url": "https://www.assetpolish.com/assets/colour-nature/kingfisher-perch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "67c18d7dbd3cec731aa5afd6354402dd243655ddc2aaafeabd5e35d7f5695f92"
+  },
+  "n70": {
+    "id": "colour-nature-mossy-stump-shelter",
+    "url": "https://www.assetpolish.com/assets/colour-nature/mossy-stump-shelter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "415f913e18dfe2c63b4ac5d246df9a714d491dc9d3dbda79efba5f3888514596"
+  },
+  "n71": {
+    "id": "colour-nature-fern-spore-print-card",
+    "url": "https://www.assetpolish.com/assets/colour-nature/fern-spore-print-card.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eaad6f71062cc66750d79c3367a756c8d64d4944b9ef0e5996abb649b9a5478c"
+  },
+  "n72": {
+    "id": "colour-nature-dew-on-spiderweb",
+    "url": "https://www.assetpolish.com/assets/colour-nature/dew-on-spiderweb.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "06da100e86c5d9777f7d39ebb7a4e13228d4149f9f30a3b5f59c9c5802750c7b"
+  },
+  "n73": {
+    "id": "colour-nature-cicada-shell",
+    "url": "https://www.assetpolish.com/assets/colour-nature/cicada-shell.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "aac2cadfa2eafc0c040ba6eb5ef59dc68b8c935c5f3d5b4554aeea7bafecb233"
+  },
+  "n74": {
+    "id": "colour-nature-milkweed-seed-parachute",
+    "url": "https://www.assetpolish.com/assets/colour-nature/milkweed-seed-parachute.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ed794da301de57a9a4216e3b28a8dbf4a8b79d9428fa834385673c7449f8642e"
+  },
+  "n75": {
+    "id": "colour-nature-mayfly-nymph-underwater",
+    "url": "https://www.assetpolish.com/assets/colour-nature/mayfly-nymph-underwater.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9d6a8f35d01c547a381b697d9b2d75da77bb26abe9d70c9d177f7afdcec2f6ec"
+  },
+  "n76": {
+    "id": "colour-nature-lichen-rosette-rock",
+    "url": "https://www.assetpolish.com/assets/colour-nature/lichen-rosette-rock.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3ca039931b6196d342aa627423611707e520b8a43165cad33276039f4ea180b9"
+  },
+  "n77": {
+    "id": "colour-nature-heron-footprints-mud",
+    "url": "https://www.assetpolish.com/assets/colour-nature/heron-footprints-mud.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4bf4abd4d381f4b51f7493b74118aec96981fcfbcda2268f7f44e0d05f620c19"
+  },
+  "n78": {
+    "id": "colour-nature-acorn-cap-nest",
+    "url": "https://www.assetpolish.com/assets/colour-nature/acorn-cap-nest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "86a1588cee27c3f7e5fb4254b251dca3ee0d94e50acecb1ec143072c9d0139d3"
+  },
+  "n79": {
+    "id": "colour-nature-fern-spore-sori",
+    "url": "https://www.assetpolish.com/assets/colour-nature/fern-spore-sori.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "88304f0198afed1705ace52acbe1bf93081aff5b1f1b545d441edf25f7ddbe90"
+  },
+  "n80": {
+    "id": "colour-nature-wild-bee-pollen-basket",
+    "url": "https://www.assetpolish.com/assets/colour-nature/wild-bee-pollen-basket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9f4ae564464c07554399758a5db722974e94911bde3ab8f590efd99c9411a1dc"
+  },
+  "n81": {
+    "id": "colour-nature-dragonfly-damselfly-wing",
+    "url": "https://www.assetpolish.com/assets/colour-nature/dragonfly-damselfly-wing.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5bb680153181156ec3afa4a9b5e0a1f2c50c711ca25c4e796ce955729fa841f9"
+  },
+  "n82": {
+    "id": "colour-nature-seedling-rain-collar",
+    "url": "https://www.assetpolish.com/assets/colour-nature/seedling-rain-collar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e513248e51725947da71a51f8c88c4bb506069a4a2313db92ab16f99ca7a7a02"
+  },
+  "n83": {
+    "id": "colour-nature-rock-pool-limpet",
+    "url": "https://www.assetpolish.com/assets/colour-nature/rock-pool-limpet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8dd0862a12eed7cf5b0c6047c23fd43fc28be0ea8d5275fa08248449ac96d64e"
+  },
+  "n84": {
+    "id": "colour-nature-buried-seed-germination",
+    "url": "https://www.assetpolish.com/assets/colour-nature/buried-seed-germination.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6d64fd7887a3d6124881a4a369f62840d596c17482df417645100ff21ab03ac7"
+  },
+  "n85": {
+    "id": "colour-nature-tree-hollow-entrance",
+    "url": "https://www.assetpolish.com/assets/colour-nature/tree-hollow-entrance.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1c0b9bda304f519d5fb9ab998ab184eb9bb8f48edc3688cdf417677aa5744ae3"
+  },
+  "n86": {
+    "id": "colour-nature-moonlit-moth-petal",
+    "url": "https://www.assetpolish.com/assets/colour-nature/moonlit-moth-petal.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9bb41b8e867b528d936bb736d58b2e10818022bb4491a3ef3fd6397017568113"
+  },
+  "n87": {
+    "id": "colour-nature-saltmarsh-succulent",
+    "url": "https://www.assetpolish.com/assets/colour-nature/saltmarsh-succulent.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dd19f0e1f13cee5cbda591dab8b850e4a1090bc30f708f73e78d64a5f516c298"
+  },
+  "n88": {
+    "id": "colour-nature-riverstone-moss-island",
+    "url": "https://www.assetpolish.com/assets/colour-nature/riverstone-moss-island.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "956cc19e1114f9f69820c3b1f488cfe1d4a733ef5c39c0751867ca5747788a09"
+  },
+  "n89": {
+    "id": "colour-nature-pine-cone-scales-open",
+    "url": "https://www.assetpolish.com/assets/colour-nature/pine-cone-scales-open.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "df5c58d34866a679e6af44d16c735cd96d7a9d27ea3458c92ea8d3a645b912ec"
+  },
+  "n90": {
+    "id": "colour-nature-butterfly-chrysalis-leaf",
+    "url": "https://www.assetpolish.com/assets/colour-nature/butterfly-chrysalis-leaf.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "461a645dc0527259c50daeec7eac59f4bc41b480efae6ce2ed4f3dd74a9ec0d5"
+  },
+  "n91": {
+    "id": "colour-nature-shell-cast-nest",
+    "url": "https://www.assetpolish.com/assets/colour-nature/shell-cast-nest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "db28c5877746250c0ad4b247d15ebba177290a448b37b30e5dde29ebc1f338c4"
+  },
+  "n92": {
+    "id": "colour-nature-sunlit-leaf-veins",
+    "url": "https://www.assetpolish.com/assets/colour-nature/sunlit-leaf-veins.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "19a2668dfb676db283cfd27d0b0bd5ae2925c7a0cf4e1a251dfd61182c0feafd"
+  },
+  "t0": {
+    "id": "colour-travel-holiday-suitcase",
+    "url": "https://www.assetpolish.com/assets/colour-travel/holiday-suitcase.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "959ad0cf7a027ba3e18629beb98b59d2d277a7af9a78ef89e083c571ec68e279"
+  },
+  "t1": {
+    "id": "colour-travel-paper-airplane",
+    "url": "https://www.assetpolish.com/assets/colour-travel/paper-airplane.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a7e1d9e3e73d7f446eca15f5bd8e5336c16947f375ac545048d69525a809e1b7"
+  },
+  "t2": {
+    "id": "colour-travel-sunny-beach",
+    "url": "https://www.assetpolish.com/assets/colour-travel/sunny-beach.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fecc132db65addb22521ac04db7a3eded3cefb971a6ae444fd22fb047d14ef68"
+  },
+  "t3": {
+    "id": "colour-travel-mountain-escape",
+    "url": "https://www.assetpolish.com/assets/colour-travel/mountain-escape.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9dba7bcb824801bceba751468ee2bef11b58ba69427b207e0bf41785fcd91446"
+  },
+  "t4": {
+    "id": "colour-travel-adventure-compass",
+    "url": "https://www.assetpolish.com/assets/colour-travel/adventure-compass.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e5ac5ac7dbc3840ada14877768fe798eb0e1afb1f8e8d3b296bb2caa02cf517b"
+  },
+  "t5": {
+    "id": "colour-travel-road-trip",
+    "url": "https://www.assetpolish.com/assets/colour-travel/road-trip.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "45ad69c5c6fd070a088d06168c4659cc8f0a3abf9856699dc223316af82166e7"
+  },
+  "t6": {
+    "id": "colour-travel-travel-camera",
+    "url": "https://www.assetpolish.com/assets/colour-travel/travel-camera.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "71f97da821892e4180d23350766670ace37719c63f93587025a6bfdafae372e1"
+  },
+  "t7": {
+    "id": "colour-travel-world-explorer",
+    "url": "https://www.assetpolish.com/assets/colour-travel/world-explorer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1bd5b0ea3af557288ee21d3555cc59f88612f1de2b510f99dd84eb5709470756"
+  },
+  "t8": {
+    "id": "colour-travel-camping-tent",
+    "url": "https://www.assetpolish.com/assets/colour-travel/camping-tent.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6419cd9847fbb91f1c2ce54000ac828bb4cb9d38bc754ac9105f1fbc2f7cf4e7"
+  },
+  "t9": {
+    "id": "colour-travel-destination-pin",
+    "url": "https://www.assetpolish.com/assets/colour-travel/destination-pin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "85ad95fc300c76d7cf6b199e64156160601f943c6c5c6ccb1631f5ce27aed78d"
+  },
+  "t10": {
+    "id": "colour-travel-hot-air-balloon",
+    "url": "https://www.assetpolish.com/assets/colour-travel/hot-air-balloon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "96d2d5f7e4287f4659dfde76d135f89fa3bcc8dfff170a6291dc6eef72bf7c5d"
+  },
+  "t11": {
+    "id": "colour-travel-snorkel-mask",
+    "url": "https://www.assetpolish.com/assets/colour-travel/snorkel-mask.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9b173eb8f5e92f27c4ab9c5e677d18307c1d8063e554e5652b594bcb31225d20"
+  },
+  "t12": {
+    "id": "colour-travel-diving-fins",
+    "url": "https://www.assetpolish.com/assets/colour-travel/diving-fins.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a3aa96fe541844fa99a76a231ce6a45a276dc8659dc1eda360bf449e7024d019"
+  },
+  "t13": {
+    "id": "colour-travel-surfboard-wax",
+    "url": "https://www.assetpolish.com/assets/colour-travel/surfboard-wax.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1570f18967434f4aab91008362c8c2081c5826e21930b4697de3bfc7516180aa"
+  },
+  "t14": {
+    "id": "colour-travel-beach-ball-bounce",
+    "url": "https://www.assetpolish.com/assets/colour-travel/beach-ball-bounce.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0db19e2921786429004a1a1e8ec6e9ff9ccc9bde074398ce1dde96e8a1f1278c"
+  },
+  "t15": {
+    "id": "colour-travel-hammock-rest",
+    "url": "https://www.assetpolish.com/assets/colour-travel/hammock-rest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2754a4e1db90c808d6deb48fa2df4e3c32fc4951217338d12667b449b60e0efd"
+  },
+  "t16": {
+    "id": "colour-travel-coastal-lighthouse",
+    "url": "https://www.assetpolish.com/assets/colour-travel/coastal-lighthouse.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fbc019303c40562e29c957cc409c3b732d3ddc11fc1c89ed9e5200e654e0f975"
+  },
+  "t17": {
+    "id": "colour-travel-palm-island",
+    "url": "https://www.assetpolish.com/assets/colour-travel/palm-island.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "25392f27883ad90dbb7fbffc411ade9b1c339106f0d369a415a4fbd304fc4286"
+  },
+  "t18": {
+    "id": "colour-travel-cruise-anchor",
+    "url": "https://www.assetpolish.com/assets/colour-travel/cruise-anchor.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "71e35a4a6cdd808409956dec442d221a80ef2419d64135a8690d89b414f19e69"
+  },
+  "t19": {
+    "id": "colour-travel-travel-neck-pillow",
+    "url": "https://www.assetpolish.com/assets/colour-travel/travel-neck-pillow.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "267b1fa7d95b5c2656ce4564b72de4a780310f289ba3b4bd8efb022d13042d83"
+  },
+  "t20": {
+    "id": "colour-travel-souvenir-postcard",
+    "url": "https://www.assetpolish.com/assets/colour-travel/souvenir-postcard.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "90f94aa70f90cc15d0abd6850fec7c264804e6e3ad79fa76948176627dc826be"
+  },
+  "t21": {
+    "id": "colour-travel-photo-booth-strip",
+    "url": "https://www.assetpolish.com/assets/colour-travel/photo-booth-strip.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7f67f823994ecf986f8e0efb7de5ed770eb2bf7abf27626d4005a0419b61543a"
+  },
+  "t22": {
+    "id": "colour-travel-seashell-keepsake",
+    "url": "https://www.assetpolish.com/assets/colour-travel/seashell-keepsake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a6451a7a32916482470b90ce9388d7d0338ad2423eb9bca2d6eb2cf4b788008f"
+  },
+  "t23": {
+    "id": "colour-travel-sandcastle-towers",
+    "url": "https://www.assetpolish.com/assets/colour-travel/sandcastle-towers.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6413ea3af265cd7a17544645803b72b495729f91746cdf188b935a2b02121bc0"
+  },
+  "t24": {
+    "id": "colour-travel-striped-beach-towel",
+    "url": "https://www.assetpolish.com/assets/colour-travel/striped-beach-towel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d2bd96219a3d8319e73c8723c0ec0e31f6688b7316246598d91dafffadf831f5"
+  },
+  "t25": {
+    "id": "colour-travel-hiking-gaiters",
+    "url": "https://www.assetpolish.com/assets/colour-travel/hiking-gaiters.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "98c6fce42e6abfdb35b67f92fb67f9e4a932f32db9e64466f30a4d1781d3857f"
+  },
+  "t26": {
+    "id": "colour-travel-picnic-hamper",
+    "url": "https://www.assetpolish.com/assets/colour-travel/picnic-hamper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6e32021224961ad3d1dd13e7928096c5f6174614f4e47f6b636cd6530590adc7"
+  },
+  "t27": {
+    "id": "colour-travel-ferry-lifebuoy",
+    "url": "https://www.assetpolish.com/assets/colour-travel/ferry-lifebuoy.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0b22db81ecd7819a41159ea96d2157f822a22ae12cf3e212227738162d7132bc"
+  },
+  "t28": {
+    "id": "colour-travel-travel-journal-lock",
+    "url": "https://www.assetpolish.com/assets/colour-travel/travel-journal-lock.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "facf6b929a7ec0882ca05a03ef998a08bd02756810fc628e88fe2f8034bbc101"
+  },
+  "t29": {
+    "id": "colour-travel-stargazing-telescope",
+    "url": "https://www.assetpolish.com/assets/colour-travel/stargazing-telescope.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8e12fd1f81e28aca30fe9fdd1c5d30a150d873fc84b7e0fefa20f1ae555d8b91"
+  },
+  "t30": {
+    "id": "colour-travel-train-window",
+    "url": "https://www.assetpolish.com/assets/colour-travel/train-window.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "667cf9ba0bcd6e07f434e7fdce69ab5546871e17ec088a0720a644a320f31293"
+  },
+  "t31": {
+    "id": "colour-travel-river-crossing-stones",
+    "url": "https://www.assetpolish.com/assets/colour-travel/river-crossing-stones.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8e6bf9bd01e05e232045249abf81916c82a1e4827c7afec110115e3be791d161"
+  },
+  "t32": {
+    "id": "colour-travel-departure-board",
+    "url": "https://www.assetpolish.com/assets/colour-travel/departure-board.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2e42ee46004a1de3cb8a9ff9055158c656d255d5f4b4d1c105b39cb627d86303"
+  },
+  "t33": {
+    "id": "colour-travel-river-lookout-platform",
+    "url": "https://www.assetpolish.com/assets/colour-travel/river-lookout-platform.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3b72d8733abb07fe0e93e79c7a1c64100b88dca0e8d795656c951dbc622df865"
+  },
+  "t34": {
+    "id": "colour-travel-ferry-ticket",
+    "url": "https://www.assetpolish.com/assets/colour-travel/ferry-ticket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f38fc072e564b28dc0ea82156be4f698364b974bdba19f576b443faad853f384"
+  },
+  "t35": {
+    "id": "colour-travel-accessible-beach-mat",
+    "url": "https://www.assetpolish.com/assets/colour-travel/accessible-beach-mat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b5047256a79bf400a08daac9f42d4d3cd1b1f331023846e3800fd546281817e8"
+  },
+  "t36": {
+    "id": "colour-travel-cliffside-sky-bridge",
+    "url": "https://www.assetpolish.com/assets/colour-travel/cliffside-sky-bridge.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7ada4c73b05ca6d8dd9db7408221ea0196d1fa1b0b60a8525afaa3ab7d583b4c"
+  },
+  "t37": {
+    "id": "colour-travel-street-art-walking-tour",
+    "url": "https://www.assetpolish.com/assets/colour-travel/street-art-walking-tour.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dd8f8a65251a1939a2212fcbb5f92b4ec2f6efc8dc45a346d1245567b20a54ab"
+  },
+  "t38": {
+    "id": "colour-travel-rainy-city-walk",
+    "url": "https://www.assetpolish.com/assets/colour-travel/rainy-city-walk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6fe8acf9bb9d08cd48021a72640051a2a6d2e9dd29c5acc0adf61617ff24d7ea"
+  },
+  "t39": {
+    "id": "colour-travel-night-market-lanterns",
+    "url": "https://www.assetpolish.com/assets/colour-travel/night-market-lanterns.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a77e80005b31204b058e7cde54304bde89323806bd694849cb6d5954fedc8437"
+  },
+  "t40": {
+    "id": "colour-travel-coastal-tide-pools",
+    "url": "https://www.assetpolish.com/assets/colour-travel/coastal-tide-pools.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8a8ecf0b1fd7884afe2fdbd2d7c7c213ce641e05a6e5e8ca78afc70929b4fbe2"
+  },
+  "t41": {
+    "id": "colour-travel-forest-canopy-boardwalk",
+    "url": "https://www.assetpolish.com/assets/colour-travel/forest-canopy-boardwalk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1eecc383506c174a9284d8e078bdd1c5fde4c4956280ea3a6d0bf37e216f4164"
+  },
+  "t42": {
+    "id": "colour-travel-lakeside-picnic-pier",
+    "url": "https://www.assetpolish.com/assets/colour-travel/lakeside-picnic-pier.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2856ce1d0d278abadbfb8f827fb7d8a79514e03cb9af08e944444b87c1e73ee9"
+  },
+  "t43": {
+    "id": "colour-travel-open-air-cinema-night",
+    "url": "https://www.assetpolish.com/assets/colour-travel/open-air-cinema-night.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8e45acfe2ca6c85d6458703dbb399752559d34807ce52c37cc1541325d004353"
+  },
+  "t44": {
+    "id": "colour-travel-heritage-tram-ride",
+    "url": "https://www.assetpolish.com/assets/colour-travel/heritage-tram-ride.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1cccdfbb1df3e0739e994800ef0e191b577defdd4f5133a28b618532381a1f55"
+  },
+  "t45": {
+    "id": "colour-travel-city-aquarium-visit",
+    "url": "https://www.assetpolish.com/assets/colour-travel/city-aquarium-visit.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0fafc3627fc2214a7efb775e8f4002114a2ba19ef483a68d5a9089ffb73c9708"
+  },
+  "t46": {
+    "id": "colour-travel-island-ferry-deck",
+    "url": "https://www.assetpolish.com/assets/colour-travel/island-ferry-deck.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7436505a5661700e1ef38202a053d47c8c47c10cd7aa640fae9288cd5729b3b5"
+  },
+  "t47": {
+    "id": "colour-travel-snowshoe-trail",
+    "url": "https://www.assetpolish.com/assets/colour-travel/snowshoe-trail.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "38e6f5cdb4fa06bb53c8ba00e26ab7e74ad9af15490e091a68497e65aa6874ea"
+  },
+  "t48": {
+    "id": "colour-travel-desert-dune-sunset",
+    "url": "https://www.assetpolish.com/assets/colour-travel/desert-dune-sunset.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5c7c7da108266b69dc9f91f7a5e86af4a1d34e2b4089517d328bcdb6d2e0021a"
+  },
+  "t49": {
+    "id": "colour-travel-airport-window-watcher",
+    "url": "https://www.assetpolish.com/assets/colour-travel/airport-window-watcher.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4b73881722076f0b436fde91ea3f1ea56b32bcd3eaff1e087fa2b094a095f798"
+  },
+  "t50": {
+    "id": "colour-travel-coastal-cove-snorkel",
+    "url": "https://www.assetpolish.com/assets/colour-travel/coastal-cove-snorkel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ef8dc8e77641bcec567356a73717b5a994d5c00fd482c45590014323c0b29c6e"
+  },
+  "t51": {
+    "id": "colour-travel-cultural-festival-fan",
+    "url": "https://www.assetpolish.com/assets/colour-travel/cultural-festival-fan.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "faed8bff8139059ca5b8bd5325e0ac8791ba9b6333413a53ce1b70f026771d29"
+  },
+  "t52": {
+    "id": "colour-travel-eco-lodge-cabin",
+    "url": "https://www.assetpolish.com/assets/colour-travel/eco-lodge-cabin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b72cab2585b025e556135888fb3675283e01e792a9e12e858f9264c67a7b079"
+  },
+  "t53": {
+    "id": "colour-travel-roadside-viewpoint",
+    "url": "https://www.assetpolish.com/assets/colour-travel/roadside-viewpoint.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "53f3a4395e9e892f7ab2f9b69ea24e17550d0e55179758574eabbf4561b48617"
+  },
+  "t54": {
+    "id": "colour-travel-travel-sketchbook",
+    "url": "https://www.assetpolish.com/assets/colour-travel/travel-sketchbook.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1b004d259a591540f59177285591526fee6ccd7368bbf464b1fc2f2704246c16"
+  },
+  "t55": {
+    "id": "colour-travel-wildflower-meadow-picnic",
+    "url": "https://www.assetpolish.com/assets/colour-travel/wildflower-meadow-picnic.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "82fe7f54512f7b1c63640beeb8417e9f442994acb7ccad739d2bdabd60a1fa23"
+  },
+  "t56": {
+    "id": "colour-travel-covered-market-arcade",
+    "url": "https://www.assetpolish.com/assets/colour-travel/covered-market-arcade.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ea4be2859793d797cf703a3d0e771d276dcbfcf9fa17b6c8f3f660cc0d809e5a"
+  },
+  "t57": {
+    "id": "colour-travel-coastal-lighthouse-path",
+    "url": "https://www.assetpolish.com/assets/colour-travel/coastal-lighthouse-path.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fb9de89cb8dc9cac1776c42c3c716e2ee32466a4b721cb0543907ecc185e740d"
+  },
+  "t58": {
+    "id": "colour-travel-night-harbour-ferry",
+    "url": "https://www.assetpolish.com/assets/colour-travel/night-harbour-ferry.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "11eaf9dd338cb48c5d344b3e25ca78c3834f026ae5bfbd6be3388a0e5c54e6d1"
+  },
+  "t59": {
+    "id": "colour-travel-museum-audio-guide-visit",
+    "url": "https://www.assetpolish.com/assets/colour-travel/museum-audio-guide-visit.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cadb8b2e00e8e788fa51ff9c17e0cda7bcb0a2424976f61da204fa06e3f1de0f"
+  },
+  "w0": {
+    "id": "cozy-winter-stickers-gingerbread-house",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/gingerbread-house.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "efccc8340f88a33de567e1eb6a3891dbfb5aa71d0a282bab86511b0ba5ffbdef"
+  },
+  "w1": {
+    "id": "cozy-winter-stickers-hot-cocoa",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/hot-cocoa.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ca74d3bc25b2e872aaa2a22e69d489fc82a2e8513b801d6cbd00c13393cd6aed"
+  },
+  "w2": {
+    "id": "cozy-winter-stickers-wool-scarf",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/wool-scarf.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "aee28371b0e52c9d6b63d4caaf162e40f2d605ff19cf91bacad576131fe432d0"
+  },
+  "w3": {
+    "id": "cozy-winter-stickers-winter-mittens",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/winter-mittens.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7707f37724800a4fa6a6265ae3c9f64b8a78b5ef193c1d4c6ec334d9c1d23ada"
+  },
+  "w4": {
+    "id": "cozy-winter-stickers-cozy-fireplace",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/cozy-fireplace.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e070aa9187740e3006eeede24d022cc8f42c6414c32d1700c1607bbef7b8368a"
+  },
+  "w5": {
+    "id": "cozy-winter-stickers-happy-reindeer",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/happy-reindeer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "66755611fd2877f056fd86021435b7d7624ce9183851dae1ffa45ef6885e79b3"
+  },
+  "w6": {
+    "id": "cozy-winter-stickers-snowman-friend",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/snowman-friend.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8547a0ed022ac7cb74cba6e5c65b2365bd2c3a8e8ea23ed04eaa38c465a7740d"
+  },
+  "w7": {
+    "id": "cozy-winter-stickers-holiday-sweater",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/holiday-sweater.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b574cc5d41a808c613013704ea35de8430ba30f6fee3c6120397e1eb6d511be6"
+  },
+  "w8": {
+    "id": "cozy-winter-stickers-cookie-plate",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/cookie-plate.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "66e42e61e0acec066bb228268fe57d16a1125acc627d5930cb03640ee601253f"
+  },
+  "w9": {
+    "id": "cozy-winter-stickers-carol-songbook",
+    "url": "https://www.assetpolish.com/assets/cozy-winter-stickers/carol-songbook.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4c5894ae0219ad9d5ca1a74584e12baa94c306fe6d84cf17a598446b333f2d3d"
+  },
+  "x0": {
+    "id": "holiday-cheer-motion-advent-calendar",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/advent-calendar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "98952d47a265990d99a41d028e2a067c2ee202dea4e9af598fe0ec5d490fd68f"
+  },
+  "x1": {
+    "id": "holiday-cheer-motion-candy-cane",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/candy-cane.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0ae0ddf8c9df96cc0828f0aced5fe0075a4e686d3b8d4df278acad968dafc3c6"
+  },
+  "x2": {
+    "id": "holiday-cheer-motion-holiday-stocking",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/holiday-stocking.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9ddbde42bf5166f91941aa297c75f60f2d27ad2d9c7323350dd6b145de0e57aa"
+  },
+  "x3": {
+    "id": "holiday-cheer-motion-winter-sleigh",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/winter-sleigh.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "207efd26fe8e7356ecc17a5998dac4132d88eab15c91a20d8df3e8ef433847d8"
+  },
+  "x4": {
+    "id": "holiday-cheer-motion-mistletoe-sprig",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/mistletoe-sprig.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "592ed5facfe74af696a208c9cbcad59a602c43b2c98d0b896922b8de77314001"
+  },
+  "x5": {
+    "id": "holiday-cheer-motion-string-lights",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/string-lights.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "85e28301b2a8cbd00aaa9aa77b9b78207ac8b3951d546dde50b4ba68e5cd15da"
+  },
+  "x6": {
+    "id": "holiday-cheer-motion-holiday-card",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/holiday-card.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4086a4385accff41012543862f4c2f71fa0e2148243908d1b40789269b5ef315"
+  },
+  "x7": {
+    "id": "holiday-cheer-motion-jingle-bell",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/jingle-bell.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1d0164bb4370942fb7d747833110c1c1943da1ee9e610045e7fe8ef229a39a59"
+  },
+  "x8": {
+    "id": "holiday-cheer-motion-festive-candle",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/festive-candle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f55b376b4228daded714cbbcf4ce88297489c05e7d326f25cc86159b0009af71"
+  },
+  "x9": {
+    "id": "holiday-cheer-motion-snow-globe",
+    "url": "https://www.assetpolish.com/assets/holiday-cheer-motion/snow-globe.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2501757702df9ff5667ec5eccc4a111bfa515c92d8add3bf9273122b9057c2a9"
+  },
+  "h0": {
+    "id": "halloween-night-jack-o-lantern",
+    "url": "https://www.assetpolish.com/assets/halloween-night/jack-o-lantern.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "63683edbce37f53f318c8bc5d66cd71bade756be59691fd6137a3160daf6a4f3"
+  },
+  "h1": {
+    "id": "halloween-night-friendly-ghost",
+    "url": "https://www.assetpolish.com/assets/halloween-night/friendly-ghost.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "24e5c33b54b0488ca8abbfa9c8c9798f169d7f0e705f8747e7b500fae24c9851"
+  },
+  "h2": {
+    "id": "halloween-night-midnight-cat",
+    "url": "https://www.assetpolish.com/assets/halloween-night/midnight-cat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "19a3beb8966f7bbee6364fba47cb2c83f59c5e269ebcd6dc870f631c9e8cfddd"
+  },
+  "h3": {
+    "id": "halloween-night-witch-hat",
+    "url": "https://www.assetpolish.com/assets/halloween-night/witch-hat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ab78d69f8368a0996e68bfb63b08cdf38664daf288e5e64bf294903a88057465"
+  },
+  "h4": {
+    "id": "halloween-night-trick-or-treat",
+    "url": "https://www.assetpolish.com/assets/halloween-night/trick-or-treat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a7b7f025e562290a58aff0a367acef0cc0a5b2f3de69a30698e4b1021b43b612"
+  },
+  "h5": {
+    "id": "halloween-night-haunted-house",
+    "url": "https://www.assetpolish.com/assets/halloween-night/haunted-house.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bff5ddd7a3394d3657be2b20e1d3b4858645bfdcf2fc00b84f12e30676b1d78b"
+  },
+  "h6": {
+    "id": "halloween-night-bubbling-cauldron",
+    "url": "https://www.assetpolish.com/assets/halloween-night/bubbling-cauldron.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1d4cd06e5e527ea8f6ca223525905815d927b352439da74edc99a10bb814251a"
+  },
+  "h7": {
+    "id": "halloween-night-spider-web",
+    "url": "https://www.assetpolish.com/assets/halloween-night/spider-web.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5ebcef3cd6484e04eb17b0179c4cae43248da0d158eeda2e4e62b119503d1cff"
+  },
+  "h8": {
+    "id": "halloween-night-flying-bat",
+    "url": "https://www.assetpolish.com/assets/halloween-night/flying-bat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b6c80ca12083cb1afacad6e6ccea58437706e7d175c1f4972d02eb22e4ecb6ab"
+  },
+  "h9": {
+    "id": "halloween-night-sugar-skull",
+    "url": "https://www.assetpolish.com/assets/halloween-night/sugar-skull.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "19dea6b58f1c308026176f1b8277bfbc889612c2ad7b791d0b877b6ba75e5cac"
+  },
+  "h10": {
+    "id": "halloween-night-candy-corn",
+    "url": "https://www.assetpolish.com/assets/halloween-night/candy-corn.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "641f969b27d215fedf6b77f39a26332f5abb7a6d651a4df96e096f454e1a5029"
+  },
+  "h11": {
+    "id": "halloween-night-crescent-night",
+    "url": "https://www.assetpolish.com/assets/halloween-night/crescent-night.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f49109f6a5ba06e65678fde253586041e050f3a72fe9ea1a70832f085114ef05"
+  },
+  "b0": {
+    "id": "bakery-joy-stickers-sourdough-loaf",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/sourdough-loaf.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dc64c8559f2a22e669b2a230367830eb2a17e28b7a9c74f92b8e8c75d7641cc3"
+  },
+  "b1": {
+    "id": "bakery-joy-stickers-croissant-crescent",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/croissant-crescent.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1b61ee38292ed097bab188bce2607e7668544778a37aeed1c74b249f99ad4d55"
+  },
+  "b2": {
+    "id": "bakery-joy-stickers-cinnamon-spiral",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/cinnamon-spiral.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cad1a8ff4db629faf5e0238c1abc46d9eb7ad9b226042dd5d1418f163c5bce7d"
+  },
+  "b3": {
+    "id": "bakery-joy-stickers-blueberry-muffin",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/blueberry-muffin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b577f8129e17086dd86b95c8a2ee1e34da710fd35b725dcbc13f9c24edab0269"
+  },
+  "b4": {
+    "id": "bakery-joy-stickers-lemon-tart",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/lemon-tart.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dd5843679bcac3002256dabedf40d06dcd92e289af7948d787c9770028219d39"
+  },
+  "b5": {
+    "id": "bakery-joy-stickers-strawberry-slice",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/strawberry-slice.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "811137545b82238b0be9663622bb15957ad930d0b442aba9e9819acf93654506"
+  },
+  "b6": {
+    "id": "bakery-joy-stickers-pretzel-knot",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/pretzel-knot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "add165924f37597855e9d69c8c28988beb548873809bdf78930ec332e42b5310"
+  },
+  "b7": {
+    "id": "bakery-joy-stickers-macaron-stack",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/macaron-stack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cc6680a2426fc84c150170c6834c8f87836522cf962bb9da85b0e60ae4c19806"
+  },
+  "b8": {
+    "id": "bakery-joy-stickers-baguette-slash",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/baguette-slash.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d6b1eac3f3fceac216038f310b293afa26d395a6b5d3c37b4eaba0e3c8deb1c0"
+  },
+  "b9": {
+    "id": "bakery-joy-stickers-lattice-pie",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/lattice-pie.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4479b662580274173a2e1b60efc9520971466d565cd71f402d049c7ba0812b3a"
+  },
+  "b10": {
+    "id": "bakery-joy-stickers-chocolate-brownie",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/chocolate-brownie.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7b7bd3fe584b0f6c3fe2c49289ce624b60fe41b7e697413d59200451b55c4a2e"
+  },
+  "b11": {
+    "id": "bakery-joy-stickers-jam-danish",
+    "url": "https://www.assetpolish.com/assets/bakery-joy-stickers/jam-danish.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "520053a2d339897e293ae631c30cdb443b99688eb64c74c8e06393c3c2edb938"
+  },
+  "s0": {
+    "id": "colour-social-happy-hello",
+    "url": "https://www.assetpolish.com/assets/colour-social/happy-hello.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6e685fb43fa6d7ca0e8ae2c6f5d63500f4cfb1ec90e590518994d7d8c0099d0b"
+  },
+  "s1": {
+    "id": "colour-social-heart-eyes",
+    "url": "https://www.assetpolish.com/assets/colour-social/heart-eyes.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9ca7e28ba487a7c7b675535f263a49572f2269d43688fd3ced30fa9cfa9ed9e1"
+  },
+  "s2": {
+    "id": "colour-social-chat-sparkle",
+    "url": "https://www.assetpolish.com/assets/colour-social/chat-sparkle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "128ca37200dc78e07f51ea7e7d1bc62e74b7094145bd9d57b87099616bb0021f"
+  },
+  "s3": {
+    "id": "colour-social-love-letter",
+    "url": "https://www.assetpolish.com/assets/colour-social/love-letter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5ee47ad5768cc6b07477753db9a8f14bc46e296a79af756621cbe9e918138d95"
+  },
+  "s4": {
+    "id": "colour-social-rainbow-mood",
+    "url": "https://www.assetpolish.com/assets/colour-social/rainbow-mood.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6ce064dbb8aaf47d31c5c28a25d661dbf48e5024070be13195cc2f0937efc899"
+  },
+  "s5": {
+    "id": "colour-social-cool-sunglasses",
+    "url": "https://www.assetpolish.com/assets/colour-social/cool-sunglasses.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0f1ee324ebeecefcf9d2b4035c864f3d6524ecee254f3f8b1a7e89b40d6b74ed"
+  },
+  "s6": {
+    "id": "colour-social-friendly-wave",
+    "url": "https://www.assetpolish.com/assets/colour-social/friendly-wave.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "02b933d5ad201d7068fc75e16fbd1ca7cda9675b033cfb7f69e8013b2fa4b1b2"
+  },
+  "s7": {
+    "id": "colour-social-photo-memories",
+    "url": "https://www.assetpolish.com/assets/colour-social/photo-memories.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c1bf694e9849ae08b3c57cdf04ef8dba514a273c94206d0886bdeeec9b0460b6"
+  },
+  "s8": {
+    "id": "colour-social-music-moment",
+    "url": "https://www.assetpolish.com/assets/colour-social/music-moment.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2a43c3d308c8f04683fb00ebb6726de5734807c9a5b54a81d57a0ae244bad8e8"
+  },
+  "s9": {
+    "id": "colour-social-like-bubble",
+    "url": "https://www.assetpolish.com/assets/colour-social/like-bubble.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7e840d4424d9ca3460d4947394913381b8e2c6e6b1c2daecabbf745a0a1b98d4"
+  },
+  "s20": {
+    "id": "colour-social-heart-message",
+    "url": "https://www.assetpolish.com/assets/colour-social/heart-message.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cc812d9747d750e67afd4098c5a6e592014a26069d8127f730dab30335ba535e"
+  },
+  "s21": {
+    "id": "colour-social-friendship-bracelets",
+    "url": "https://www.assetpolish.com/assets/colour-social/friendship-bracelets.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bcdb57268f599cdab350424621340daf2e0ff860a6ad41e126ac45f2f55d9fae"
+  },
+  "s22": {
+    "id": "colour-social-kudos-trophy",
+    "url": "https://www.assetpolish.com/assets/colour-social/kudos-trophy.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8c1d38ba0d4966c3257a76e16c7e529caeab172c6c05ad61678b1edab3b788c0"
+  },
+  "s23": {
+    "id": "colour-social-idea-bubble",
+    "url": "https://www.assetpolish.com/assets/colour-social/idea-bubble.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a53c1c1bb2c97b917b58c0e8e930c621c01c6b6b4703f514d5efd48b7a22aa9f"
+  },
+  "s24": {
+    "id": "colour-social-celebration-hands",
+    "url": "https://www.assetpolish.com/assets/colour-social/celebration-hands.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "047204e26d1a875ad69f19ba490b96167d84d1724369ff651b6aec0ab6097573"
+  },
+  "v0": {
+    "id": "colour-people-friendly-portrait",
+    "url": "https://www.assetpolish.com/assets/colour-people/friendly-portrait.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "60aa03f7b441748ddd63daf7b86c14ec3a13ce06e5689786fb5eec8d78248f1c"
+  },
+  "v1": {
+    "id": "colour-people-creative-maker",
+    "url": "https://www.assetpolish.com/assets/colour-people/creative-maker.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "06f2d0009041253031ed28579c72cbbddb47f55eb5e454b81969b2076b7bf035"
+  },
+  "v2": {
+    "id": "colour-people-team-huddle",
+    "url": "https://www.assetpolish.com/assets/colour-people/team-huddle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "231b6af051e2e2e6a890e5f0f6bf671c0bf51dc1d19193296a8a516b52ccc7df"
+  },
+  "v3": {
+    "id": "colour-people-family-stroll",
+    "url": "https://www.assetpolish.com/assets/colour-people/family-stroll.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "64112f294825c48d320bf43306dc8b43205df5c82f05ea70417c47eca53fc136"
+  },
+  "v4": {
+    "id": "colour-people-helpful-hands",
+    "url": "https://www.assetpolish.com/assets/colour-people/helpful-hands.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "674e97384b1ce05de70ce7cef9bef3b25c822d8b5a60bdfdbcfdedee10a35f4e"
+  },
+  "v5": {
+    "id": "colour-people-best-friends",
+    "url": "https://www.assetpolish.com/assets/colour-people/best-friends.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b8cdcfd9cb2513e5274ef56efebdfca3fbbaf6eb0e8cdbc727449b1185ada75a"
+  },
+  "v6": {
+    "id": "colour-people-teacher-and-star",
+    "url": "https://www.assetpolish.com/assets/colour-people/teacher-and-star.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ca8ad1f7aa30e428280031efc74b08c10e535d185111278e9509f556f3d2a6dd"
+  },
+  "v7": {
+    "id": "colour-people-new-parent",
+    "url": "https://www.assetpolish.com/assets/colour-people/new-parent.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0c3147d8510245362eaf89c090ef1f7c741693b011846220d42e54e84ee56b3d"
+  },
+  "v8": {
+    "id": "colour-people-community-garden",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-garden.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b911a03206ff8e118734a13ee1eaa651e33c9f61cdd417941e75305c3718f822"
+  },
+  "v9": {
+    "id": "colour-people-hello-sunshine",
+    "url": "https://www.assetpolish.com/assets/colour-people/hello-sunshine.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bdc095ee249a631a3be20b43ffe2a3985b844bc4bb95df03ea85e8a7ced83d25"
+  },
+  "v10": {
+    "id": "colour-people-welcoming-host",
+    "url": "https://www.assetpolish.com/assets/colour-people/welcoming-host.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "df9c51d9241993e1738d521b7f0668c75aabe0f52eb3c488a9df661c7f9b7850"
+  },
+  "v11": {
+    "id": "colour-people-neighborhood-volunteer",
+    "url": "https://www.assetpolish.com/assets/colour-people/neighborhood-volunteer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "53408d4f282e9757a55a3faa8945044d093404e51585a5ea6a8a246d58b90f7d"
+  },
+  "v12": {
+    "id": "colour-people-chef-tasting",
+    "url": "https://www.assetpolish.com/assets/colour-people/chef-tasting.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4b608aa371687ff04d32e4fd05a643a69785ce98aa13bac4e8654970cd369804"
+  },
+  "v13": {
+    "id": "colour-people-librarian-shelf",
+    "url": "https://www.assetpolish.com/assets/colour-people/librarian-shelf.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0aeea7419aacce038b8bd9ec4f4718718c444e6fff3b89765c434cc5c44d76cb"
+  },
+  "v14": {
+    "id": "colour-people-wheelchair-basketball",
+    "url": "https://www.assetpolish.com/assets/colour-people/wheelchair-basketball.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ba5ceed094b9c1cdd56d71bdf8d3586a2a6bddfa5bec397097cdb9b831d87927"
+  },
+  "v15": {
+    "id": "colour-people-weekend-market-artist",
+    "url": "https://www.assetpolish.com/assets/colour-people/weekend-market-artist.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "42b92ce0c9db06a1fee313f10d95dd5dc991b3f7bc42b98a17c784a86f2b018f"
+  },
+  "v16": {
+    "id": "colour-people-neighborhood-book-swap",
+    "url": "https://www.assetpolish.com/assets/colour-people/neighborhood-book-swap.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1c90a040f63f82d9791d6e2ae668b029c4c135647ec6ecdcc235345e07ae89c2"
+  },
+  "v17": {
+    "id": "colour-people-community-choir-sing",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-choir-sing.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9b4abe37796e0d15cd772e84dbf8daa5ea46f48b51a75dcda86d313edc86d209"
+  },
+  "v18": {
+    "id": "colour-people-sign-language-interpreter",
+    "url": "https://www.assetpolish.com/assets/colour-people/sign-language-interpreter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "671084c878cca54ced741d72652b8065676d8e56dc2f5e7b252b1c026cd2e707"
+  },
+  "v19": {
+    "id": "colour-people-community-bus-driver",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-bus-driver.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "894fcf3a250f771255b9709dd3e01344381fb947af0994e16e8c4d6b98fa9c7e"
+  },
+  "v20": {
+    "id": "colour-people-food-bank-volunteer",
+    "url": "https://www.assetpolish.com/assets/colour-people/food-bank-volunteer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0e660d74be2f4064510b4205ac38d2683ae5ac36c2da00beb7f6965784c6e1d6"
+  },
+  "v21": {
+    "id": "colour-people-park-ranger-guide",
+    "url": "https://www.assetpolish.com/assets/colour-people/park-ranger-guide.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "628abe98ec5e0f39460f796f12be3aaad8cec5e8327c6ffff28e9808786def2f"
+  },
+  "v22": {
+    "id": "colour-people-pet-foster-volunteer",
+    "url": "https://www.assetpolish.com/assets/colour-people/pet-foster-volunteer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0ecec8243d6da1e364962cec37082c29eba2c1768504f625f1a03dfe771ed8e8"
+  },
+  "v23": {
+    "id": "colour-people-pool-lifeguard",
+    "url": "https://www.assetpolish.com/assets/colour-people/pool-lifeguard.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "82594f207c615ca1154414d2caa677ab8e0e9b3c1c051ff4efb1c292aa44e5bc"
+  },
+  "v24": {
+    "id": "colour-people-science-fair-student",
+    "url": "https://www.assetpolish.com/assets/colour-people/science-fair-student.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dafaaa3025e23d04ca1892b7b7af5e6e83db2a0abbc8c50a6caeb2939f250504"
+  },
+  "v25": {
+    "id": "colour-people-crossing-guard",
+    "url": "https://www.assetpolish.com/assets/colour-people/crossing-guard.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4a0e2c5e182a59f37afa01ca5388b747c8934003378b3dda452a50164fe1ecba"
+  },
+  "v26": {
+    "id": "colour-people-repair-cafe-helper",
+    "url": "https://www.assetpolish.com/assets/colour-people/repair-cafe-helper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b6f7b941a00448510bc75eb8174e3c0ee6bf847319f971952423ddb5735b3f17"
+  },
+  "v28": {
+    "id": "colour-people-museum-access-guide",
+    "url": "https://www.assetpolish.com/assets/colour-people/museum-access-guide.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9abbe69be958d46a5265f12efe2f6b2c1f9eba36e6b4b1add01e115b96bdd932"
+  },
+  "v29": {
+    "id": "colour-people-new-neighbor-orientation",
+    "url": "https://www.assetpolish.com/assets/colour-people/new-neighbor-orientation.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "22adfce2d735102929ecfed149064f02b7ae346c8a46a34f3a32519c9e65738f"
+  },
+  "v30": {
+    "id": "colour-people-senior-tech-tutor",
+    "url": "https://www.assetpolish.com/assets/colour-people/senior-tech-tutor.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e84ca390e6435b03c0061a16e22f46068dec881ae88bef7d95dc7a590aff1143"
+  },
+  "v31": {
+    "id": "colour-people-river-cleanup-volunteer",
+    "url": "https://www.assetpolish.com/assets/colour-people/river-cleanup-volunteer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6f8e4f296360044fdb5e9d8c0eea58e624916362d83a8b6d20237f7adea5ef0d"
+  },
+  "v32": {
+    "id": "colour-people-choir-conductor",
+    "url": "https://www.assetpolish.com/assets/colour-people/choir-conductor.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9cd03b76053172a3e8a10370bab71b34e9d3ca389b9ba65bd29dc562eb55e602"
+  },
+  "v33": {
+    "id": "colour-people-language-exchange-host",
+    "url": "https://www.assetpolish.com/assets/colour-people/language-exchange-host.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cc97b054bda10e13c2c17ed7acccca2af421210b077f5d0b2051f93934f7d428"
+  },
+  "v34": {
+    "id": "colour-people-community-kitchen-helper",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-kitchen-helper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9aa24a9345470c67e40e5abd1b1b090a8a27d3b548027b9e8189dfe34df9f044"
+  },
+  "v35": {
+    "id": "colour-people-community-nurse-visit",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-nurse-visit.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "09bd966f61c533c54f11ad2005685e327c1b0eb7dd2db667d6469e48fcd2f4de"
+  },
+  "v36": {
+    "id": "colour-people-sensory-friendly-event-guest",
+    "url": "https://www.assetpolish.com/assets/colour-people/sensory-friendly-event-guest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "966f7c4c3daf6b258b0979d0a9ddff7acbc531265d11e0a2e3c035555497a494"
+  },
+  "v37": {
+    "id": "colour-people-youth-mentor-checkin",
+    "url": "https://www.assetpolish.com/assets/colour-people/youth-mentor-checkin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ee375e55cdd18477505913ba03066eaa253ba7aa13879faf4e1b85a69436bd34"
+  },
+  "v38": {
+    "id": "colour-people-community-mural-painter",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-mural-painter.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0d5754f38ad787d57f1b54039a3c0a927d12f83e1b2cb582d86a684bb888f0aa"
+  },
+  "v39": {
+    "id": "colour-people-community-orchestra-player",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-orchestra-player.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "56dee8effec3d99590b4b17a14d7aaea974202fb04529fa98831bbfe74ef17ed"
+  },
+  "v40": {
+    "id": "colour-people-neighbor-tool-share",
+    "url": "https://www.assetpolish.com/assets/colour-people/neighbor-tool-share.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "44f210f1097b4248202e1206aa697703bb5f82a1f02fa3b61ef31975db5d877e"
+  },
+  "v41": {
+    "id": "colour-people-community-choir-audience",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-choir-audience.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e5065e3bed0441837a1a762618e08c0cb656533eef0c5c85d985c270be24b2e9"
+  },
+  "v42": {
+    "id": "colour-people-school-story-circle",
+    "url": "https://www.assetpolish.com/assets/colour-people/school-story-circle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f6010f42850e763e861b1c1ce0fee6b161fec93993507827d05c4aa948ce5b7d"
+  },
+  "v43": {
+    "id": "colour-people-community-archivist",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-archivist.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ef39feefe8f433604d06f634215a1a6a76cc6e6cebd4768977f63b8a45f85fd6"
+  },
+  "v44": {
+    "id": "colour-people-bicycle-mechanic",
+    "url": "https://www.assetpolish.com/assets/colour-people/bicycle-mechanic.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "38b44f9288e960dcebd26cbdaeb8f306a22759c5563bc4da41f4e32cbbeb524d"
+  },
+  "v45": {
+    "id": "colour-people-harbor-deckhand",
+    "url": "https://www.assetpolish.com/assets/colour-people/harbor-deckhand.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2dbcf7045d8a8b29103b7318c22974b2eddb52af6b79b13305f1d6cba03a1194"
+  },
+  "v47": {
+    "id": "colour-people-costume-maker",
+    "url": "https://www.assetpolish.com/assets/colour-people/costume-maker.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "758e43e9e3d3589fb46361bebbb650b7fac059b100bff6d000087c0bd11acd0a"
+  },
+  "v48": {
+    "id": "colour-people-community-radio-host",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-radio-host.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "638d5ded95c2390daa2e48b7c9d9b89040aea934989307d9aca0893dd58b8a13"
+  },
+  "v50": {
+    "id": "colour-people-neighborhood-weather-observer",
+    "url": "https://www.assetpolish.com/assets/colour-people/neighborhood-weather-observer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eab63e0427e0976db3cc0f08e100ac7ced90347ec4e4029c669d1ec3ce8c4828"
+  },
+  "v51": {
+    "id": "colour-people-lab-technician-volunteer",
+    "url": "https://www.assetpolish.com/assets/colour-people/lab-technician-volunteer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9bc9689fb95dff83a402dad474128add27f2b7d4785fe6c6eef6a180549a0a45"
+  },
+  "v52": {
+    "id": "colour-people-dance-class-teacher",
+    "url": "https://www.assetpolish.com/assets/colour-people/dance-class-teacher.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9af16b1c42b4a6270cb60ee065030b17f30b9e8ad71f694eb6d23670547e22d1"
+  },
+  "v53": {
+    "id": "colour-people-native-seed-collector",
+    "url": "https://www.assetpolish.com/assets/colour-people/native-seed-collector.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "044eb3987203b4659d8e09cb56e8b897917c4d974aa6e5ae3b12dd99f9b973c3"
+  },
+  "v54": {
+    "id": "colour-people-bookbinder-maker",
+    "url": "https://www.assetpolish.com/assets/colour-people/bookbinder-maker.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7607d8362b3e6a684751cb18fda929a71dcf346a869e4c208a04c3e2ab2e0892"
+  },
+  "v55": {
+    "id": "colour-people-food-coop-stock-steward",
+    "url": "https://www.assetpolish.com/assets/colour-people/food-coop-stock-steward.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6ecddd331eda18c5539d8c2ad8ba4bef51a3400dc80dd9d4236776b585c0959b"
+  },
+  "v56": {
+    "id": "colour-people-community-choir-pianist",
+    "url": "https://www.assetpolish.com/assets/colour-people/community-choir-pianist.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "11f44284c9e43c520621bc7a9dd5159d4b05aff14336174ee3af36164e22376b"
+  },
+  "v57": {
+    "id": "colour-people-urban-beekeeper",
+    "url": "https://www.assetpolish.com/assets/colour-people/urban-beekeeper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0c70733330863a34a6d1be102d1fe5f3f61187c6deab596f305079e6a39263bd"
+  },
+  "c0": {
+    "id": "colour-work-focus-laptop",
+    "url": "https://www.assetpolish.com/assets/colour-work/focus-laptop.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2122a87ffe420337ca690f6d9101f50f7eb489f6aaf8d94db31e6d7e082835c9"
+  },
+  "c1": {
+    "id": "colour-work-coffee-break",
+    "url": "https://www.assetpolish.com/assets/colour-work/coffee-break.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "beff45d151a792ef2cab3e151651d15522843ec2426a0ea9bfe638d385d39343"
+  },
+  "c2": {
+    "id": "colour-work-creative-pencil",
+    "url": "https://www.assetpolish.com/assets/colour-work/creative-pencil.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cd856ca894c624d04e5e0d426871cedd24613ec4264254b51f2ae784534f3ca5"
+  },
+  "c3": {
+    "id": "colour-work-task-notebook",
+    "url": "https://www.assetpolish.com/assets/colour-work/task-notebook.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b2d8b0b3da576675bb752a41c4310dcaf8fa256adc137af441046d7f34094e72"
+  },
+  "c4": {
+    "id": "colour-work-weekly-planner",
+    "url": "https://www.assetpolish.com/assets/colour-work/weekly-planner.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b3f01b2edd9f7efd9f5bf1db6eaa1e015d6d83f8909ffb2919260989c1c3994d"
+  },
+  "c5": {
+    "id": "colour-work-idea-bulb",
+    "url": "https://www.assetpolish.com/assets/colour-work/idea-bulb.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6b80532366b6a2cb2463ee0a13d61a1224e50c94873082db3eabd372c7bc89da"
+  },
+  "c6": {
+    "id": "colour-work-inbox-tray",
+    "url": "https://www.assetpolish.com/assets/colour-work/inbox-tray.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "23f7952a6d5456974c09d6e489e36eb146084ed76cb4bb0b0063c5cd7fa50aa5"
+  },
+  "c7": {
+    "id": "colour-work-desk-clock",
+    "url": "https://www.assetpolish.com/assets/colour-work/desk-clock.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c7d2be0d8c8aab66ae85eb97a815a5208e836c936030323ed9294d3cdda09c86"
+  },
+  "c8": {
+    "id": "colour-work-growth-chart",
+    "url": "https://www.assetpolish.com/assets/colour-work/growth-chart.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2a82c9a095f5ba8ab227e4f61f07c1d51461179dd59703dbb711401836859ae3"
+  },
+  "c9": {
+    "id": "colour-work-office-plant",
+    "url": "https://www.assetpolish.com/assets/colour-work/office-plant.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b7e22712f541017d77c9c32903880017056f76156dd4dfda7e69a4bc5e0e8a6a"
+  },
+  "c34": {
+    "id": "colour-work-desktop-microphone",
+    "url": "https://www.assetpolish.com/assets/colour-work/desktop-microphone.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "faf39fecc4592907e8d961733e61f308dc80b8c2aab8c8798e914aee07c10ee9"
+  },
+  "q0": {
+    "id": "colour-shop-shopping-tote",
+    "url": "https://www.assetpolish.com/assets/colour-shop/shopping-tote.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "61a555206c57adc1fcffee96ede9a2c63e8dbce337c6986f6cfd5b8d6c452067"
+  },
+  "q1": {
+    "id": "colour-shop-gift-parcel",
+    "url": "https://www.assetpolish.com/assets/colour-shop/gift-parcel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "193014e57e724018a2998a9b2a1db618268e091ea3d64f1f033dcf2385285449"
+  },
+  "q4": {
+    "id": "colour-shop-delivery-box",
+    "url": "https://www.assetpolish.com/assets/colour-shop/delivery-box.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ac12e95dbba6235c82052de13e98376503e553364c5dfa2e303605ee13dc428c"
+  },
+  "q5": {
+    "id": "colour-shop-market-stall",
+    "url": "https://www.assetpolish.com/assets/colour-shop/market-stall.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2e04199fc19dcf89a04e17e51dce5e59386240f68e6696c3003a2974cfd26eff"
+  },
+  "q8": {
+    "id": "colour-shop-wishlist-heart",
+    "url": "https://www.assetpolish.com/assets/colour-shop/wishlist-heart.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5c91e3d84bba4101e19169f28bb82f18724e5085a6d7fbaecbc538ca608264cb"
+  },
+  "q15": {
+    "id": "colour-shop-gift-box",
+    "url": "https://www.assetpolish.com/assets/colour-shop/gift-box.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "798b2d0f7e9176b8b9cc763886611bb037927f7ea816420a3733c599ef9e7051"
+  },
+  "q20": {
+    "id": "colour-shop-gift-note-card",
+    "url": "https://www.assetpolish.com/assets/colour-shop/gift-note-card.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3dc8a0dabb642fa6af61de149cffe4fd06fd72d93ed1d5417b66b805fecb0846"
+  },
+  "m0": {
+    "id": "mindful-moments-breathing-circle",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/breathing-circle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a6bf113ae4fb19f11eaa17606fa01e3e67671ebb6ebeb66b8b78dae8c3abb236"
+  },
+  "m1": {
+    "id": "mindful-moments-meditation-cushion",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/meditation-cushion.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5150082ada4ab6726ce111cf07b7435b1a51a420a987b498b29583fb8b1260d6"
+  },
+  "m2": {
+    "id": "mindful-moments-calm-cloud",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/calm-cloud.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5f8b68575f3eadb9301d8a71e8bdb3d971969a8dad3012a310db7d57c282658b"
+  },
+  "m3": {
+    "id": "mindful-moments-journal-checkin",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/journal-checkin.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3070a172e83b36aa426a2a837f99aaef39bacd24e5e43a3a3ac4977498997425"
+  },
+  "m4": {
+    "id": "mindful-moments-tea-pause",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/tea-pause.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9abc1f2bca8b1d4e33c74ba18634c7d79cbe1db16050a89c6531897fd9663b18"
+  },
+  "m5": {
+    "id": "mindful-moments-sleep-routine",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/sleep-routine.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5924777b49100ae59ba739462e2a7296e21b025e215d7635d3963bb52f6310a2"
+  },
+  "m6": {
+    "id": "mindful-moments-gratitude-heart",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/gratitude-heart.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6e784a86eeb188f0baa1629dc9cf97baec41a96c0f4b9594e103f34056b9bb03"
+  },
+  "m7": {
+    "id": "mindful-moments-nature-break",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/nature-break.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5d9c116ae27e5c1d15404892814045164be3e2b3dd01385ee90cf1114245392c"
+  },
+  "m8": {
+    "id": "mindful-moments-screen-break",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/screen-break.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3513495dd9096e78ad17e1b84610b8223867f3b748cfb3e05cde286e04420d87"
+  },
+  "m9": {
+    "id": "mindful-moments-gentle-stretch",
+    "url": "https://www.assetpolish.com/assets/mindful-moments/gentle-stretch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "095fd9176041e1d2a956d1efe6c37ce62d6a9a6738f59cc681975a2b429e68c7"
+  },
+  "g0": {
+    "id": "garden-day-seed-packet",
+    "url": "https://www.assetpolish.com/assets/garden-day/seed-packet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2db569a74946231ff39e30f3cb1261c0249dde4b37b90092e355d5dc73ae86dc"
+  },
+  "g1": {
+    "id": "garden-day-watering-can",
+    "url": "https://www.assetpolish.com/assets/garden-day/watering-can.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1a51a69960e9ebe11006387f4cdef66d6fc839059cf5b92042fe559cf827de95"
+  },
+  "g2": {
+    "id": "garden-day-garden-trowel",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-trowel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6a3aa1c13f8934529eb45f54e4d52571be1ad050ba194886264acf5d2de75040"
+  },
+  "g3": {
+    "id": "garden-day-garden-fork",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-fork.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "161270de68c0b3674578c589825f08788e525fccfc72bf3e0449c083ce8593cd"
+  },
+  "g4": {
+    "id": "garden-day-garden-gloves",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-gloves.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "21bf0ef10346b5d26cb8fbde72c083a892704debf37794fc21b0ab576f752c19"
+  },
+  "g5": {
+    "id": "garden-day-wheelbarrow",
+    "url": "https://www.assetpolish.com/assets/garden-day/wheelbarrow.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f1ed1cfcd4f0b9344fdb396c28340b8c7649a148da805a80f7adb34ebac168e4"
+  },
+  "g6": {
+    "id": "garden-day-rain-barrel",
+    "url": "https://www.assetpolish.com/assets/garden-day/rain-barrel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b7ae7ff1e7b3ee3b5f3216fcd7bd4bb684c7de93479c7ed30c9961e3a03bc1a"
+  },
+  "g7": {
+    "id": "garden-day-greenhouse",
+    "url": "https://www.assetpolish.com/assets/garden-day/greenhouse.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9f654a701615e7b1bc5a4324bc8e9173d288c6f1dd9435312a31c7c5d3571738"
+  },
+  "g8": {
+    "id": "garden-day-garden-fence",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-fence.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "dff1914f14a49a54b2cc7b98cea02e5471344d678d7d1cb7da98cd875ab8f956"
+  },
+  "g9": {
+    "id": "garden-day-plant-label",
+    "url": "https://www.assetpolish.com/assets/garden-day/plant-label.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "07234fd3465a2f6376c6ade7edf6af6129da95a5a1a30659902a3c8253663d63"
+  },
+  "g10": {
+    "id": "garden-day-sprout",
+    "url": "https://www.assetpolish.com/assets/garden-day/sprout.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "36a28f7125fdc10d3a39524f314fdac6300b4e6a9c0944bbcda44222de21a941"
+  },
+  "g11": {
+    "id": "garden-day-herb-pot",
+    "url": "https://www.assetpolish.com/assets/garden-day/herb-pot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b7f1fa4c213b0904b222b1cecc846054ab95d58b36f9aa2b1393617391373ed5"
+  },
+  "g12": {
+    "id": "garden-day-tomato-vine",
+    "url": "https://www.assetpolish.com/assets/garden-day/tomato-vine.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f354fe224fb6c3a646377d36f0906327eef7cb9a098eacdbec5f848069b4ebda"
+  },
+  "g13": {
+    "id": "garden-day-carrot-harvest",
+    "url": "https://www.assetpolish.com/assets/garden-day/carrot-harvest.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "45050806ee83bec649606e1ff4a40b0dbefdbd477b70fd34f303e0418aa486e1"
+  },
+  "g14": {
+    "id": "garden-day-mushroom-pair",
+    "url": "https://www.assetpolish.com/assets/garden-day/mushroom-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4f93d1d3300823a0f3cf24d7887ecde3db0d6e0cbcee4d9ea3eed46634f2bc4a"
+  },
+  "g15": {
+    "id": "garden-day-hanging-basket",
+    "url": "https://www.assetpolish.com/assets/garden-day/hanging-basket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "40d1b9902deb1d3b716f06345fc3038a9b7e5dacbb9283d71a4acd418dc988b6"
+  },
+  "g16": {
+    "id": "garden-day-birdhouse",
+    "url": "https://www.assetpolish.com/assets/garden-day/birdhouse.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e43db73f0d09f3899b848ebbb0214c0e5a93b7a4bbc40d34ad35f0785d39c141"
+  },
+  "g17": {
+    "id": "garden-day-butterfly",
+    "url": "https://www.assetpolish.com/assets/garden-day/butterfly.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "25ff587d0e6636305ce0ab23a423cc12a861a73bbd32fbfdaed12ca4e24d7a00"
+  },
+  "g18": {
+    "id": "garden-day-ladybird",
+    "url": "https://www.assetpolish.com/assets/garden-day/ladybird.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "464b6ff6a0c6386d2f2487804e156d82ee34fd31695c8fe1ecaa7357b08184a2"
+  },
+  "g19": {
+    "id": "garden-day-honey-bee",
+    "url": "https://www.assetpolish.com/assets/garden-day/honey-bee.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "eb4a43cf93e0e167b92f64006492f42e063a6cd3e3bd803a7bd4062e373923cc"
+  },
+  "g20": {
+    "id": "garden-day-sunflower",
+    "url": "https://www.assetpolish.com/assets/garden-day/sunflower.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "85db6eddf4bab4c44c4f830424e3fb0cc5dddc1adec90bf67e4e0ba576f36eb8"
+  },
+  "g21": {
+    "id": "garden-day-garden-bench",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-bench.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "25cf99ec5f9b43e7687d90a17bea1c6f82c5a8d805ff5a5642e2a044be82bf35"
+  },
+  "g23": {
+    "id": "garden-day-harvest-basket",
+    "url": "https://www.assetpolish.com/assets/garden-day/harvest-basket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2821c9181aede5a11dadfe1822b4e2db33a7f3cd3e9ab353e91906cbe62c38b9"
+  },
+  "g30": {
+    "id": "garden-day-seedling-tray",
+    "url": "https://www.assetpolish.com/assets/garden-day/seedling-tray.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "76efe2a129b6e8219c1dd6450e5626adab552465291da3fa67c9a79c2565980d"
+  },
+  "g34": {
+    "id": "garden-day-insect-hotel",
+    "url": "https://www.assetpolish.com/assets/garden-day/insect-hotel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "48f611ab09e8a6e78af0414af26dafe24920359ee517a8e4903833c3bd7b1f73"
+  },
+  "g36": {
+    "id": "garden-day-garden-boots",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-boots.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8d5e8ede117200c3fe05da2bf6424a7e52c3581a5847adabb1a339c5b619af80"
+  },
+  "g44": {
+    "id": "garden-day-orchard-espalier",
+    "url": "https://www.assetpolish.com/assets/garden-day/orchard-espalier.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "79045b8e1ecc7c2b979c88588254bedd1ecdba788c658a0ff66761ed0b086925"
+  },
+  "g50": {
+    "id": "garden-day-pollinator-path",
+    "url": "https://www.assetpolish.com/assets/garden-day/pollinator-path.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5578a03f2795fbebf0a16b39996d3ca2a8dd5d353a322411c84239e6a7da8392"
+  },
+  "g57": {
+    "id": "garden-day-birdbath",
+    "url": "https://www.assetpolish.com/assets/garden-day/birdbath.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ce6a7ca8f04322b4ae366fdc7e460f206da6c8b67834ac85331b7c06805db177"
+  },
+  "g58": {
+    "id": "garden-day-flower-press",
+    "url": "https://www.assetpolish.com/assets/garden-day/flower-press.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "59b08f0efa33dcd1d7687909a1082bff4eea15c21ee8dc8e2be238f94227cd6a"
+  },
+  "g64": {
+    "id": "garden-day-rooftop-planter-scene",
+    "url": "https://www.assetpolish.com/assets/garden-day/rooftop-planter-scene.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b7466afb73efdb1f9ca8a01a00bd390c2918b6913b0f48324a7add0f7e16512f"
+  },
+  "g93": {
+    "id": "garden-day-orchard-fruit-picker",
+    "url": "https://www.assetpolish.com/assets/garden-day/orchard-fruit-picker.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "68ba7ca471c3e9cd0c8df404b55678e172b68b1c1024d77cf26c2a8bfb704f31"
+  },
+  "g108": {
+    "id": "garden-day-butterfly-host-plant",
+    "url": "https://www.assetpolish.com/assets/garden-day/butterfly-host-plant.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f9eba8caaa9327c3952942e38655440bedf5cdeb879bafb4843c7e8f467bc614"
+  },
+  "g109": {
+    "id": "garden-day-native-flower-patch",
+    "url": "https://www.assetpolish.com/assets/garden-day/native-flower-patch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "390491203878f06aa6c4d395d2c271fe9c22c9feb9fabd75255a25386b3cf6e7"
+  },
+  "g117": {
+    "id": "garden-day-garden-pergola-vines",
+    "url": "https://www.assetpolish.com/assets/garden-day/garden-pergola-vines.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d1b5ccc344dbdb1f376c1e830f7428d4d0a88714bbe059e13f996b8d64e6e9ef"
+  },
+  "g118": {
+    "id": "garden-day-trellis-snap-peas",
+    "url": "https://www.assetpolish.com/assets/garden-day/trellis-snap-peas.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "805a3d3f71fbce55b71f9575d53256ac9390f41027000a289601a8156451f3b6"
+  },
+  "e0": {
+    "id": "everyday-stickers-sunny-day",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/sunny-day.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "daceaff533c168ff06a7cb9ee9aa12882ed4c7855d08630b89968e58ca861318"
+  },
+  "e1": {
+    "id": "everyday-stickers-cozy-moon",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/cozy-moon.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "01de812882d257316f7d2b922d6d579297e57e13beb000e04be17e5f9ceca26b"
+  },
+  "e2": {
+    "id": "everyday-stickers-rainbow-arc",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/rainbow-arc.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6b6d8c7ceb453854d76c2fdad897bc32ae5f03a5ad1c6023fca248c648fb3432"
+  },
+  "e3": {
+    "id": "everyday-stickers-cloud-rain",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/cloud-rain.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "937ed6bfb8215a4378abb6f9ef3c9ed8cd85b57f18edb6b46366d0849a2777e7"
+  },
+  "e4": {
+    "id": "everyday-stickers-happy-flower",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/happy-flower.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b2b418086d588af81c076cbddc2ddcad6ddb37e6418f0372529242203f049103"
+  },
+  "e5": {
+    "id": "everyday-stickers-potted-cactus",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/potted-cactus.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cd83b04a7be03ca94d54035ba7d6fdfb298e315352b5a33c72b8c318c3d0164b"
+  },
+  "e6": {
+    "id": "everyday-stickers-leafy-pot",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/leafy-pot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "abfe2ae103a8724aaf0c65fb3e00c4f2417305d0dfe9f63b3c6e8d8b3cc4aa3a"
+  },
+  "e7": {
+    "id": "everyday-stickers-coffee-to-go",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/coffee-to-go.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "15284bfc5863b56aede52591278c1bda13914ce4379931a3458add5c34e88748"
+  },
+  "e8": {
+    "id": "everyday-stickers-tea-mug",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/tea-mug.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ed4e077f0c28bd74adfcf8d6475088577f06759afd6d209fbc941c4c7102aeaf"
+  },
+  "e9": {
+    "id": "everyday-stickers-croissant-break",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/croissant-break.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9095249c4c01d64b34c9eec273b26f1692f5eecb70ebb674db355fe06d71742d"
+  },
+  "e10": {
+    "id": "everyday-stickers-strawberry-snack",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/strawberry-snack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8c04c514abc330a442c38cc565a4669f85e2c23affae9a4a43a5ad6f839b84d3"
+  },
+  "e11": {
+    "id": "everyday-stickers-avocado-half",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/avocado-half.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f8e7d7998d034b61e68707c7faee744a5543438146d1b17699a2b8dc2fe5730d"
+  },
+  "e12": {
+    "id": "everyday-stickers-book-stack",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/book-stack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5887516da7500eafe1aca1e5b81ec0313d99d7cc825225a97d39f926461387ca"
+  },
+  "e13": {
+    "id": "everyday-stickers-weekend-bicycle",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/weekend-bicycle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b879d4ee833371e0fe1266ef67684cca2de6274f6fd257719634702aaa8c4bb"
+  },
+  "e14": {
+    "id": "everyday-stickers-camping-tent",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/camping-tent.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e2815ede79e922c1001471aac52811815ed094c6ba07448aadb4e8797a2af20a"
+  },
+  "e15": {
+    "id": "everyday-stickers-mountain-hike",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/mountain-hike.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d9dc5af8af31865209f0ee0f482a6a73e43568ca3d2a7829eebf76b627f115ac"
+  },
+  "e16": {
+    "id": "everyday-stickers-tiny-house",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/tiny-house.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "abf5f363fb36693a0ebc8412192fc15199bb9bd3bd4da8bcdc067330df768f85"
+  },
+  "e17": {
+    "id": "everyday-stickers-snail-mail",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/snail-mail.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0b819d71e8a642b304df467bc6fddbc33d9859b35b7898c438dec655380dcfbd"
+  },
+  "e18": {
+    "id": "everyday-stickers-party-popper",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/party-popper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1ff513c1dcf2e33aee194895a4c066637c4908c08b6391a9a2cb2b222c9f5a50"
+  },
+  "e19": {
+    "id": "everyday-stickers-smile-bubble",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/smile-bubble.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "abe0ec7292cd5ab2c7b845d76f86f77517862b1405efd7c4b5a8d3cdf85fe2f6"
+  },
+  "e20": {
+    "id": "everyday-stickers-little-planet",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/little-planet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8bc36da6d45423dc83cb7298f76405780644fccb2ff1ae2e0ac7d90f75c304a0"
+  },
+  "e21": {
+    "id": "everyday-stickers-kite-day",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/kite-day.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3bc3be6f5ba639c7495f1ba75c7356b6525c7a6572a1c031c59c9fb9f8d21806"
+  },
+  "e22": {
+    "id": "everyday-stickers-music-note",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/music-note.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "81cfce5aa0f224b3bb06de6da9329b3d22a1a946d06278b9a2270b9e8bf537ec"
+  },
+  "e23": {
+    "id": "everyday-stickers-heart-hands",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/heart-hands.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9f4989d4a9c74a8dc820439c5d705283310897e72e478c97b16922a4542c2ad2"
+  },
+  "e24": {
+    "id": "everyday-stickers-sewing-spool",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/sewing-spool.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d4a55f172880b095ec6ff8f31268b8aa6c590eac0f847bc76a571506b56ed18d"
+  },
+  "e25": {
+    "id": "everyday-stickers-knitting-needles",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/knitting-needles.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5711664079202d70830d04fb9d37ce37a62008c5678776959ea86c487c5588d0"
+  },
+  "e26": {
+    "id": "everyday-stickers-origami-crane",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/origami-crane.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0f4ceb2cf5f5bc4421efe9d8a1ef5906cd81bd996c376053adfa716f19612ff4"
+  },
+  "e27": {
+    "id": "everyday-stickers-jigsaw-piece",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/jigsaw-piece.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7ce14b8761728446abc76bed6bd06c73f02267957d664a0112b94e891b62b7b8"
+  },
+  "e28": {
+    "id": "everyday-stickers-chess-knight",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/chess-knight.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2bd1bca96385b46a46b88375d3a0b85644bfb7b17a8ea19777d01c9f116c9c06"
+  },
+  "e29": {
+    "id": "everyday-stickers-dice-pair",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/dice-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9943135f6b6472ca85d4e2bb872225975480916583b017c7f5911bee43b35d62"
+  },
+  "e30": {
+    "id": "everyday-stickers-vinyl-record",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/vinyl-record.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8fe1c3b8bbb609af14ba8ee4f6940a1513523a846f8f3ef264fc1cb7a1ecf8f7"
+  },
+  "e31": {
+    "id": "everyday-stickers-roller-skate",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/roller-skate.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ed75d1a4bccd6ef9d0988ee19c7bed4833fac68a82d620d38f4625c5d8aaae5e"
+  },
+  "e32": {
+    "id": "everyday-stickers-soap-bubbles",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/soap-bubbles.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "aa7c58cd78ad956aaafbb837a9e0fb4a1030e72f7193cade5165ae63107f7f6d"
+  },
+  "e33": {
+    "id": "everyday-stickers-picnic-blanket",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/picnic-blanket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "55732cbb0eb7bdfd51176190793f0d58d9599f3597cbc287a1d865139d446486"
+  },
+  "e34": {
+    "id": "everyday-stickers-paint-roller",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/paint-roller.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "942e571e499566df27b08fb95bf08b1440df08e42c3615f466a6cfc5740d9b00"
+  },
+  "e35": {
+    "id": "everyday-stickers-candle-holder",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/candle-holder.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "599d2f9114a60adc5aea0632caad3a93c0f0938cb1e888dc340e278f676fb3da"
+  },
+  "e36": {
+    "id": "everyday-stickers-sewing-machine",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/sewing-machine.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bdc6b6e1d46124c1d84604badf5069b44ac3f5db1bdd12e713e4d5b4344f5706"
+  },
+  "e37": {
+    "id": "everyday-stickers-ukulele",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/ukulele.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3aafb4343a099689291662e22bea10ab70e15e59362611a2882dec6b3b28b7b3"
+  },
+  "e38": {
+    "id": "everyday-stickers-badminton-shuttle",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/badminton-shuttle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6fc820726c94d55ac647027ccf5318e173f7cad8d1bccc97037cb988b2f6c8a0"
+  },
+  "e39": {
+    "id": "everyday-stickers-domino-tiles",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/domino-tiles.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "73b051cd97f3a297454710133737d118ca3143cd70d5dfe96f099e277d5bb98c"
+  },
+  "e40": {
+    "id": "everyday-stickers-yo-yo-toy",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/yo-yo-toy.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "270ed53ab2665b24a54b866d0ab36823197ae7d041fd2546479d7fb8de6c8128"
+  },
+  "e41": {
+    "id": "everyday-stickers-rubber-stamp",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/rubber-stamp.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8c9b00c201d6d9c08d7168faef3b6f56a47772646afc6ef2cc3f7f1aa7ee8b48"
+  },
+  "e42": {
+    "id": "everyday-stickers-closed-umbrella",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/closed-umbrella.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "00c2dce0a8fd07147f9fde39c6d7aa284ef5514c4fc9d2d4c0e9abfc7e4c82c6"
+  },
+  "e43": {
+    "id": "everyday-stickers-folding-paper-fan",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/folding-paper-fan.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7d2edc3b6d168c6a8b1646544d9c05d4099ad747c38de5118f52a658f764278e"
+  },
+  "e44": {
+    "id": "everyday-stickers-coffee-takeaway",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/coffee-takeaway.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c7d38f965f3fda32ee0b63f28e6bce5cce43c050a3ece700f0585fd8f17777e0"
+  },
+  "e45": {
+    "id": "everyday-stickers-cozy-reading-book",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/cozy-reading-book.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6b623324436d251aff9ceb5f987608368207f8f245bb0cbaccad916f9f20b185"
+  },
+  "e46": {
+    "id": "everyday-stickers-rainy-day-umbrella",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/rainy-day-umbrella.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "371f8056888066182a8c1748952dbfdf420b0b0a5004714ec94c7d12ad8bc693"
+  },
+  "e47": {
+    "id": "everyday-stickers-soft-houseplant",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/soft-houseplant.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a9f22e72e2f72d356b18abd79ccf74b154d6c13617802c32dc8651e6f98c73d9"
+  },
+  "e48": {
+    "id": "everyday-stickers-weekend-picnic",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/weekend-picnic.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ad17900922df64bf0d529242d6c11aa30b7c8a202831ec4abdbedaca1171d18a"
+  },
+  "e49": {
+    "id": "everyday-stickers-entryway-bench",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/entryway-bench.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7993a64000722be6d51c9d45ce6613b1ee813f957f8d109d8f0191e8a4068db7"
+  },
+  "e51": {
+    "id": "everyday-stickers-house-keys",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/house-keys.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5f87edbdca00281962edeea4795391a95fe21c199bb2520727538127f45d4f73"
+  },
+  "e52": {
+    "id": "everyday-stickers-reading-glasses",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/reading-glasses.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4cf317d6280d131918cda82cd159fd50eae3791589b13faa383aad065d26c01c"
+  },
+  "e53": {
+    "id": "everyday-stickers-table-lamp",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/table-lamp.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d087d036a3bf5e0731484d8e589479c26b43857deed804aab94504d54e27a4e5"
+  },
+  "e55": {
+    "id": "everyday-stickers-tea-tray-pause",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/tea-tray-pause.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "df00b364868e0722f9904129b713124954b5d270dcd170048d519c29758e935b"
+  },
+  "e57": {
+    "id": "everyday-stickers-pottery-vase",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/pottery-vase.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "70d2a4f0dba44463318d18d1ff5e543490552faca6c9652053e9073d9556288e"
+  },
+  "e58": {
+    "id": "everyday-stickers-pocket-watch",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/pocket-watch.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "918c5c13193f0df5493ebefbbeafd957f32c8bf927208ea488c8cf7d145404c3"
+  },
+  "e59": {
+    "id": "everyday-stickers-paint-palette",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/paint-palette.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "50ee4b8ddf88b255cc96e403817288b0c9c00f7bd0fd644d37f6f813d3a9fb86"
+  },
+  "e60": {
+    "id": "everyday-stickers-hand-mirror",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/hand-mirror.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "29aaaa922071ea94ab7b8d3dcbe6fc338a618acb6748c41588ecbc6777ac7271"
+  },
+  "e61": {
+    "id": "everyday-stickers-paper-lantern",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/paper-lantern.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e672d9c102a3247462949f73e8d5a3eb1b74d56ce4f433ed0c2c530eee9688bd"
+  },
+  "e62": {
+    "id": "everyday-stickers-fountain-pen",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/fountain-pen.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7e31367d490c742bae2ef46f19f4a890b8cc7462ad251b4246987fc033ec8a7f"
+  },
+  "e63": {
+    "id": "everyday-stickers-thimble-and-needle",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/thimble-and-needle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c6ff5e32eef235f762677fcee5073b4d6a48612daeff8b1cf688534b74e2a61f"
+  },
+  "e64": {
+    "id": "everyday-stickers-magnifying-glass",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/magnifying-glass.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "65ef2d6aafea700d31606a3bf40d11c92f2de37902f44ee2e815bb48deec3a7f"
+  },
+  "e65": {
+    "id": "everyday-stickers-cassette-tape",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/cassette-tape.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "20c86b5ec7c53341c42a8c4383cfa20615722e0edb3d22b321f45586ddc59192"
+  },
+  "e66": {
+    "id": "everyday-stickers-handheld-game-console",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/handheld-game-console.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "752934521968c9632035d8803dbf9e7e617e23d3493afdac713f03fd1f3f06c2"
+  },
+  "e67": {
+    "id": "everyday-stickers-patchwork-quilt",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/patchwork-quilt.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "986fad16fa09856b81bbf3c450f0eda4c81a5c67937624ce0d62b99cde92e4e0"
+  },
+  "e68": {
+    "id": "everyday-stickers-slipper-pair",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/slipper-pair.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c427cdea78db5017f2538def3ea778a8d46829f451226b2f32d4b310ededcc84"
+  },
+  "e70": {
+    "id": "everyday-stickers-instant-camera",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/instant-camera.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1e548fb596e19d3716832f5083b226396be7135be8de996540882c7786aeb389"
+  },
+  "e72": {
+    "id": "everyday-stickers-scented-sachet",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/scented-sachet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c677adb9ba825b933a2eca7bf3eea046cafb807f9c504af0f4c7a1a72582796e"
+  },
+  "e75": {
+    "id": "everyday-stickers-reading-bookmark-tassel",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/reading-bookmark-tassel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "06203f088b6c9b75b3bb981102f620bdca8873a0d70069192e8554fe19db6c35"
+  },
+  "e76": {
+    "id": "everyday-stickers-paper-star-garland",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/paper-star-garland.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6052a926ec95a9016a78c7fb66c69d1ea4037d2d3046a5fccf459cad76f9450e"
+  },
+  "e79": {
+    "id": "everyday-stickers-wind-up-toy-robot",
+    "url": "https://www.assetpolish.com/assets/everyday-stickers/wind-up-toy-robot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fe233b50307571de17eb9164f9b7016fc732dfc9553167ebd760199aa0bd4d28"
+  },
+  "f0": {
+    "id": "food-counter-espresso-cup",
+    "url": "https://www.assetpolish.com/assets/food-counter/espresso-cup.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c74e5112998b9d04eccd1efa99eae9c4ec1a12acb13c041e2b9bb59fdf47121c"
+  },
+  "f1": {
+    "id": "food-counter-tea-pot",
+    "url": "https://www.assetpolish.com/assets/food-counter/tea-pot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0975972859f55b705b80fc589a489ebaaf33dbb7c8a95f6ad7ac27677978414f"
+  },
+  "f2": {
+    "id": "food-counter-baguette",
+    "url": "https://www.assetpolish.com/assets/food-counter/baguette.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "bdc45bdae3d2a9625c4eb2dfd9477a6c3278f7cd152dead631d01c0efc514950"
+  },
+  "f3": {
+    "id": "food-counter-pizza-slice",
+    "url": "https://www.assetpolish.com/assets/food-counter/pizza-slice.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d74089ce33deca45b5ed0b54e569a8dc1750af84a29a3394a791c3c96cc4bddd"
+  },
+  "f4": {
+    "id": "food-counter-burger",
+    "url": "https://www.assetpolish.com/assets/food-counter/burger.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "02a8f114016428e952990df182714b1401d92592c93566d9404bb0bb3d96a803"
+  },
+  "f5": {
+    "id": "food-counter-noodle-bowl",
+    "url": "https://www.assetpolish.com/assets/food-counter/noodle-bowl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e6710144b86b1a75e611dcb42300ff370b3d7ac32d645b0e4b8231eddf65b878"
+  },
+  "f6": {
+    "id": "food-counter-soup-pot",
+    "url": "https://www.assetpolish.com/assets/food-counter/soup-pot.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "44a846c76c48f2779393185b19ab841aab21a1c38e48dd89a26efacddd78e3e2"
+  },
+  "f7": {
+    "id": "food-counter-salad-bowl",
+    "url": "https://www.assetpolish.com/assets/food-counter/salad-bowl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5b6c8e1c844b14980da961d3c6f44a4d0e8d75ffc1f2dcbb5a8180238ced47fa"
+  },
+  "f8": {
+    "id": "food-counter-sushi-roll",
+    "url": "https://www.assetpolish.com/assets/food-counter/sushi-roll.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b2ff17fa622e56c877a00069529895829a0ca417de4fa8b29299a9e061030a5f"
+  },
+  "f9": {
+    "id": "food-counter-taco-shell",
+    "url": "https://www.assetpolish.com/assets/food-counter/taco-shell.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "73e3c7baba4b5fdbf98778bb779ddccc4b67ac6aa1e30ea3d1cb890bffdc1dd9"
+  },
+  "f10": {
+    "id": "food-counter-pancake-stack",
+    "url": "https://www.assetpolish.com/assets/food-counter/pancake-stack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d9dda47bd41558e588967daa650ed6ad31d649e50f3e1b677f94d886d7fba67d"
+  },
+  "f11": {
+    "id": "food-counter-cupcake",
+    "url": "https://www.assetpolish.com/assets/food-counter/cupcake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cc5595ee087f702983debf626c75f179f35dfb70294d2d78ec1402f62854e959"
+  },
+  "f12": {
+    "id": "food-counter-birthday-cake",
+    "url": "https://www.assetpolish.com/assets/food-counter/birthday-cake.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "50886714cf0b0a87ca8ae062b27816110a7fa31742f111d567753ff131ddfc1a"
+  },
+  "f13": {
+    "id": "food-counter-ice-pop",
+    "url": "https://www.assetpolish.com/assets/food-counter/ice-pop.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0bcb07d0cea7b2233af092cb1b7e767aaca559a3790aa86fa055fe48ebf0e4e0"
+  },
+  "f14": {
+    "id": "food-counter-juice-carton",
+    "url": "https://www.assetpolish.com/assets/food-counter/juice-carton.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "07277c30e9d04a552bdfe02a8a8eeacef51deb8510617e54835990c031ab80ea"
+  },
+  "f15": {
+    "id": "food-counter-smoothie-glass",
+    "url": "https://www.assetpolish.com/assets/food-counter/smoothie-glass.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "08d4b91aaaa081b22defe492041c44927101fb94319e99e2fd8518445cc02798"
+  },
+  "f16": {
+    "id": "food-counter-water-bottle",
+    "url": "https://www.assetpolish.com/assets/food-counter/water-bottle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "be8f1e909696de0af52486bbd2b5982d3ceac142266d7f5b658afd498a1ba60b"
+  },
+  "f17": {
+    "id": "food-counter-wine-goblet",
+    "url": "https://www.assetpolish.com/assets/food-counter/wine-goblet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5261a6624325d3e8a2e4389d3f0fa78d8c2621722d3e3e3505fdd1087c9b38d9"
+  },
+  "f18": {
+    "id": "food-counter-cutlery",
+    "url": "https://www.assetpolish.com/assets/food-counter/cutlery.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3acc0c5f601f944512629abdc40d5092a78d75b9ca44b1fc55444c315e255918"
+  },
+  "f19": {
+    "id": "food-counter-chef-hat",
+    "url": "https://www.assetpolish.com/assets/food-counter/chef-hat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "de009e962c3e9164a43cbd879b8ff63090a6f345470a05eb5b38778d11601600"
+  },
+  "f20": {
+    "id": "food-counter-recipe-book",
+    "url": "https://www.assetpolish.com/assets/food-counter/recipe-book.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6898bbe9711589df15b85cd2c34277aa13dee295e6d7e4b276e6eff60caca80a"
+  },
+  "f21": {
+    "id": "food-counter-kitchen-scale",
+    "url": "https://www.assetpolish.com/assets/food-counter/kitchen-scale.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "822237ae8a0c1ae265c0da9ae23d231a7eed327e841b8f50351976aee48dbd37"
+  },
+  "f23": {
+    "id": "food-counter-cloche-service",
+    "url": "https://www.assetpolish.com/assets/food-counter/cloche-service.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "701f142621be9a192a6759430cf94d26148fdcb79fbcc64cf36894f1ad2f9642"
+  },
+  "f24": {
+    "id": "food-counter-steamed-dumpling",
+    "url": "https://www.assetpolish.com/assets/food-counter/steamed-dumpling.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7272c7c842a0754ee0c2bf9e3a8dad33974b74633261042c33209509156cf4b1"
+  },
+  "f25": {
+    "id": "food-counter-cheese-wedge",
+    "url": "https://www.assetpolish.com/assets/food-counter/cheese-wedge.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "54082ebc88bea4fa65379b9acfb9cbd4fe01b83d11d38968655cbaf210eaa3dd"
+  },
+  "f26": {
+    "id": "food-counter-fried-egg",
+    "url": "https://www.assetpolish.com/assets/food-counter/fried-egg.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2f33d871a61e089be2079a4946d9c6b09efcdf92fa8ee321c3d7223967735752"
+  },
+  "f27": {
+    "id": "food-counter-waffle-square",
+    "url": "https://www.assetpolish.com/assets/food-counter/waffle-square.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c151f55131b3cc1c3b0ffa39753d3cc633eb42286105369efa6e6106e4a9c9e7"
+  },
+  "f28": {
+    "id": "food-counter-wrapped-burrito",
+    "url": "https://www.assetpolish.com/assets/food-counter/wrapped-burrito.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "064b69240d2b1601c40d324281f4c94edb4f4f2f37249ed8538c46ee39d0debc"
+  },
+  "f29": {
+    "id": "food-counter-vegetable-skewer",
+    "url": "https://www.assetpolish.com/assets/food-counter/vegetable-skewer.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "66adab70ec69d9786bcda605936b05551385b34ff0a68efe5ac2cf49a1a8dc28"
+  },
+  "f30": {
+    "id": "food-counter-lasagna-portion",
+    "url": "https://www.assetpolish.com/assets/food-counter/lasagna-portion.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4619da8f1b51404f9c429e32a30cb710414758d8b95db1f41380d5c02676ef2f"
+  },
+  "f31": {
+    "id": "food-counter-triangle-sandwich",
+    "url": "https://www.assetpolish.com/assets/food-counter/triangle-sandwich.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "00f2e5de2e363c83207fcaaab9d6ed871019eb0d32bbfb6517b60ff88da42934"
+  },
+  "f32": {
+    "id": "food-counter-sesame-bagel",
+    "url": "https://www.assetpolish.com/assets/food-counter/sesame-bagel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4f21fd85f56f02e1504c722eb6ed99fa99eb9890ad5d1288c8b4b60bebe9a4b5"
+  },
+  "f33": {
+    "id": "food-counter-watermelon-slice",
+    "url": "https://www.assetpolish.com/assets/food-counter/watermelon-slice.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "18b748f01e53fff5f9b8e2088617a88cab292d123984351dcc1789db6d852955"
+  },
+  "f34": {
+    "id": "food-counter-roast-chicken",
+    "url": "https://www.assetpolish.com/assets/food-counter/roast-chicken.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5e3355c3df61dccea3740e904b13ffb55dc82ddd2c73a72e8188a9726b1e779b"
+  },
+  "f35": {
+    "id": "food-counter-rice-onigiri",
+    "url": "https://www.assetpolish.com/assets/food-counter/rice-onigiri.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9770dc818edb0221be769228b8cab4958d789c1ee568b5bed144c6a32064b8d4"
+  },
+  "f36": {
+    "id": "food-counter-fish-fillet",
+    "url": "https://www.assetpolish.com/assets/food-counter/fish-fillet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "264ca0b1398f59b80995d1d9961a3ea21fc94996faed06defef1ab411817de01"
+  },
+  "f37": {
+    "id": "food-counter-chocolate-bar",
+    "url": "https://www.assetpolish.com/assets/food-counter/chocolate-bar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3feb0e28446f7f4d1132c90b7b55b7f1410f561b56ad20111641ad6b6c07d6da"
+  },
+  "f38": {
+    "id": "food-counter-ring-donut",
+    "url": "https://www.assetpolish.com/assets/food-counter/ring-donut.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1ad2fd33da025c8e851398c7bd02a83ed986312694cbaad5bd0569bb63a56d41"
+  },
+  "f39": {
+    "id": "food-counter-popcorn-tub",
+    "url": "https://www.assetpolish.com/assets/food-counter/popcorn-tub.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "90541d5595454c14dfacf9ae8cc8217f7ff42d873239ab8629118c0ba21a7478"
+  },
+  "f40": {
+    "id": "food-counter-honey-jar",
+    "url": "https://www.assetpolish.com/assets/food-counter/honey-jar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a554be4d7d45d04cc0c29cf0f5947e5f788b4aad939bcb838ab9fe3d53cbce46"
+  },
+  "f41": {
+    "id": "food-counter-cereal-bowl",
+    "url": "https://www.assetpolish.com/assets/food-counter/cereal-bowl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f2fec5a6cd24c32c3e5d9446325ffb531ceb0ed4f84029377c2a8f21f0e3aa3d"
+  },
+  "f42": {
+    "id": "food-counter-stuffed-pepper",
+    "url": "https://www.assetpolish.com/assets/food-counter/stuffed-pepper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6678787e0607a440fdb4f471f695d8c07cacfc16cc5a2c70125392889fe14dda"
+  },
+  "f43": {
+    "id": "food-counter-fruit-parfait",
+    "url": "https://www.assetpolish.com/assets/food-counter/fruit-parfait.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "20d17c3fafeaf3ba96b709ca26e7a2eef3c895495df36aa2e23a1d5997771987"
+  },
+  "f44": {
+    "id": "food-counter-tea-infuser",
+    "url": "https://www.assetpolish.com/assets/food-counter/tea-infuser.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e6d2177820976e48ba57af06c38077abd20ff3c9ee144838a0a66adae70ec4f0"
+  },
+  "f45": {
+    "id": "food-counter-sugar-bowl",
+    "url": "https://www.assetpolish.com/assets/food-counter/sugar-bowl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "33641ce0d9f0c49377a6cf4a1ec9123ab29b26a74e1cfda7645acfc60c18f636"
+  },
+  "f62": {
+    "id": "food-counter-whisk",
+    "url": "https://www.assetpolish.com/assets/food-counter/whisk.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "3e04901b4020512c2082526a9b0778174650e226e605cec233b319cc4d4b6d56"
+  },
+  "f64": {
+    "id": "food-counter-counter-mixing-bowl",
+    "url": "https://www.assetpolish.com/assets/food-counter/counter-mixing-bowl.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b16d37f998801245453da4fa4d3597414c927f481756a5ea347bc5bc7ca82262"
+  },
+  "f71": {
+    "id": "food-counter-pastry-display-dome",
+    "url": "https://www.assetpolish.com/assets/food-counter/pastry-display-dome.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b15009c6da353c547a83572f5d025a9c28b51f4bda405042d2f397f3e27db81d"
+  },
+  "l0": {
+    "id": "learning-loop-open-book",
+    "url": "https://www.assetpolish.com/assets/learning-loop/open-book.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "773d5372a8bd4460d7ead2095441cf396e8650964cd278c7f44ab654d928de8a"
+  },
+  "l1": {
+    "id": "learning-loop-pencil-notes",
+    "url": "https://www.assetpolish.com/assets/learning-loop/pencil-notes.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d5e7157b004400e4f36e51d9ffc42909fabdb1f1650687ff3f2b9aabb3bcf26d"
+  },
+  "l2": {
+    "id": "learning-loop-graduation-cap",
+    "url": "https://www.assetpolish.com/assets/learning-loop/graduation-cap.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e2b9bc869cc9f62b7fe3aeb12e15146eb95466462f5a5fd4a0f42345fe9da041"
+  },
+  "l3": {
+    "id": "learning-loop-science-flask",
+    "url": "https://www.assetpolish.com/assets/learning-loop/science-flask.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e2fff92294ed599c104009e37bd99c066a26bee6a5cd5847bdfd174a9750b54d"
+  },
+  "l4": {
+    "id": "learning-loop-globe-study",
+    "url": "https://www.assetpolish.com/assets/learning-loop/globe-study.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "20c028c3f1665144dc8bf0c18bb19659697941d9c307c99c815065469d54fa85"
+  },
+  "l5": {
+    "id": "learning-loop-calculator-math",
+    "url": "https://www.assetpolish.com/assets/learning-loop/calculator-math.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7c4a03a1281163b09bbeed98b3a377dea5747355a6d372e809c80b09222c9d90"
+  },
+  "l6": {
+    "id": "learning-loop-language-cards",
+    "url": "https://www.assetpolish.com/assets/learning-loop/language-cards.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "74f291c22a1b877000e4facdc29b6cb099bb506c0fde60d9d9407f39b9744ae2"
+  },
+  "l7": {
+    "id": "learning-loop-online-class",
+    "url": "https://www.assetpolish.com/assets/learning-loop/online-class.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9e4351dc32c3810d97b692f2e5ffe8ea4b661098a4c9b0f4696d773803da37fd"
+  },
+  "l8": {
+    "id": "learning-loop-quiz-check",
+    "url": "https://www.assetpolish.com/assets/learning-loop/quiz-check.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "738f1ef63368dff6b7cd082cf04e57dbddcdc3702835fcd090fca1b72dcba0fe"
+  },
+  "l9": {
+    "id": "learning-loop-research-magnifier",
+    "url": "https://www.assetpolish.com/assets/learning-loop/research-magnifier.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "fffc88337454b08928fd48344ee08822db1bd1e153a10369839967ccbb667585"
+  },
+  "l10": {
+    "id": "learning-loop-microscope-stage",
+    "url": "https://www.assetpolish.com/assets/learning-loop/microscope-stage.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "54cc377d3708093734c21d179de074bb74f3da917921ebb2bb43ae98501be87d"
+  },
+  "l11": {
+    "id": "learning-loop-tuning-fork-resonance",
+    "url": "https://www.assetpolish.com/assets/learning-loop/tuning-fork-resonance.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7dfc877c9f508a2ca6c247722e8aa1a4c2cf5d4d968d585be24fdb8dcb985d67"
+  },
+  "l12": {
+    "id": "learning-loop-horseshoe-magnet",
+    "url": "https://www.assetpolish.com/assets/learning-loop/horseshoe-magnet.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c310333c2a8bfcf4207320e8cc7616c1a6fc2666693020c6eae7ad01c3ead0a6"
+  },
+  "l13": {
+    "id": "learning-loop-prism-spectrum",
+    "url": "https://www.assetpolish.com/assets/learning-loop/prism-spectrum.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "106c4cdf05e85f85793894b99a40c01e01b8713b9bb70e9bee2561816085f8b0"
+  },
+  "l14": {
+    "id": "learning-loop-pendulum-study",
+    "url": "https://www.assetpolish.com/assets/learning-loop/pendulum-study.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c241f4b258049068ac6c1526e7443cd1beef8fd4ed9e693d507e877488fc3d74"
+  },
+  "l15": {
+    "id": "learning-loop-abacus-beads",
+    "url": "https://www.assetpolish.com/assets/learning-loop/abacus-beads.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "de91ffefc01d027a6be150f04ecb39a2b4556013056898c02ab9eac1c0c091fa"
+  },
+  "l16": {
+    "id": "learning-loop-set-square",
+    "url": "https://www.assetpolish.com/assets/learning-loop/set-square.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4d63eee1077c0d66c76b8a76d006fb702bbf1af9125ae9b45bdd0f8a2bb6846a"
+  },
+  "l17": {
+    "id": "learning-loop-drawing-compass",
+    "url": "https://www.assetpolish.com/assets/learning-loop/drawing-compass.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "686313701154127b8fb379f632de1ba9eea717605721bddbc3e3e0a455f6f73b"
+  },
+  "l18": {
+    "id": "learning-loop-fraction-pieces",
+    "url": "https://www.assetpolish.com/assets/learning-loop/fraction-pieces.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ade9fdd90e1be03cf496166b066a865af9730f4cf6e61f448713a80f8f9b94fc"
+  },
+  "l19": {
+    "id": "learning-loop-balance-beam",
+    "url": "https://www.assetpolish.com/assets/learning-loop/balance-beam.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "07427d5b119724e307fb1bf15b335c308e93dfbc6d90afd4bef865adfd9a70ef"
+  },
+  "l22": {
+    "id": "learning-loop-dna-model",
+    "url": "https://www.assetpolish.com/assets/learning-loop/dna-model.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b00630419e5371da0516e5d9583b0a3febb89d98ed372508d47a90203ee0a81f"
+  },
+  "l24": {
+    "id": "learning-loop-rock-specimen",
+    "url": "https://www.assetpolish.com/assets/learning-loop/rock-specimen.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6ab6737aae0e1d1a051659be859b5a8fbfceabc27d59c4902d287881e5e4cab0"
+  },
+  "l25": {
+    "id": "learning-loop-test-tube-rack",
+    "url": "https://www.assetpolish.com/assets/learning-loop/test-tube-rack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "e9ca6ba7683784b008ac0b4b1082f8c8e5d1d51516fb54b0d6ccf6872dbff38a"
+  },
+  "l28": {
+    "id": "learning-loop-tangram-puzzle",
+    "url": "https://www.assetpolish.com/assets/learning-loop/tangram-puzzle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "92411d12b7ca5cc5caa870b24c3e4b5a11009cc77127c5e6ac4ce5d5098a696f"
+  },
+  "r0": {
+    "id": "fitness-flow-dumbbell-lift",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/dumbbell-lift.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "8acf2316ecada2b1b79a52d1f9dde0e5c751847d82aba71c0d9db04f92035f78"
+  },
+  "r1": {
+    "id": "fitness-flow-running-shoe",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/running-shoe.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5d442dc0a3d61e8f1b7fe8ba10d5e2ae19aaf7a2dc701776c3d9009559a484dd"
+  },
+  "r2": {
+    "id": "fitness-flow-yoga-mat",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/yoga-mat.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1805f493ba245d2717f4b120f0ef0f210ce93165b0d02b36f40c4fe399650c4f"
+  },
+  "r3": {
+    "id": "fitness-flow-jump-rope",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/jump-rope.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "73ab23ade47c6dec97d053def4e0cd76537cbb389cb02c0eb7e013cae125b6b2"
+  },
+  "r4": {
+    "id": "fitness-flow-water-bottle",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/water-bottle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "79b4f438a5821986314dc9131a41c7362f88db345dde49e77f288178c603d763"
+  },
+  "r5": {
+    "id": "fitness-flow-cycling-wheel",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/cycling-wheel.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "61b456c36906ad71f47d2fa04354109abaa98552b6657cf6decffb723bbd9705"
+  },
+  "r6": {
+    "id": "fitness-flow-stopwatch-lap",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/stopwatch-lap.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "64f96fbb6cec3bb5cd0db933438820c516060c46232a4acfaf5620bccba77798"
+  },
+  "r7": {
+    "id": "fitness-flow-workout-calendar",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/workout-calendar.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "726092acd3fa649c8f75eab6bb1a8b5201e02711192bfca0ac9a1b723147be0d"
+  },
+  "r8": {
+    "id": "fitness-flow-heart-rate",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/heart-rate.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6205e77c8cac172a034acd44a2f5252865715f8ed9f880322a04de58803de539"
+  },
+  "r9": {
+    "id": "fitness-flow-resistance-band",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/resistance-band.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7ad332db9c936c1c5af29b454d295d7bf17d782689679fbe63cac6a9c8c35178"
+  },
+  "r10": {
+    "id": "fitness-flow-kettlebell-swing",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/kettlebell-swing.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c5f9bee6c2085bbcc2e8908490d1285c79f3d8fbe1809cf2fc260a838cbdf6f9"
+  },
+  "r11": {
+    "id": "fitness-flow-medicine-ball",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/medicine-ball.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a83faa0c82679ca441d136a93ed9deec796101a8a9858cb01ab905a73f4c4036"
+  },
+  "r12": {
+    "id": "fitness-flow-foam-roller",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/foam-roller.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "432689818370bd15f415c481236575802fe342cb1d4b80e7d710652e85646ff4"
+  },
+  "r13": {
+    "id": "fitness-flow-rowing-machine",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/rowing-machine.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c9f9cb44ea5ab60bd1859fedd90e9ebfc83007538d93815f34fc3ce9d40be7b5"
+  },
+  "r14": {
+    "id": "fitness-flow-treadmill-belt",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/treadmill-belt.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7099740e232fa1076cb68523d65390cab8177df51f8596ef1327cf32d2caa0fd"
+  },
+  "r15": {
+    "id": "fitness-flow-boxing-glove",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/boxing-glove.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "9959254f89c798df6aa771b160de832ea9c463ccb4dcd0b2dd45c2d64148a460"
+  },
+  "r16": {
+    "id": "fitness-flow-punching-bag",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/punching-bag.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d1784e5069224585bd24c18ec04a604c8de4c87547e9a786672ea1ea587de3b3"
+  },
+  "r17": {
+    "id": "fitness-flow-gymnastic-rings",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/gymnastic-rings.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "70745aa9c87b3fa48776496e325dfc69cdd1919cd8c656a17a4d630b7332e3ea"
+  },
+  "r18": {
+    "id": "fitness-flow-pull-up-station",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/pull-up-station.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1a8504d3dcabb91ccfa85002a45bcb02016c0dde798694361287e404eca5608d"
+  },
+  "r19": {
+    "id": "fitness-flow-dip-bars",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/dip-bars.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f3b32fca8db9aade4b09974faaa367ba054a64bcb698942edb61ad625f7c7d86"
+  },
+  "r20": {
+    "id": "fitness-flow-balance-board",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/balance-board.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "94877d8bfd9db32b458be9ef008666b9d41186ca838e9e8d325dc7766e793f21"
+  },
+  "r21": {
+    "id": "fitness-flow-step-platform",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/step-platform.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "988b74d14f7e0daa0e3d4855ae2cacc65901aea705058472b62ab8c222477538"
+  },
+  "r22": {
+    "id": "fitness-flow-agility-ladder",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/agility-ladder.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "48c76cb959767bc7fc67123699dc345a3bce276a8d322557ae9977cb40c2d76b"
+  },
+  "r23": {
+    "id": "fitness-flow-speed-hurdle",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/speed-hurdle.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b0033ed4eb8c1f8b752b66c00dbd23692c42e187a311e76bce0822bfa477b0b2"
+  },
+  "r24": {
+    "id": "fitness-flow-weight-plate",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/weight-plate.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "0c54fbb65f1a084754e50be8665c1a3e70c4d4a7dd44b21003b77a7a90af5d11"
+  },
+  "r25": {
+    "id": "fitness-flow-exercise-bench",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/exercise-bench.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "11c4b270bd3fc24bc8b6f2bedcfb5da6173b90ad82b5bae7b549f2948305c7f7"
+  },
+  "r26": {
+    "id": "fitness-flow-battle-ropes",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/battle-ropes.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a980d24705ba8ac652130879174b787261d7ed8baffe9b3c5f1df1efe58f5c5d"
+  },
+  "r27": {
+    "id": "fitness-flow-spring-gripper",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/spring-gripper.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "cd11c9729d34fc26ccd7d68e50b10d43b2730619d389ebaa284c84f89746074d"
+  },
+  "r28": {
+    "id": "fitness-flow-suspension-straps",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/suspension-straps.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f6eeef90c87bdf09a53aeb9627d34125285b91325a5c31f0c3a67b04a2c743ea"
+  },
+  "r29": {
+    "id": "fitness-flow-grip-chalk-bag",
+    "url": "https://www.assetpolish.com/assets/fitness-flow/grip-chalk-bag.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ea4ea3a6fc8102cabcedc9eb1d542562eb7d12667bfef2bb445e9922283578a8"
+  },
+  "j0": {
+    "id": "travel-light-passport",
+    "url": "https://www.assetpolish.com/assets/travel-light/passport.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "13c1b470067d3fd636be1ece80e8e49802667dff7d015f442dc9a78334b949c7"
+  },
+  "j1": {
+    "id": "travel-light-boarding-pass",
+    "url": "https://www.assetpolish.com/assets/travel-light/boarding-pass.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "4cedf378cd910e549f82598e761f7223ccfeadb1ea9259513584fa3988ffbe0e"
+  },
+  "j2": {
+    "id": "travel-light-cabin-case",
+    "url": "https://www.assetpolish.com/assets/travel-light/cabin-case.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "df9fff89fe8ee1ef963e60a8a01db9fb7f52de4459111de02e73bcfef2bc2bb9"
+  },
+  "j3": {
+    "id": "travel-light-travel-backpack",
+    "url": "https://www.assetpolish.com/assets/travel-light/travel-backpack.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "ee57afecbd05be7686f5846608a3816f55fea0fe5f51ae664e14cc81016bf6e1"
+  },
+  "j4": {
+    "id": "travel-light-folded-map",
+    "url": "https://www.assetpolish.com/assets/travel-light/folded-map.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "a780e5b69d09a42290ed7a30380123221c3882869a7542b3c95220ec8f0e301d"
+  },
+  "j5": {
+    "id": "travel-light-compass-rose",
+    "url": "https://www.assetpolish.com/assets/travel-light/compass-rose.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "937fa654a7884faeb9ded3785ab0b7a3fa2107b314e5d213bca206fdfa98fb81"
+  },
+  "j6": {
+    "id": "travel-light-hotel-key",
+    "url": "https://www.assetpolish.com/assets/travel-light/hotel-key.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "d0cf34583b78080cab8054127a1f14b752b7834ff8dd0037a4cf0b77e4f14fc9"
+  },
+  "j7": {
+    "id": "travel-light-hotel-bed",
+    "url": "https://www.assetpolish.com/assets/travel-light/hotel-bed.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "61ed4a7c47ed7dcfcd8d357ced3d64353e70b5d8e7b3cd40ab3408a08014de4a"
+  },
+  "j8": {
+    "id": "travel-light-reception-bell",
+    "url": "https://www.assetpolish.com/assets/travel-light/reception-bell.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5bdf2b1d16e22663c73c3f35f6ec587310fd7c745fd5f2bff92483049fc005ea"
+  },
+  "j9": {
+    "id": "travel-light-beach-parasol",
+    "url": "https://www.assetpolish.com/assets/travel-light/beach-parasol.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "2d87e39a2ebbd286b9cd51e23a349180e7c9569b9bf8aa78a7c57510c1f45b3c"
+  },
+  "j10": {
+    "id": "travel-light-sun-lounger",
+    "url": "https://www.assetpolish.com/assets/travel-light/sun-lounger.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "1436ae0d5ac6505fce1fe622d76916696ef9435f94a66c6ae07d16a520ca8f8d"
+  },
+  "j11": {
+    "id": "travel-light-travel-camera",
+    "url": "https://www.assetpolish.com/assets/travel-light/travel-camera.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "6385b4eda35a1578fc98c47ced28b6db1aa8cbc0315e5c3beab2f95420f3164c"
+  },
+  "j12": {
+    "id": "travel-light-binoculars",
+    "url": "https://www.assetpolish.com/assets/travel-light/binoculars.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "f169f2f79a342ed56005ef70e3c30683ceaaf15f9695f80c3dee647e87a70385"
+  },
+  "j13": {
+    "id": "travel-light-train-ticket",
+    "url": "https://www.assetpolish.com/assets/travel-light/train-ticket.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "7548d98b92da42258cf79319a4cf32ce12d65fb87a1c9b37e42dc7920a88ddfb"
+  },
+  "j14": {
+    "id": "travel-light-bus-stop",
+    "url": "https://www.assetpolish.com/assets/travel-light/bus-stop.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5ddac3126c2a6af76bac392d5c2b1a8efab26985f7cc48a835ecf2c08d4ae712"
+  },
+  "j15": {
+    "id": "travel-light-rental-car",
+    "url": "https://www.assetpolish.com/assets/travel-light/rental-car.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "19de3b5e1aa8bb61ccb9eb496471e70c955142d0b3bf98fda9501f3813b93fcd"
+  },
+  "j16": {
+    "id": "travel-light-ferry-crossing",
+    "url": "https://www.assetpolish.com/assets/travel-light/ferry-crossing.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "5e9d12ea9dbd7124a3ab96c7ec3bded263369b7a314e2b453d1b07c4eb3f9d64"
+  },
+  "j17": {
+    "id": "travel-light-cable-car",
+    "url": "https://www.assetpolish.com/assets/travel-light/cable-car.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "c88576e68391cfcacec337e5fbef448ed85df33d3e6a73476de2316e2c864da9"
+  },
+  "j18": {
+    "id": "travel-light-trail-sign",
+    "url": "https://www.assetpolish.com/assets/travel-light/trail-sign.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "17f9dd6c06b77c6158cc6d0e40e024324b781840d41aae0079feaf096afde32f"
+  },
+  "j23": {
+    "id": "travel-light-souvenir",
+    "url": "https://www.assetpolish.com/assets/travel-light/souvenir.svg",
+    "license": "CC0-1.0",
+    "author": "AssetPolish",
+    "sha256": "b93d0a6f1cd4fe318ad71a203f9e9a5eefef21965de685afe035563c17dd4926"
+  }
+}

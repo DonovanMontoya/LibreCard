@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LibreCard — Card Studio</title>
+<style>/*FONTS*/
+/*CSS*/</style></head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 48 44" width="43" height="40" aria-hidden="true"><g transform="rotate(-11 24 22)" stroke-linejoin="round" stroke="#5043db" stroke-width="2.7"><rect x="4" y="9" width="39" height="29" rx="4" fill="#f1efff"/><path d="M6 36L23 21L41 36M5 11L21 25Q24 27 27 25L42 12" fill="#fff"/><path fill="#5749e4" stroke-width="1" d="M24 29Q10 20 17 16Q21 14 24 18Q29 12 33 18Q35 22 24 29Z"/></g></svg>LibreCard</div>
+  <span class="bar"></span>
+  <button id="rename"><span id="name">Untitled card</span><i data-i="edit"></i></button>
+  <span class="bar second"></span>
+  <div class="row history"><button id="undo" aria-label="Undo" title="Undo (Ctrl+Z)"><i data-i="undo"></i></button><button id="redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)"><i data-i="redo"></i></button></div>
+  <div id="save" class="row" role="status"></div>
+  <div class="row actions">
+    <button id="preview" aria-label="3D preview" aria-pressed="false"><i data-i="cube"></i><span>3D preview</span></button>
+    <button id="download" class="outline"><i data-i="download"></i><span>Download</span></button>
+    <button id="print" class="primary"><i data-i="print"></i><span>Print card</span></button>
+  </div>
+</header>
+<main>
+  <nav aria-label="Tools"></nav>
+  <aside><div class="panelHead"><h1></h1><button id="collapse" aria-label="Close panel"><i data-i="left"></i></button></div><div id="panel"></div></aside>
+  <section class="workspace" aria-label="Card editor">
+    <div id="tabs" class="row" aria-label="Card side"></div>
+    <div id="stage"><div id="frame"><canvas id="page" aria-label="Card canvas"></canvas><div id="selection" hidden></div></div></div>
+    <div id="studio" hidden>
+      <div id="scene" tabindex="0" aria-label="3D card. Drag or press arrow keys to rotate.">
+        <div id="book">
+          <div id="base" class="leaf"><div class="surface inner"></div><div class="surface reverse rear"></div></div>
+          <div id="lid" class="leaf"><div class="surface cover"></div><div class="surface reverse blankPage"></div></div>
+        </div>
+      </div>
+      <div class="turnHint">Drag to rotate</div>
+      <div id="foldTools" class="row float">
+        <button id="playFold" aria-label="Play folding animation" title="Play folding animation"><i data-i="play"></i></button>
+        <label for="opening">Fold</label><input type="range" id="opening" min="0" max="180" step="1"><output id="degrees"></output>
+        <button id="resetView" title="Reset view" aria-label="Reset view"><i data-i="reset"></i></button>
+        <span class="bar"></span><button id="guide"><i data-i="Inside"></i>How to fold</button>
+      </div>
+      <div id="walk" hidden></div>
+    </div>
+    <footer><button id="dimensions" class="float"><i data-i="size"></i><span>5 × 7 in</span><i data-i="down"></i></button>
+      <div id="zoom" class="float row"><button id="minus" aria-label="Zoom out"><i data-i="minus"></i></button><span id="percent"></span><button id="plus" aria-label="Zoom in"><i data-i="plus"></i></button><span class="bar"></span><button id="fit" aria-label="Fit to screen" title="Fit to screen"><i data-i="fit"></i></button></div>
+    </footer>
+  </section>
+</main>
+<div id="dropzone" hidden>Drop images to add them to this side</div>
+<div id="toast" role="status" hidden></div>
+<dialog><div id="modal"></div></dialog>
+<div id="sheets"></div><style id="paperStyle"></style>
+<!--ART-->
+<script>
+const binary='/*WASM*/'
+/*JS*/
+</script></body></html>

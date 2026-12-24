@@ -1,0 +1,301 @@
+namespace librecard
+
+// Coordinates use a 1000 x 1400 design space, independent of display zoom.
+@derive(std.Json)
+priv struct Layer {
+    kind: str = "text"
+    value: str
+    x: i64 = 500
+    y: i64 = 700
+    size: i64 = 80
+    font: str = "Sans"
+    ink: str = "#27304d"
+    angle: i64 = 0
+    align: str = "center"
+}
+
+@derive(std.Json)
+priv struct Page {
+    paper: str = "#fffdf6"
+    layers: Vec<Layer> = []
+}
+
+@derive(std.Json)
+priv struct Card {
+    name: str
+    category: str
+    pages: Vec<Page>
+}
+
+priv struct Cover {
+    art: str
+    paper: str
+    title: str
+    font: str
+    ink: str
+    y: i64
+    size: i64
+}
+
+priv fn design(name: str, category: str, cover: Cover, greeting: str) -> Card {
+    let front = Page { paper: cover.paper.clone(), layers: [
+        Layer { kind: "design", value: cover.art.clone(), size: 1000 },
+        Layer { value: cover.title.clone(), font: cover.font.clone(), ink: cover.ink.clone(), y: cover.y, size: cover.size }
+    ] }
+    let inside = Page { layers: [Layer { value: greeting.clone(), size: 56, font: "Garamond" }] }
+    Card { name: name.clone(), category: category.clone(), pages: [front, inside, Page {}] }
+}
+
+priv fn catalog() -> Vec<Card> {
+    let cards = [
+        design("Confetti Cake", "Birthday", Cover {
+            art: "cake", paper: "#fff8e6", title: "HAPPY\nBIRTHDAY!",
+            font: "Gargle", ink: "rainbow", y: 280, size: 155
+        }, "Wishing you a day full of joy\nand a year full of surprises.\n\nHappy birthday!"),
+        design("Garden Thanks", "Thanks", Cover {
+            art: "garden", paper: "#e7defa", title: "Thank\nyou",
+            font: "Italic", ink: "#493279", y: 685, size: 194
+        }, "You made my day.\nThank you for being you!"),
+        design("Winter Pines", "Holiday", Cover {
+            art: "pines", paper: "#183f3e", title: "Happy\nHolidays",
+            font: "Garamond", ink: "#ffefc9", y: 490, size: 151
+        }, "Wishing you warmth, joy\nand peace this holiday season."),
+        design("Postmarked Love", "Love", Cover {
+            art: "love", paper: "#ffcccf", title: "Love you",
+            font: "Script", ink: "#bc253a", y: 422, size: 164
+        }, "So glad I get to do life with you."),
+        design("Birthday Balloons", "Birthday", Cover {
+            art: "balloons", paper: "#dcefff", title: "happy birthday",
+            font: "Tall", ink: "#244497", y: 1150, size: 130
+        }, "Here's to another trip around the sun!"),
+        design("Sunshine", "Everyday", Cover {
+            art: "sunshine", paper: "#ffd887", title: "Hello\nsunshine!",
+            font: "Minya", ink: "#963a23", y: 1014, size: 142
+        }, "Just a little note to brighten your day."),
+        design("Holly Jolly", "Holiday", Cover {
+            art: "holly", paper: "#a52234", title: "Merry\nChristmas",
+            font: "Script", ink: "#fff1d6", y: 670, size: 125
+        }, "May your home be filled with love\nand laughter this Christmas."),
+        design("Shooting Stars", "Congrats", Cover {
+            art: "stars", paper: "#292859", title: "You did it!",
+            font: "Gargle", ink: "#ffd383", y: 676, size: 157
+        }, "So proud of you.\nCongratulations!"),
+        design("Birthday Blooms", "Birthday", Cover {
+            art: "garden", paper: "#ffe6bf", title: "Happy\nBirthday",
+            font: "Garamond", ink: "#9e3c31", y: 694, size: 133
+        }, "Sending birthday love your way!"),
+        design("Midnight", "Holiday", Cover {
+            art: "stars", paper: "#152e4f", title: "Happy\nNew Year",
+            font: "Italic", ink: "#ffe4af", y: 685, size: 161
+        }, "Cheers to new beginnings!"),
+        design("Valentine", "Love", Cover {
+            art: "love", paper: "#ffebd7", title: "Be mine",
+            font: "Garamond", ink: "#ad2842", y: 419, size: 171
+        }, "Happy Valentine's Day!"),
+        design("Grateful", "Thanks", Cover {
+            art: "sunshine", paper: "#ffe8c6", title: "Thanks\na bunch!",
+            font: "Script", ink: "#9c3e1d", y: 1012, size: 161
+        }, "You're a ray of sunshine.\nThanks for everything!")
+    ]
+    for card in more_cards() { cards.push(card.clone()) }
+    cards
+}
+
+@derive(std.Json)
+priv struct Request {
+    op: str
+    page: Page
+    index: u64
+    value: str
+    a: i64
+    b: i64
+}
+
+priv fn adjust(mut layer: Layer, req: Request) {
+    match req.op {
+        "move" => {
+            layer.x = std.num.clamp(req.a, 0, 1000)
+            layer.y = std.num.clamp(req.b, 0, 1400)
+        }
+        "size" => {
+            layer.size = if layer.kind == "text" {
+                std.num.clamp(req.a, 18, 340)
+            } else { std.num.clamp(req.a, 50, 1800) }
+        }
+        "rotate" => layer.angle = std.num.clamp(req.a, -180, 180)
+        "text" => layer.value = req.value.clone()
+        "ink" => layer.ink = req.value.clone()
+        "font" => layer.font = req.value.clone()
+        "align" => layer.align = req.value.clone()
+        _ => ()
+    }
+}
+
+// Prefer free bands above or below existing messages. Full-page artwork
+// provides a background and does not reserve a band.
+priv fn placement(page: Page, preferred: i64) -> i64 {
+    if page.layers.is_empty() { return 700 }
+    let candidates: Vec<i64> = [preferred, 1130, 270, 700, 480, 920]
+    for y in candidates {
+        let clear = true
+        for l in page.layers {
+            let gap = std.num.max(l.size / 2 + 140, 245)
+            if l.kind != "design" && l.kind != "background" && l.y - gap < y && y < l.y + gap {
+                clear = false
+            }
+        }
+        if clear { return y }
+    }
+    preferred
+}
+
+// Keep lettering, stickers and photos above the new full-page art.
+priv fn background(req: Request) -> Page {
+    let kind = if req.op == "illustration" { "design" } else { "background" }
+    let layers: Vec<Layer> = [Layer { kind, value: req.value.clone(), size: 1000 }]
+    for i in 0..req.page.layers.len() {
+        let layer = req.page.layers[i].clone()
+        if layer.kind == "design" || layer.kind == "background" { continue }
+        if req.op == "fill" && i == req.index && layer.kind == "museum" { continue }
+        layers.push(move layer)
+    }
+    Page { paper: req.page.paper.clone(), layers }
+}
+
+priv fn edit(req: Request) -> Page {
+    if req.op == "fill" || req.op == "illustration" { return background(req) }
+    let page = req.page.clone()
+    if req.op == "paper" {
+        page.paper = req.value.clone()
+    } else if req.op == "museum" {
+        let size = photo_size(req.a, req.b)
+        page.layers.push(Layer { kind: "museum", size, value: req.value.clone() })
+    } else if req.op == "add" || req.op == "art" || req.op == "photo" {
+        let kind = if req.op == "add" { "text" } else { req.op.clone() }
+        let size: i64 = match kind { "text" => 72, "photo" => photo_size(req.a, req.b), _ => 250 }
+        let y = if kind == "photo" { 700 } else { placement(page, std.num.clamp(req.a, 0, 1400)) }
+        page.layers.push(Layer { kind, size, value: req.value.clone(), y })
+    } else if req.index < page.layers.len() {
+        let i = req.index
+        if req.op == "fit" && page.layers[i].kind == "background" {
+            page.layers[i] = Layer { kind: "museum", size: photo_size(req.a, req.b), value: req.value.clone() }
+        } else if req.op == "remove" || req.op == "raise" {
+            let layers: Vec<Layer> = []
+            for j in 0..page.layers.len() {
+                if j != i { layers.push(page.layers[j].clone()) }
+            }
+            if req.op == "raise" { layers.push(page.layers[i].clone()) }
+            page.layers = move layers
+        } else if req.op == "duplicate" {
+            let copy = page.layers[i].clone()
+            copy.y = if copy.y < 1200 { copy.y + 110 } else { copy.y - 110 }
+            page.layers.push(move copy)
+        } else {
+            adjust(mut page.layers[i], req)
+        }
+    }
+    page
+}
+
+test "full-size painting replaces the illustration and preserves the greeting" {
+    let req = Request { op: "museum", page: catalog()[0].pages[0].clone(), index: 2, value: "16568", a: 1200, b: 1200 }
+    let page = edit(req)
+    assert page.layers[2].kind == "museum"
+    req.page = move page
+    req.op = "fill"
+    let filled = edit(req)
+    assert filled.layers.len() == 2
+    assert filled.layers[0].kind == "background"
+    assert filled.layers[1].kind == "text"
+    req.page = move filled
+    req.op = "fit"
+    req.index = 0
+    assert edit(req).layers[0].kind == "museum"
+}
+
+// Measurements are in thousandths of an inch. Landscape sheet, short-edge flip.
+// The outside holds back/front. The inside right is directly behind the back.
+@derive(std.Json)
+priv struct Layout {
+    width: i64
+    height: i64
+    left: i64
+    top: i64
+    fold: i64
+    panels: Vec<i64>
+}
+
+priv fn layout(small: bool, a4: bool, flat: bool) -> Layout {
+    let w: i64 = if small { 4000 } else { 5000 }
+    let h: i64 = if small { 6000 } else { 7000 }
+    let mid: i64 = if a4 { 5846 } else { 5500 }
+    let cy: i64 = if a4 { 4134 } else { 4250 }
+    let panels: Vec<i64> = if flat { [0] } else { [2, 0, -1, 1] }
+    Layout { width: w, height: h, left: mid - (if flat { w / 2 } else { w }), top: cy - h / 2, fold: mid, panels }
+}
+
+priv fn respond(input: [u8]) -> str {
+    if input.len() == 0 { return std.json.encode(catalog()) }
+    let req = std.json.decode<Request>(std.text.from_utf8_slice(input) ?? "") catch { std.json.Bad { .. } => { return "" } }
+    if req.op == "tour" { return std.json.encode(tour()) }
+    if req.op == "guide" { return std.json.encode(folding_guide(req.a)) }
+    if req.op == "plates" { return std.json.encode(plates()) }
+    if req.op == "themes" { return std.json.encode(themes()) }
+    if req.op == "palettes" { return std.json.encode(palettes()) }
+    if req.op == "mix" { return std.json.encode(compose(req)) }
+    if req.op == "print" {
+        return std.json.encode(layout(req.a == 4, req.b == 1, req.value == "flat"))
+    }
+    std.json.encode(edit(req))
+}
+
+@export("dispatch")
+pub fn dispatch(input: [u8], mut output: [u8]) -> u32 {
+    let data = respond(input)
+    if data.len() > output.len() { return 0 }
+    for i in 0..data.len() { output[i] = data.byte(i) }
+    data.len().to_u32()
+}
+
+test "print spreads fit letter and A4 with trim space" {
+    for a4 in [true, false] {
+        for small in [true, false] {
+            let sheet = layout(small, a4, false)
+            assert sheet.left >= 500
+            assert sheet.top >= 500
+            assert sheet.left + sheet.width == sheet.fold
+            assert sheet.panels[1] == 0
+            assert sheet.panels[3] == 1
+            let flat = layout(small, a4, true)
+            assert flat.left + flat.width / 2 == flat.fold
+        }
+    }
+}
+
+test "moving and deleting leave other layers intact" {
+    let req = Request { op: "move", page: catalog()[0].pages[0].clone(), index: 1, a: -100, b: 1500, value: "" }
+    let page = edit(req)
+    assert page.layers[1].x == 0
+    assert page.layers[1].y == 1400
+    assert page.layers[0].x == 500
+    req.op = "remove"
+    assert edit(req).layers.len() == 1
+    req.index = 50
+    assert edit(req).layers.len() == 2
+}
+
+test "folded cards have three editable faces" {
+    for card in catalog() {
+        assert card.pages.len() == 3
+        assert card.pages[0].layers.len() == 2
+    }
+}
+
+test "new artwork avoids the inside greeting" {
+    let req = Request { op: "art", page: catalog()[0].pages[1].clone(), index: 0, a: 700, b: 0, value: "heart" }
+    let bytes = std.bytes.of_str(std.json.encode(req))
+    let page = std.json.decode<Page>(respond(bytes)) ?? Page {}
+    assert page.layers.len() == 2
+    assert page.layers[1].y != page.layers[0].y
+    assert placement(Page {}, 1130) == 700
+}

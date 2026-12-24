@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.wasm binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+motifs/gallery.json -text
+index.html -diff
