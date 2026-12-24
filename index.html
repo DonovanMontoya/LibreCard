@@ -280,8 +280,16 @@ body>*:not(#sheets){display:none!important}
 #panel>.stack{min-width:0}
 #panel .layer{max-width:100%;min-width:0}
 dialog:has(#fontBrowser){max-width:min(680px,94vw)}
+.fontField{grid-template-columns:minmax(0,1fr)}
+.fontField small{color:var(--muted);font-size:12px}
+#font{width:100%;justify-content:space-between;padding:4px 12px;min-height:52px;border:1px solid #dddde6;border-radius:10px}
+#font:hover{border-color:var(--accent)}
+#font span{font-size:24px;line-height:1.7;overflow:hidden;text-overflow:ellipsis}
+#font svg{color:var(--muted);width:17px}
 #samples{display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-height:51dvh;overflow:auto;padding:3px;scrollbar-width:thin}
-#samples button{flex-direction:column;min-width:0;overflow:hidden;align-items:start;padding:10px 15px;background:#fafafd;border:1px solid #e6e5ed;gap:5px}
+#samples button{position:relative;flex-direction:column;min-width:0;overflow:hidden;align-items:start;padding:10px 15px;background:#fafafd;border:1px solid #e6e5ed;gap:5px}
+#samples button svg{display:none}
+#samples button[aria-pressed=true] svg{display:block;position:absolute;bottom:8px;right:9px;color:var(--accent);width:16px;height:16px}
 #samples button:hover,#samples button[aria-pressed=true]{border-color:var(--accent);background:#f6f5ff}
 #samples span{font-size:29px;min-height:1.6em;line-height:1.6;width:100%;overflow:hidden;text-overflow:ellipsis;text-align:left}
 #samples small{font-size:12px;color:var(--muted)}
@@ -1114,7 +1122,7 @@ function properties(){
     if(text||photo)html+='<hr>'
     if(photo)html+='<button class="outline" id="replacePhoto">Replace image</button>'
     if(text){
-      html+='<label class="group">Message<textarea maxlength="800" rows="4"></textarea></label><div class="group"><div class="row between"><label for="font">Font</label><button class="libraryLink" id="browseFonts">Browse all '+library.fonts.length+'</button></div><select id="font">'+Object.entries(fonts).map(([key,name])=>'<option value="'+key+'">'+name+'</option>').join('')+'</select></div>'
+      html+='<label class="group">Message<textarea maxlength="800" rows="4"></textarea></label><div class="group fontField"><div class="row between"><label for="font">Font</label><small>'+library.fonts.length+' typefaces</small></div><button id="font" aria-haspopup="dialog"><span></span>'+icon('down')+'</button></div>'
     }
     html+=range('Size','size',l.size,text?18:50,text?340:1800)
     if(text)html+='<div id="palette"></div><label class="group">Alignment<select id="align"><option value="left">Left</option><option value="center">Center</option><option value="right">Right</option></select></label>'
@@ -1145,13 +1153,13 @@ function properties(){
   if(!text&&!photo)showArtPicker()
   if(!l)return
   if(text){
-    $('#browseFonts').onclick=browseFonts
+    showFont(l.font)
+    $('#font').onclick=browseFonts
     const area=$('textarea')
     area.value=l.value
     area.oninput=()=>{change('text',area.value,0,0,true);const active=$('.layer.active span');if(active)active.textContent=area.value||'Empty text'}
-    for(const id of ['font','align']){
-      const input=$('#'+id);input.value=l[id];input.onchange=()=>change(id,input.value)
-    }
+    const align=$('#align')
+    align.value=l.align;align.onchange=()=>change('align',align.value)
     palette('ink',l.ink)
   }
   $$('[data-op]').forEach(r=>r.oninput=()=>{r.previousElementSibling.querySelector('output').value=r.value;change(r.dataset.op,'',+r.value,0,true)})
@@ -1945,6 +1953,12 @@ function showArtPicker(){
   }
   filter()
 }
+function showFont(id){
+  const button=$('#font'),sample=button.querySelector('span')
+  sample.textContent=fonts[id]||id
+  sample.style.fontFamily=id+',Sans,sans-serif'
+  button.setAttribute('aria-label','Choose font, currently '+sample.textContent)
+}
 function browseFonts(){
   const styles=['All',...new Set(library.fonts.map(f=>f.style))]
   modal('Choose a font',`<div id="fontBrowser">
@@ -1959,16 +1973,20 @@ function browseFonts(){
     for(const preview of grid.querySelectorAll('span'))preview.textContent=input.value||'Happy Birthday!'
   }
   function show(style){
-    $$('.fontFilters button').forEach(b=>b.classList.toggle('active',b.textContent===style))
+    $$('.fontFilters button').forEach(b=>{
+      b.classList.toggle('active',b.textContent===style)
+      b.setAttribute('aria-pressed',b.textContent===style)
+    })
     grid.replaceChildren()
     for(const f of library.fonts){
       if(style!=='All'&&style!==f.style)continue
       const b=document.createElement('button')
-      b.innerHTML='<span style="font-family:'+f.id+',Sans"></span><small>'+esc(f.name)+'</small>'
+      b.innerHTML='<span style="font-family:'+f.id+',Sans,sans-serif"></span><small>'+esc(f.name)+'</small>'+icon('check')
       b.title=f.source+' · '+f.license;b.dataset.font=f.id
       b.setAttribute('aria-label',f.name);b.setAttribute('aria-pressed',layer().font===f.id)
       b.onclick=()=>{
-        $('#font').value=f.id;change('font',f.id);dialog.close()
+        if(layer().font!==f.id){change('font',f.id);showFont(f.id)}
+        dialog.close()
       }
       grid.append(b)
     }
@@ -1977,6 +1995,9 @@ function browseFonts(){
   input.oninput=update
   $$('.fontFilters button').forEach(b=>b.onclick=()=>show(b.textContent))
   show('All')
+  const selectedFont=grid.querySelector('[aria-pressed=true]')
+  selectedFont?.focus({preventScroll:true})
+  selectedFont?.scrollIntoView({block:'nearest'})
 }
 
 let toastTimer

@@ -19,8 +19,16 @@
 #panel>.stack{min-width:0}
 #panel .layer{max-width:100%;min-width:0}
 dialog:has(#fontBrowser){max-width:min(680px,94vw)}
+.fontField{grid-template-columns:minmax(0,1fr)}
+.fontField small{color:var(--muted);font-size:12px}
+#font{width:100%;justify-content:space-between;padding:4px 12px;min-height:52px;border:1px solid #dddde6;border-radius:10px}
+#font:hover{border-color:var(--accent)}
+#font span{font-size:24px;line-height:1.7;overflow:hidden;text-overflow:ellipsis}
+#font svg{color:var(--muted);width:17px}
 #samples{display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-height:51dvh;overflow:auto;padding:3px;scrollbar-width:thin}
-#samples button{flex-direction:column;min-width:0;overflow:hidden;align-items:start;padding:10px 15px;background:#fafafd;border:1px solid #e6e5ed;gap:5px}
+#samples button{position:relative;flex-direction:column;min-width:0;overflow:hidden;align-items:start;padding:10px 15px;background:#fafafd;border:1px solid #e6e5ed;gap:5px}
+#samples button svg{display:none}
+#samples button[aria-pressed=true] svg{display:block;position:absolute;bottom:8px;right:9px;color:var(--accent);width:16px;height:16px}
 #samples button:hover,#samples button[aria-pressed=true]{border-color:var(--accent);background:#f6f5ff}
 #samples span{font-size:29px;min-height:1.6em;line-height:1.6;width:100%;overflow:hidden;text-overflow:ellipsis;text-align:left}
 #samples small{font-size:12px;color:var(--muted)}

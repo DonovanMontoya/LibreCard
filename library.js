@@ -185,6 +185,12 @@ function showArtPicker(){
   }
   filter()
 }
+function showFont(id){
+  const button=$('#font'),sample=button.querySelector('span')
+  sample.textContent=fonts[id]||id
+  sample.style.fontFamily=id+',Sans,sans-serif'
+  button.setAttribute('aria-label','Choose font, currently '+sample.textContent)
+}
 function browseFonts(){
   const styles=['All',...new Set(library.fonts.map(f=>f.style))]
   modal('Choose a font',`<div id="fontBrowser">
@@ -199,16 +205,20 @@ function browseFonts(){
     for(const preview of grid.querySelectorAll('span'))preview.textContent=input.value||'Happy Birthday!'
   }
   function show(style){
-    $$('.fontFilters button').forEach(b=>b.classList.toggle('active',b.textContent===style))
+    $$('.fontFilters button').forEach(b=>{
+      b.classList.toggle('active',b.textContent===style)
+      b.setAttribute('aria-pressed',b.textContent===style)
+    })
     grid.replaceChildren()
     for(const f of library.fonts){
       if(style!=='All'&&style!==f.style)continue
       const b=document.createElement('button')
-      b.innerHTML='<span style="font-family:'+f.id+',Sans"></span><small>'+esc(f.name)+'</small>'
+      b.innerHTML='<span style="font-family:'+f.id+',Sans,sans-serif"></span><small>'+esc(f.name)+'</small>'+icon('check')
       b.title=f.source+' · '+f.license;b.dataset.font=f.id
       b.setAttribute('aria-label',f.name);b.setAttribute('aria-pressed',layer().font===f.id)
       b.onclick=()=>{
-        $('#font').value=f.id;change('font',f.id);dialog.close()
+        if(layer().font!==f.id){change('font',f.id);showFont(f.id)}
+        dialog.close()
       }
       grid.append(b)
     }
@@ -217,4 +227,7 @@ function browseFonts(){
   input.oninput=update
   $$('.fontFilters button').forEach(b=>b.onclick=()=>show(b.textContent))
   show('All')
+  const selectedFont=grid.querySelector('[aria-pressed=true]')
+  selectedFont?.focus({preventScroll:true})
+  selectedFont?.scrollIntoView({block:'nearest'})
 }

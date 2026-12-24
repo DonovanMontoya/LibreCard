@@ -189,7 +189,7 @@ function properties(){
     if(text||photo)html+='<hr>'
     if(photo)html+='<button class="outline" id="replacePhoto">Replace image</button>'
     if(text){
-      html+='<label class="group">Message<textarea maxlength="800" rows="4"></textarea></label><div class="group"><div class="row between"><label for="font">Font</label><button class="libraryLink" id="browseFonts">Browse all '+library.fonts.length+'</button></div><select id="font">'+Object.entries(fonts).map(([key,name])=>'<option value="'+key+'">'+name+'</option>').join('')+'</select></div>'
+      html+='<label class="group">Message<textarea maxlength="800" rows="4"></textarea></label><div class="group fontField"><div class="row between"><label for="font">Font</label><small>'+library.fonts.length+' typefaces</small></div><button id="font" aria-haspopup="dialog"><span></span>'+icon('down')+'</button></div>'
     }
     html+=range('Size','size',l.size,text?18:50,text?340:1800)
     if(text)html+='<div id="palette"></div><label class="group">Alignment<select id="align"><option value="left">Left</option><option value="center">Center</option><option value="right">Right</option></select></label>'
@@ -220,13 +220,13 @@ function properties(){
   if(!text&&!photo)showArtPicker()
   if(!l)return
   if(text){
-    $('#browseFonts').onclick=browseFonts
+    showFont(l.font)
+    $('#font').onclick=browseFonts
     const area=$('textarea')
     area.value=l.value
     area.oninput=()=>{change('text',area.value,0,0,true);const active=$('.layer.active span');if(active)active.textContent=area.value||'Empty text'}
-    for(const id of ['font','align']){
-      const input=$('#'+id);input.value=l[id];input.onchange=()=>change(id,input.value)
-    }
+    const align=$('#align')
+    align.value=l.align;align.onchange=()=>change('align',align.value)
     palette('ink',l.ink)
   }
   $$('[data-op]').forEach(r=>r.oninput=()=>{r.previousElementSibling.querySelector('output').value=r.value;change(r.dataset.op,'',+r.value,0,true)})
