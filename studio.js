@@ -6,8 +6,8 @@ const motionPtr=engine.blood_alloc(16*8,16)
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let live=false,playing=false,raf=0,step=-1,orbit=null,leafWidth=1,space=1
 let pose=[0,0,0],guides=[]
-const views=[[0,-13,-5],[164,8,-4],[0,193,-5]]
-const textures=['.cover','.inner','.rear'].map(sel=>{
+const views=[[0,-13,-5],[164,8,-4],[0,193,-5],[164,8,-4]]
+const textures=['.cover','.inner','.rear','.blankPage'].map(sel=>{
   const el=canvas(1,1);$(sel).append(el)
   return {el,page:null}
 })

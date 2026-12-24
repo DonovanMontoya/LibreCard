@@ -96,6 +96,8 @@ function shuffleCard(pool){
       card.pages[0].layers.push(...structuredClone(text.slice(1)))
     }
     card.pages[1]=structuredClone(inside)
+    card.pages[3]=structuredClone(doc.card.pages[3])
+    card.matchInside=doc.card.matchInside!==false
     if(back.layers.some(l=>l.kind==='text'))card.pages[2]=structuredClone(back)
   }
   return card

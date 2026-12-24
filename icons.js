@@ -1,4 +1,6 @@
 const paths={
+  'Inside left':'M12 6Q8 3 2 4v15q5-1 10 2 5-3 10-2V4q-6-1-10 2v15M5 8h4M5 11h4M5 14h4',
+  'Inside right':'M12 6Q8 3 2 4v15q5-1 10 2 5-3 10-2V4q-6-1-10 2v15M15 8h4M15 11h4M15 14h4',
   shuffle:'M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3c2 0 3-2 4-4m4-5c1-2 2-3 4-3h3m-3-3 3 3-3 3',
   cube:'M12 2 22 7v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10',
   play:'M6 3v18l15-9Z',pause:'M8 4v16M16 4v16',

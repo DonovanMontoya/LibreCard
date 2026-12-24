@@ -17,6 +17,11 @@ priv struct Layer {
 @derive(std.Json)
 priv struct Page {
     paper: str = "#fffdf6"
+    pattern: str = ""
+    patternInk: str = ""
+    repeats: i64 = 8
+    intensity: i64 = 25
+    fadeText: bool = true
     layers: Vec<Layer> = []
 }
 
@@ -43,7 +48,8 @@ priv fn design(name: str, category: str, cover: Cover, greeting: str) -> Card {
         Layer { value: cover.title.clone(), font: cover.font.clone(), ink: cover.ink.clone(), y: cover.y, size: cover.size }
     ] }
     let inside = Page { layers: [Layer { value: greeting.clone(), size: 56, font: "Garamond" }] }
-    Card { name: name.clone(), category: category.clone(), pages: [front, inside, Page {}] }
+    // Append inside left to preserve saved indices for the original three faces.
+    Card { name: name.clone(), category: category.clone(), pages: [front, inside, Page {}, Page {}] }
 }
 
 priv fn catalog() -> Vec<Card> {
@@ -159,7 +165,9 @@ priv fn background(req: Request) -> Page {
         if req.op == "fill" && i == req.index && layer.kind == "museum" { continue }
         layers.push(move layer)
     }
-    Page { paper: req.page.paper.clone(), layers }
+    let page = req.page.clone()
+    page.layers = move layers
+    page
 }
 
 priv fn edit(req: Request) -> Page {
@@ -167,6 +175,16 @@ priv fn edit(req: Request) -> Page {
     let page = req.page.clone()
     if req.op == "paper" {
         page.paper = req.value.clone()
+    } else if req.op == "pattern" {
+        page.pattern = req.value.clone()
+    } else if req.op == "patternInk" {
+        page.patternInk = req.value.clone()
+    } else if req.op == "repeats" {
+        page.repeats = std.num.clamp(req.a, 3, 18)
+    } else if req.op == "intensity" {
+        page.intensity = std.num.clamp(req.a, 1, 100)
+    } else if req.op == "fadeText" {
+        page.fadeText = req.a != 0
     } else if req.op == "museum" {
         let size = photo_size(req.a, req.b)
         page.layers.push(Layer { kind: "museum", size, value: req.value.clone() })
@@ -230,7 +248,7 @@ priv fn layout(small: bool, a4: bool, flat: bool) -> Layout {
     let h: i64 = if small { 6000 } else { 7000 }
     let mid: i64 = if a4 { 5846 } else { 5500 }
     let cy: i64 = if a4 { 4134 } else { 4250 }
-    let panels: Vec<i64> = if flat { [0] } else { [2, 0, -1, 1] }
+    let panels: Vec<i64> = if flat { [0] } else { [2, 0, 3, 1] }
     Layout { width: w, height: h, left: mid - (if flat { w / 2 } else { w }), top: cy - h / 2, fold: mid, panels }
 }
 
@@ -265,6 +283,7 @@ test "print spreads fit letter and A4 with trim space" {
             assert sheet.top >= 500
             assert sheet.left + sheet.width == sheet.fold
             assert sheet.panels[1] == 0
+            assert sheet.panels[2] == 3
             assert sheet.panels[3] == 1
             let flat = layout(small, a4, true)
             assert flat.left + flat.width / 2 == flat.fold
@@ -284,11 +303,36 @@ test "moving and deleting leave other layers intact" {
     assert edit(req).layers.len() == 2
 }
 
-test "folded cards have three editable faces" {
+test "folded cards have four editable faces" {
     for card in catalog() {
-        assert card.pages.len() == 3
+        assert card.pages.len() == 4
         assert card.pages[0].layers.len() == 2
+        assert card.pages[3].layers.is_empty()
     }
+}
+
+test "pattern settings stay with the paper during art changes" {
+    let req = Request { op: "pattern", page: Page {}, index: 0, value: "Hearts", a: 0, b: 0 }
+    req.page = edit(req)
+    req.op = "patternInk"
+    req.value = "#aa3456"
+    req.page = edit(req)
+    req.op = "repeats"
+    req.page = edit(req)
+    req.op = "intensity"
+    req.a = 110
+    req.page = edit(req)
+    req.op = "fadeText"
+    req.a = 0
+    req.page = edit(req)
+    req.op = "illustration"
+    req.value = "garden"
+    let page = edit(req)
+    assert page.pattern == "Hearts"
+    assert page.patternInk == "#aa3456"
+    assert page.repeats == 3
+    assert page.intensity == 100
+    assert !page.fadeText
 }
 
 test "new artwork avoids the inside greeting" {

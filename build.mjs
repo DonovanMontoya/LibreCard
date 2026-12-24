@@ -60,7 +60,7 @@ export function build(assets,base=''){
   }
   const vectors=assets?asset('vectors.json',Buffer.from(JSON.stringify(geometry)),'application/json'):geometry
   const manifest=JSON.stringify({fonts,works,labels,vectors}).replaceAll('<','\\u003c')
-  const js=['icons.js','art.js','render.js','editor.js','scenes.js','shuffle.js','library.js','images.js','studio.js','output.js'].map(file).join('\n')
+  const js=['icons.js','art.js','patterns.js','render.js','editor.js','scenes.js','shuffle.js','library.js','images.js','studio.js','output.js'].map(file).join('\n')
   return file('shell.html')
     .replace('<style>',()=>preload.join('')+'<style>')
     .replace('/*FONTS*/',()=>css)

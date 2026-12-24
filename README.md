@@ -12,7 +12,7 @@ For offline use, open **index.html** in a modern browser. This standalone file e
 
 1. Choose from 1,026 templates, start with **Blank card**, or pick an occasion and a visual theme and press **Shuffle**.
 2. Click a message to edit it. Drag to move items, or use the arrow keys with an item selected. Shift moves ten units at a time. Use Artwork to select the illustration, add decorations, change stacking order or delete a layer.
-3. Write a note on Inside and optionally add something to Back. Preview shows the open spread with the message on the right.
+3. Choose **Inside left** or **Inside right** to add a message, a photo, or artwork. Templates put the greeting on the right. You can edit the back, too.
 4. Pick 5 × 7 or 4 × 6 inches at the lower left. Check the preview for overlap or clipping after editing. Download exports a single side as a PNG at 300 pixels per inch of intended print size.
 
 Try **Birthday** and **Ocean**, then press **Shuffle** a few times. The 30 themes each have a set of compatible occasions, motifs, layouts, palettes and fonts. Shuffle cycles through distinct lead motifs for the current filters before repeating one. The app keeps this history in the current session. Choose **Keep my text** to reuse your wording as the design changes. Shuffle replaces the card, so use Undo to recover a prior version.
@@ -20,6 +20,12 @@ Try **Birthday** and **Ocean**, then press **Shuffle** a few times. The 30 theme
 Open **Photos → Import images**, drop files on the editor, or paste an image. Multiple files are placed in a grid on the current side. Use Edit flat to reposition them, or select a photo and choose Replace image to swap it in place. JPG, PNG, WebP, AVIF, BMP and still frames from GIFs work when supported by the browser. Large images are reduced to 2,400 pixels on the longest side.
 
 One draft is saved in browser local storage with image blobs in IndexedDB when available. A new template replaces all sides. Undo is available during the current session. Switching browsers, moving the HTML file or clearing site data may make a draft inaccessible. Photos are processed locally. Large photos or private browsing can exceed or disable storage. Keep a finished PNG or PDF before closing.
+
+## Paper patterns
+
+Choose a page and open **Colors**. Pick a paper color, then select one of 23 repeating patterns or **Plain**. Adjust the pattern color, spacing and intensity. **Auto** picks a light or dark ink for the paper. **Fade behind text** softens the pattern under your writing as you move it. A full-page photograph covers the paper.
+
+**Match inside paper** is on by default for new cards. Uncheck it to style the two inside pages independently. Checking it again copies the current paper to the opposite page while keeping its text and artwork. Undo reverses the change. The 3D preview, PNG exports and printed spreads use the same backgrounds.
 
 ## Artwork and lettering
 
@@ -31,13 +37,13 @@ Select a message, then choose **Text → Browse all 33** to compare fonts. Type 
 
 ## 3D preview
 
-Click **3D preview** or the cube icon. Drag to rotate the whole card. Use the slider to move the front cover from closed at 0° to fully open at 180°. Play runs a folding demonstration. Front, Inside and Back move the view to that face. Changes from the side panel update the card directly. Choose **Edit flat** to return to the drag editor. With reduced motion enabled, Play toggles the open and closed views.
+Click **3D preview** or the cube icon. Drag to rotate the whole card. Use the slider to move the front cover from closed at 0° to fully open at 180°. Play runs a folding demonstration. Front and Back show the covers. Both inside tabs open the spread. Changes from the side panel update the card directly. Choose **Edit flat** to return to the drag editor. With reduced motion enabled, Play toggles the open and closed views.
 
 Choose **How to fold** for the four-step demonstration. You can also reach it from Print card. The guide follows the selected print dimensions. The dotted center line in the guide shows where to fold and is omitted from the printout.
 
 ## Print
 
-Use **Print card**. Select Letter or A4 and choose folded or front only. In the system dialog match the selected paper, use landscape orientation and 100% scale, turn off headers and footers and set margins to none. For folded cards, select double-sided printing and flip on the **short edge**. The first sheet side contains the back and front. The second contains the inside right. Cut at the corner marks and fold between the center ticks. Choose Save as PDF in the same dialog for a printable file.
+Use **Print card**. Select Letter or A4 and choose folded or front only. In the system dialog match the selected paper, use landscape orientation and 100% scale, turn off headers and footers and set margins to none. For folded cards, select double-sided printing and flip on the **short edge**. The first sheet side contains the back and front. The second contains both inside pages. Cut at the corner marks and fold between the center ticks. Choose Save as PDF in the same dialog for a printable file.
 
 Browser tests checked the PDF page dimensions and panel positions. Physical margins and duplex alignment vary by printer. Try plain paper before using card stock.
 
@@ -74,7 +80,7 @@ Run them locally after `npx wrangler login` to publish by hand.
 
 ## Public domain assets
 
-The original LibreCard illustrations and decorative motifs in art.js, scenes.js and collection.blood are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication applies to the original art created for this project. The license text is in fonts/CC0.txt.
+The original LibreCard illustrations and decorative motifs in art.js, scenes.js, patterns.js and collection.blood are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication applies to the original art created for this project. The license text is in fonts/CC0.txt.
 
 - [AssetPolish](https://www.assetpolish.com/licenses/) supplied 685 original CC0 vector stickers. The [source list](motifs/credits.json) records the original URLs and hashes. The [dedication](motifs/assetpolish-CC0.txt) is included. Run `python motifs/import.py` to verify the source files and extract static drawing instructions. The web editor downloads these paths on demand from its own server.
 - Digital images courtesy of the [Art Institute of Chicago](https://www.artic.edu/collection?is_public_domain=1). Each work was checked for the museum's CC0 Public Domain Designation on the object page and the public domain flag in the [museum API](https://api.artic.edu/docs/). The [museum catalog](artwork/catalog.json) includes titles, artists, dates, collection records, IIIF image URLs and file hashes.

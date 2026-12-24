@@ -8,7 +8,7 @@ dialog.onclick=e=>{if(e.target===dialog&&e.target.getBoundingClientRect().left>e
 function help(){
   modal('Making a card',`<p>Pick a template, then click a message to edit it. Drag text, artwork and photos on the card. Select the full illustration in Artwork to move or remove it.</p>
   <p>Choose an occasion and theme in Templates, then Shuffle to make a new card. Keep my text carries your words over to each new design. Undo returns to the previous card.</p>
-  <p>Use Inside to write your note on the right page. The inside left stays blank. Check all three sides in 3D preview before printing.</p>
+  <p>Choose Inside left or Inside right to add a message or artwork. Open Colors for paper patterns, spacing and intensity. Uncheck Match inside paper to give each page its own background. Check the spread in 3D before printing.</p>
   <p>Changes save to this browser as one draft. Choosing a template replaces the card. Use Undo to get it back during this session.</p>
   <hr><h3>Public domain library</h3><p>The <a href="https://www.artic.edu/collection?is_public_domain=1" target="_blank" rel="noopener">Art Institute of Chicago</a> works, original LibreCard illustrations, <a href="https://www.assetpolish.com/licenses/" target="_blank" rel="noopener">AssetPolish</a> stickers, <a href="https://typodermicfonts.com/public-domain/" target="_blank" rel="noopener">Typodermic</a> and <a href="https://pulpweaver.dev/fonts" target="_blank" rel="noopener">Pulpweaver</a> fonts are available under CC0. Use photos you have rights to. Unsupported characters may use your device’s fallback fonts.</p>`)
 }
@@ -22,7 +22,7 @@ $('#dimensions').onclick=()=>{
   $$('[data-width]').forEach(b=>b.onclick=()=>{record();doc.width=+b.dataset.width;refresh();save();dialog.close()})
 }
 $('#download').onclick=()=>{
-  modal('Download card','<label class="group">Card side<select id="which">'+sides.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')+'</select></label><p>High-resolution PNG · '+doc.width*300+' × '+(doc.width+2)*300+' px. To save the folded layout as a PDF, use Print card.</p><button class="primary" id="png">'+icon('download')+'Download PNG</button>')
+  modal('Download card','<label class="group">Card side<select id="which">'+sideOrder.map(i=>'<option value="'+i+'">'+sides[i]+'</option>').join('')+'</select></label><p>High-resolution PNG · '+doc.width*300+' × '+(doc.width+2)*300+' px. To save the folded layout as a PDF, use Print card.</p><button class="primary" id="png">'+icon('download')+'Download PNG</button>')
   $('#which').value=side
   $('#png').onclick=async()=>{
     const i=+$('#which').value,el=canvas(1,1)
@@ -80,7 +80,6 @@ function prepare(){
     Object.assign(el.style,{top:(y-200)/1000+'in',left:(x-200)/1000+'in',width:(width+400)/1000+'in',height:(h+400)/1000+'in'})
     c.translate(60,60)
     panels.slice(i,i+2).forEach((n,j)=>{
-      if(n<0)return
       const face=canvas(1,1);render(face,doc.card.pages[n],w*.3,h*.3);c.drawImage(face,j*w*.3,0)
     })
     if(marks&&i===0){

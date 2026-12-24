@@ -39,12 +39,12 @@ function wrap(c,str,max){
   }
   return lines
 }
-function lettering(c,l,fitCover){
+function lettering(c,l,page,measureOnly=false){
   const rainbow=l.ink==='rainbow'
   let size=l.size
   const family=l.font+',Sans,sans-serif'
   let rows,gap
-  if(fitCover){
+  if(l===page.layers[1]&&page.layers[0]?.value.startsWith('mix/')&&l.size<=150){
     // Leave room for the drawing above/below each editable headline.
     c.font=size+'px '+family
     const parts=l.value.split('\n')
@@ -74,6 +74,7 @@ function lettering(c,l,fitCover){
       const w=Math.min(full,chars.length<=5?612:792)
       const offset=l.align==='left'?(w-880)/2:l.align==='right'?(880-w)/2:0
       width=Math.max(width,w)
+      if(measureOnly)return
       let x=-full/2
       chars.forEach((ch,j)=>{
         const mid=(x+advances[j]/2), t=mid/(full/2)
@@ -91,6 +92,7 @@ function lettering(c,l,fitCover){
     }else{
       c.fillStyle=l.ink
       width=Math.max(width,metric.width)
+      if(measureOnly)return
       c.textAlign=l.align
       c.fillText(line,l.align==='left'?-440:l.align==='right'?440:0,y+(fontMetrics.actualBoundingBoxAscent-fontMetrics.actualBoundingBoxDescent)/2)
     }
@@ -114,12 +116,13 @@ function render(el,page,width=1000,height=width*1.4){
   const c=el.getContext('2d')
   c.setTransform(width/1000,0,0,height/1400,0,0)
   c.fillStyle=page.paper;c.fillRect(0,0,1000,1400)
+  if(page.pattern)paintPaper(c,page,width,height)
   const bounds=page.layers.map(l=>{
     c.save();c.translate(l.x,l.y)
     const ratio=l.kind==='design'?1:width*1.4/height
     c.scale(1,ratio);c.rotate(l.angle*Math.PI/180)
     let box={w:l.size,h:l.size}
-    if(l.kind==='text')box=lettering(c,l,l===page.layers[1]&&page.layers[0]?.value.startsWith('mix/')&&l.size<=150)
+    if(l.kind==='text')box=lettering(c,l,page)
     if(l.kind==='photo'||isPainting(l)){
       const img=l.kind==='photo'?photos.get(l.value):paintings.get(l.value)
       if(img){

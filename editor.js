@@ -10,7 +10,7 @@ function request(op,page,index=0,value='',a=0,b=0){
   const length=engine.dispatch(input,bytes.length,output,capacity)
   return JSON.parse(new TextDecoder().decode(new Uint8Array(engine.memory.buffer,output,length)))
 }
-const cards=request(), sides=['Front','Inside','Back']
+const cards=request(), sides=['Front','Inside right','Back','Inside left'],sideOrder=[0,3,1,2]
 let doc={name:'Untitled card',card:structuredClone(cards[0]),width:5},side=0,selected=-1,tool='',zoom=1
 let bounds=[],query='',category='All',drag=null,lastEdit='',lastTime=0
 const past=[],future=[],thumbs=[],images={},key='paperjoy-v1'
@@ -87,6 +87,10 @@ function change(op,value='',a=0,b=0,continuous=false){
   const page=request(op,current(),selected,value,a,b)
   record(continuous?side+'-'+selected+'-'+op:'')
   doc.card.pages[side]=page
+  if(paperEdits.has(op)){
+    if(insidePage()&&doc.card.matchInside!==false)matchPaper()
+    if(tool==='Colors')updatePaperControls()
+  }
   if(['add','art','photo','museum','duplicate','raise'].includes(op))selected=page.layers.length-1
   if(op==='fill'||op==='illustration')selected=0
   if(op==='remove')selected=-1
@@ -121,7 +125,11 @@ $('#minus').onclick=()=>scaleTo(zoom-.25)
 $('#plus').onclick=()=>scaleTo(zoom+.25)
 $('#fit').onclick=()=>scaleTo(1)
 function refresh(){
-  $$('#tabs button').forEach((btn,i)=>btn.classList.toggle('active',i===side))
+  $$('#tabs button').forEach(btn=>{
+    const active=+btn.dataset.side===side
+    btn.classList.toggle('active',active)
+    btn.setAttribute('aria-pressed',active)
+  })
   draw();fit()
 }
 function go(n){
@@ -129,7 +137,7 @@ function go(n){
   if(tool&&tool!=='Templates')showTool(tool)
   refresh();faceView()
 }
-$('#tabs').innerHTML=sides.map((s,i)=>'<button onclick="go('+i+')">'+icon(s)+s+'</button>').join('')
+$('#tabs').innerHTML=sideOrder.map(i=>'<button data-side="'+i+'" onclick="go('+i+')">'+icon(sides[i])+sides[i]+'</button>').join('')
 const tools=['Templates','Text','Artwork','Photos','Colors','Help']
 $('nav').innerHTML=tools.map(t=>'<button>'+icon(t)+t+'</button>').join('')
 $$('nav button').forEach((btn,i)=>btn.onclick=()=>{selected=-1;draw();showTool(tool===tools[i]?'':tools[i])})
@@ -141,13 +149,11 @@ function showTool(t){
   $('aside').hidden=!t
   $$('nav button').forEach((b,i)=>b.classList.toggle('active',tools[i]===t))
   if(!tool)return
-  $('h1').textContent=t
+  $('h1').textContent=t==='Colors'?'Paper & patterns':t
   panel.scrollTop=0
   if(t==='Templates')templates()
-  else if(t==='Colors'){
-    panel.innerHTML='<div class="stack"><h3>'+sides[side]+' background</h3><div id="palette"></div><p>Choose a swatch or mix a custom color. Each side has its own background.</p></div>'
-    palette('paper',current().paper)
-  }else properties()
+  else if(t==='Colors')paperControls()
+  else properties()
 }
 const colors=['#fff8e6','#ffffff','#ffdfcb','#ffc8d5','#e4ddff','#cfe7ff','#b7ebda','#ffce63','#fb886f','#d73447','#92415c','#5843a6','#2f60b7','#16796c','#19473f','#27304d','#151518']
 function palette(op,color){
@@ -299,6 +305,11 @@ async function init(){
         ...loaded.doc.card.pages.flatMap(p=>p.layers.filter(isPainting).map(l=>loadPainting(l.value)))
       ])
       doc=loaded.doc
+      if(doc.card.pages.length===3){
+        const left=structuredClone(cards[0].pages[3])
+        doc.card.pages.push(left)
+        doc.card.matchInside=doc.card.pages[1].paper===left.paper
+      }
       if(loaded.retired?.length)await discardRetired(loaded.retired)
     }else await ready
   }catch{failed=true;notify('The saved draft could not be loaded. Check browser storage before editing.')}
